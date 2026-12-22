@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Claude Code
+.claude/settings.local.json
+.claude/worktrees/
