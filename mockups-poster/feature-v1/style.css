@@ -56,7 +56,7 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
   .film h2 { margin-top: 14px; }
   .bill { font-size: 32px; line-height: 1.32; letter-spacing: .04em; }
 }
-/* Type size is fixed; narrow screens show fewer names: three for every film. */
+/* Four film details are too tight on phones, so length drops out. */
 @media (max-width: 520px) {
-  .film .cast li:nth-child(n + 4) { display: none; }
+  .film .length { display: none; }
 }
