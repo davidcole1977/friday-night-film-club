@@ -1593,5 +1593,60 @@
         ]
       }
     ]
+  },
+  {
+    "id": "car-chases",
+    "theme": "Car chases",
+    "chosenBy": "Scott Campbell",
+    "date": "2024-12-06",
+    "films": [
+      {
+        "title": "Death Race 2000",
+        "year": 1975,
+        "country": "USA",
+        "minutes": 80,
+        "chosenBy": "Scott Campbell",
+        "colour": "#cc3b2b",
+        "credits": {
+          "directors": ["Paul Bartel"],
+          "actors": ["David Carradine", "Simone Griffeth", "Sylvester Stallone", "Mary Woronov", "Louisa Moritz", "Don Steele"],
+          "writers": ["Robert Thom", "Charles B. Griffith"],
+          "cinematographers": ["Tak Fujimoto"],
+          "editors": ["Tina Hirsch"],
+          "composers": ["Paul Chihara"]
+        },
+        "customCredits": [
+          { "label": "Based on the short story by", "people": ["Ib Melchior"] }
+        ],
+        "stills": [
+          { "file": "death-race-2000-4.jpg" },
+          { "file": "death-race-2000-2.jpg", "focus": "100% 50%" },
+          { "file": "death-race-2000-1.jpg" },
+          { "file": "death-race-2000-3.jpg" }
+        ]
+      },
+      {
+        "title": "Grand Theft Auto",
+        "year": 1977,
+        "country": "USA",
+        "minutes": 84,
+        "chosenBy": "Scott Campbell",
+        "colour": "#5a93c6",
+        "credits": {
+          "directors": ["Ron Howard"],
+          "actors": ["Ron Howard", "Nancy Morgan", "Marion Ross", "Peter Isacksen", "Don Steele", "Clint Howard"],
+          "writers": ["Rance Howard", "Ron Howard"],
+          "cinematographers": ["Gary Graver"],
+          "editors": ["Joe Dante"],
+          "composers": ["Peter Ivers"]
+        },
+        "stills": [
+          { "file": "grand-theft-auto-1.jpg" },
+          { "file": "grand-theft-auto-3.jpg" },
+          { "file": "grand-theft-auto-2.jpg", "focus": "50% 0%" },
+          { "file": "grand-theft-auto-4.jpg", "focus": "50% 25%" }
+        ]
+      }
+    ]
   }
 ]
