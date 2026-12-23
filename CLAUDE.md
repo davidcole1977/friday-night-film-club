@@ -56,6 +56,7 @@ Every push to `main` builds the site on GitHub and publishes `dist/`, so merge a
 - No verdicts, ratings or press quotes.
 - `fit.js` sizes every big title to the exact width of the photos and decides where long titles break. Don't set title sizes or line breaks by hand.
 - In links to a night, the text and each still are separate links. The blank space around them must not be clickable.
+- Links dim to `--dim` on hover. No underlines: they cut through large titles that run over two lines.
 - On the index, a night's stills stack at full width up to 760px, and sit side by side from 761px. Night pages keep their pairs at every width.
 
 ### Title colours
