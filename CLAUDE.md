@@ -26,6 +26,8 @@ To try out an idea, add a new page to `mockups-poster/`, as with `image-grids.ht
 
 Every push to `main` builds the site on GitHub and publishes `dist/`, so merge and push only when asked. The mockups are no longer published, only previewed locally.
 
+After a push, check that the new pages load on the live site, as publishing can fail on GitHub's side even when the build works. If so, the owner can re-run it: on the repository's Actions page, open the failed run by clicking its title, then "Re-run jobs". Claude can't, as the `gh` tool isn't installed.
+
 ### Decisions about the build
 
 - Node only, with no packages. In Claude's shell, Node may not be on the path: use `/usr/local/bin/node`.
@@ -46,8 +48,8 @@ Every push to `main` builds the site on GitHub and publishes `dist/`, so merge a
 ### Adding a night
 
 1. Add it to `nights.json`. `id` becomes its address, so don't change it later.
-2. The date is the film night itself, a Friday. For nights from the Tumblr blog, use the Friday on or before the post.
-3. Check film credits, don't guess them. Ask the owner for the theme, who chose it, who chose each film, the date of the Tumblr post and the stills.
+2. The date is the film night itself, a Friday. For nights from the Tumblr blog, a rough date is fine: suggest one free Friday that fits the usual gap of two weeks, and move on. Posts often went up a week or more after the night, so the post date is only a guide.
+3. Check film credits, don't guess them. Ask the owner for the theme, who chose it and who chose each film. Nights not from the Tumblr blog also need stills from the owner.
    - The club is Scott Campbell and David Cole. "Scott" and "David" mean them.
    - Ask who chose each theme and film one question at a time, not as a list.
    - Use "TBC" for a name that isn't known yet. It shows on the site for films, but not for themes.
@@ -55,9 +57,9 @@ Every push to `main` builds the site on GitHub and publishes `dist/`, so merge a
 
 ### Nights still to add
 
-The Tumblr export is in `~/Downloads/e4e0edfb85c4a39141caa810454cd19a4491c9f1a164816a0e35a4cae5a1c9dc`: 91 posts, one per film, each with a poster and four stills. The posts don't name the films or say who chose them. 30 films aren't on the site yet, because their dates or themes are unclear. Only the owner can settle these, so don't guess. Take each one off this list once it has been added.
+The Tumblr export is in `~/Downloads/e4e0edfb85c4a39141caa810454cd19a4491c9f1a164816a0e35a4cae5a1c9dc`: 91 posts, one per film, each with a poster and four stills. The posts don't name the films or say who chose them. 30 films aren't on the site yet, because their dates or themes are unclear. Only the owner can settle the themes and which films go together, so don't guess. Take each one off this list once it has been added.
 
-**Theme known, date unknown.** All were posted on 21 Dec 2024, so the post date doesn't help:
+**Theme known, date needed.** All were posted on 21 Dec 2024, so the post date doesn't help. The earliest night on the site is 6 Dec 2024, so suggest 22 Nov 2024 next, then keep going back two weeks at a time:
 
 - Blaxploitation: Blacula, Coonskin
 - French new wave: Bande à part, Alphaville
@@ -159,6 +161,7 @@ Agreed one number at a time, using `mockups-poster/image-grids.html`, and set in
 ## Later
 
 - Add the remaining Tumblr nights, listed under "Nights still to add".
-- Replace the stills that are too small for their slots. The worst are in Filth, Godzilla Minus One, Together and El Topo.
+- Replace the stills that are too small for their slots. The worst are in Filth, Godzilla Minus One, Together, El Topo, Body Melt and Grand Theft Auto.
+- Replace `fire-walk-with-me-3.jpg`, which has a Blu-ray.com watermark. The page crops nearly all of it out.
 - Settle the image questions above.
 - Find a home for the links All the Films and About the Eejits. The footer has been suggested.
