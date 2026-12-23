@@ -4,11 +4,13 @@ Website for Friday Night Film Club.
 
 ## Live site
 
-The mockups are published at https://davidcole1977.github.io/friday-night-film-club/. The site updates by itself whenever a change to `mockups-poster/` is pushed to `main`.
+https://davidcole1977.github.io/friday-night-film-club/
+
+Every push to `main` builds the site on GitHub and publishes it. If something in the data is wrong, the build fails and the live site stays as it was: the Actions tab on GitHub shows what to fix.
 
 ## Building the site
 
-The real site is generated from `nights.json` and isn't published yet. It needs [Node.js](https://nodejs.org) and nothing else:
+The site is generated from `nights.json`. To build it on your own computer, you need [Node.js](https://nodejs.org) and nothing else:
 
 ```bash
 node build.js
@@ -21,7 +23,9 @@ This writes the finished pages to `dist/`. Preview them with the `site` server i
 - `templates/`: the HTML, with `index.js` for the index, `night.js` for a film night and `base.js` for what they share
 - `site/`: the CSS and browser script
 
-## Mockup tools
+## Mockups
+
+The original mockups are in `mockups-poster/`, kept for reference. They aren't published: view them with the `mockups-poster` server in `.claude/launch.json` (port 4174).
 
 On any mockup page, press **B** to show or hide the mockup tools. They're hidden by default, including each time a page loads.
 
