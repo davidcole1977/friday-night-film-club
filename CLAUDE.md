@@ -92,7 +92,7 @@ The Tumblr export is in `~/Downloads/e4e0edfb85c4a39141caa810454cd19a4491c9f1a16
 - "Bande a part" is spelt without its accent on purpose: in the big title, the accent on the "À" ran into the "Selected by" line. The owner chose this over adding space above accented titles.
 - On the index, the theme title and each still link to the night, as separate links. The film names are plain text, and so is "Previous theme" on the night pages, where only the title below it links. The blank space around them must not be clickable.
 - Links dim to `--dim` on hover. No underlines: they cut through large titles that run over two lines.
-- On the index, a two-film night's stills stack at full width up to 760px, and sit side by side from 761px. A night with three films keeps the same layout at every width: two side by side, then one at full width. The owner didn't like three stacked. Night pages keep their pairs at every width.
+- On the index, a two-film night's stills stack at full width up to 760px, and sit side by side from 761px. A night with three films keeps the same layout at every width: two side by side, then one at full width. The owner didn't like three stacked. The CSS does this for any night with more than two films, but there are none with four or more yet, so check with the owner when one comes up. Night pages keep their pairs at every width.
 
 ### Title colours
 
