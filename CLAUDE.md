@@ -6,10 +6,7 @@ This file holds decisions and reasons that the code doesn't show. Exact sizes, s
 
 ## At the start of every session
 
-Remind the owner of these two things, briefly, then get on with whatever they asked for:
-
-1. **Their to-do list**, below. List every item still on it.
-2. **The unthemed films.** Ask if they can say who chose any of the films still marked "TBC" in `nights.json`, or remember a theme (see "Unthemed films"). Stop once there are none.
+Remind the owner of their to-do list, below, briefly, then get on with whatever they asked for. List every item still on it.
 
 ### The owner's to-do list
 
@@ -69,7 +66,7 @@ After a push, check that the new pages load on the live site, as publishing can 
 
 21 films from the Tumblr blog have a page each, because nobody remembers their themes, their dates or which were watched together. Only the owner can settle these, so don't guess.
 
-- `theme`, the night's `chosenBy` and `date` are all `null`, and there must be exactly one film. The film's `chosenBy` is "TBC" until the owner confirms it.
+- `theme`, the night's `chosenBy` and `date` are all `null`, and there must be exactly one film. The film's own `chosenBy` is filled in as usual.
 - The page has no theme or date at the top. The index shows only the still and the film title, as the owner didn't like the word "Unthemed" there. Links to these pages say "Previous film".
 - They come last on the index, in the order they were posted.
 - If a theme turns up, move the films into a proper night. Their old addresses will stop working, so tell the owner.
