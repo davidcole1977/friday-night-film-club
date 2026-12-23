@@ -36,6 +36,7 @@ Preview with the `mockups-poster` server in `.claude/launch.json` (port 4174). T
 
 - **It must work for any film.** No type sizes, spacing or tweaks for one particular film. If something doesn't fit, change the rule or the content.
 - **Same role, same style.** When changing an element, change everything that does the same job. Use the shared CSS variables.
+- **Spacing means the CSS values.** Matching gaps means giving them the same CSS value. Don't trim text or adjust values to make gaps match by eye unless asked.
 - Don't make all the text scale with the screen. Only large type does.
 - Black page, no site header. Each night just has a small "All the nights" link to the index, top left.
 - "Chosen by **Name**" goes above each film title, naming the club member who picked the film.

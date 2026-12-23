@@ -14,6 +14,10 @@ ul { list-style: none; }
 .stills img, .night img { width: 100%; object-fit: cover; object-position: var(--focus, 50% 50%); }
 
 :root { --gap: 8px; --space: clamp(128px, 22vw, 220px); /* between every section */ --edge: 32px; /* page top and bottom */ --bg: #0e0c0c; --fg: #ece8de; --dim: #aaa49a; }
+/* The gap between photos and the text below them, and between a film title and
+   its credits. Set only here, for every film on every page. */
+:root { --title-gap: 48px; }
+@media (max-width: 760px) { :root { --title-gap: 32px; } }
 /* Supporting text: --text for film details and the line above a title,
    --label for the small labels, --back for the link back to the index. On large screens they join a 1.6 scale with
    the biggest fixed sizes: 15 label, 24 text, 60 date, 96 previous night. */
@@ -44,9 +48,9 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
 .over { text-align: center; text-transform: uppercase; font-size: var(--text); }
 .date { font-weight: 300; font-size: clamp(30px, 4.4vw, 60px); line-height: 1; letter-spacing: -.02em; text-align: center; margin-top: clamp(20px, 4vw, 48px); }
 .film .cast { padding-bottom: 20px; }
-.film .over { padding-top: 48px; }
+.film .over { padding-top: var(--title-gap); }
 .film h2 { color: var(--c, var(--fg)); margin-top: 24px; }
-.bill { font-family: "Six Caps", "League Gothic", Impact, sans-serif; text-transform: uppercase; text-align: center; font-size: 46px; line-height: 1.32; letter-spacing: .025em; word-spacing: .06em; max-width: 1060px; margin: 72px auto 0; color: var(--dim); text-wrap: balance; }
+.bill { font-family: "Six Caps", "League Gothic", Impact, sans-serif; text-transform: uppercase; text-align: center; font-size: 46px; line-height: 1.32; letter-spacing: .025em; word-spacing: .06em; max-width: 1060px; margin: var(--title-gap) auto 0; color: var(--dim); text-wrap: balance; }
 .bill span { white-space: nowrap; } /* keep names in one piece… */
 .bill .title { display: inline-block; white-space: normal; } /* …but wrap a film title that is too long for one line */
 /* Labels use the same face and size as the ones above each film: the narrow
@@ -60,7 +64,7 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
 /* A link to a night: the previous one at the foot of each page, and every one,
    with a still, on the index. */
 .night { display: block; text-align: center; font-size: var(--text); text-transform: uppercase; }
-.night img { margin-bottom: 48px; }
+.night img { margin-bottom: var(--title-gap); }
 .night b { display: block; max-width: 1060px; margin: 20px auto 0; font: 400 clamp(32px, 7.5vw, 96px)/.94 Anton, Impact, sans-serif; text-wrap: balance; }
 @media (max-width: 760px) {
   .col { width: calc(100% - 32px); }
@@ -69,11 +73,9 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
   .over { font-size: 15px; }
   .back a { font-size: 14px; }
   .film .cast { padding-bottom: 16px; }
-  .film .over { padding-top: 32px; }
   .film h2 { margin-top: 16px; }
-  .night img { margin-bottom: 32px; }
   .night b { margin-top: 12px; line-height: 1; }
-  .bill { margin-top: 48px; font-size: 32px; line-height: 1.32; letter-spacing: .04em; }
+  .bill { font-size: 32px; line-height: 1.32; letter-spacing: .04em; }
 }
 /* Four film details are too tight on phones, so length drops out. */
 @media (max-width: 520px) {
