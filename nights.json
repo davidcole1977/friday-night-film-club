@@ -1,0 +1,300 @@
+[
+  {
+    "id": "almodovar",
+    "theme": "Pedro Almodóvar",
+    "chosenBy": "Scott Campbell",
+    "date": "2026-12-11",
+    "films": [
+      {
+        "title": "Live Flesh",
+        "year": 1997,
+        "country": "Spain",
+        "minutes": 103,
+        "chosenBy": "Scott Campbell",
+        "colour": "#e3202e",
+        "credits": {
+          "directors": ["Pedro Almodóvar"],
+          "actors": ["Liberto Rabal", "Francesca Neri", "Javier Bardem", "Ángela Molina", "José Sancho", "Penélope Cruz"],
+          "writers": ["Pedro Almodóvar", "Ray Loriga", "Jorge Guerricaechevarría"],
+          "cinematographers": ["Affonso Beato"],
+          "editors": ["José Salcedo"],
+          "composers": ["Alberto Iglesias"]
+        },
+        "customCredits": [
+          { "label": "Based on the novel by", "people": ["Ruth Rendell"] }
+        ],
+        "stills": [
+          { "file": "live-flesh-9.webp" },
+          { "file": "live-flesh-8.jpg" },
+          { "file": "live-flesh-3.jpg" },
+          { "file": "live-flesh-7.jpg" },
+          { "file": "live-flesh-10.webp" },
+          { "file": "live-flesh-2.jpg" }
+        ]
+      },
+      {
+        "title": "Bad Education",
+        "year": 2004,
+        "country": "Spain",
+        "minutes": 105,
+        "chosenBy": "David Cole",
+        "colour": "#f0338a",
+        "credits": {
+          "directors": ["Pedro Almodóvar"],
+          "actors": ["Gael García Bernal", "Fele Martínez", "Daniel Giménez Cacho", "Lluís Homar", "Francisco Boira", "Javier Cámara"],
+          "writers": ["Pedro Almodóvar"],
+          "cinematographers": ["José Luis Alcaine"],
+          "editors": ["José Salcedo"],
+          "composers": ["Alberto Iglesias"]
+        },
+        "stills": [
+          { "file": "bad-education-9.jpg" },
+          { "file": "bad-education-6.jpg" },
+          { "file": "bad-education-5.jpg", "focus": "100% 50%" },
+          { "file": "bad-education-11.jpg", "focus": "50% 10%" },
+          { "file": "bad-education-2.jpg" },
+          { "file": "bad-education-4.jpg" },
+          { "file": "bad-education-10.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eighties",
+    "theme": "The most eighties film ever",
+    "chosenBy": "David Cole",
+    "date": "2026-10-16",
+    "films": [
+      {
+        "title": "Caddyshack",
+        "year": 1980,
+        "country": "USA",
+        "minutes": 98,
+        "chosenBy": "Scott Campbell",
+        "colour": "#5cae77",
+        "credits": {
+          "directors": ["Harold Ramis"],
+          "actors": ["Chevy Chase", "Rodney Dangerfield", "Ted Knight", "Michael O’Keefe", "Bill Murray"],
+          "writers": ["Brian Doyle-Murray", "Harold Ramis", "Douglas Kenney"],
+          "cinematographers": ["Stevan Larner"],
+          "editors": ["William C. Carruth"],
+          "composers": ["Johnny Mandel"]
+        },
+        "stills": [
+          { "file": "caddyshack-1.jpg" },
+          { "file": "caddyshack-2.jpg" },
+          { "file": "caddyshack-3.jpg" },
+          { "file": "caddyshack-4.webp", "focus": "50% 0%" },
+          { "file": "caddyshack-5.webp" },
+          { "file": "caddyshack-6.jpg" },
+          { "file": "caddyshack-7.webp" }
+        ]
+      },
+      {
+        "title": "The Breakfast Club",
+        "year": 1985,
+        "country": "USA",
+        "minutes": 97,
+        "chosenBy": "David Cole",
+        "colour": "#e8b5c6",
+        "credits": {
+          "directors": ["John Hughes"],
+          "actors": ["Emilio Estevez", "Paul Gleason", "Anthony Michael Hall", "Judd Nelson", "Molly Ringwald", "Ally Sheedy"],
+          "writers": ["John Hughes"],
+          "cinematographers": ["Thomas Del Ruth"],
+          "editors": ["Dede Allen"],
+          "composers": ["Keith Forsey"]
+        },
+        "stills": [
+          { "file": "the-breakfast-club-1.jpg" },
+          { "file": "the-breakfast-club-2.jpg" },
+          { "file": "the-breakfast-club-3.jpg", "focus": "50% 0%" },
+          { "file": "the-breakfast-club-8.jpg", "focus": "55% 0%" },
+          { "file": "the-breakfast-club-9.jpg", "focus": "50% 0%" },
+          { "file": "the-breakfast-club-4.jpg" },
+          { "file": "the-breakfast-club-5.jpg", "focus": "50% 0%" },
+          { "file": "the-breakfast-club-6.jpg", "focus": "15% 50%" },
+          { "file": "the-breakfast-club-7.jpg" },
+          { "file": "the-breakfast-club-10.webp" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "golden-age",
+    "theme": "The golden age of Hollywood",
+    "chosenBy": "David Cole",
+    "date": "2026-10-02",
+    "films": [
+      {
+        "title": "The Maltese Falcon",
+        "year": 1941,
+        "country": "USA",
+        "minutes": 101,
+        "chosenBy": "David Cole",
+        "credits": {
+          "directors": ["John Huston"],
+          "actors": ["Humphrey Bogart", "Mary Astor", "Gladys George", "Peter Lorre", "Sydney Greenstreet"],
+          "writers": ["John Huston"],
+          "cinematographers": ["Arthur Edeson"],
+          "editors": ["Thomas Richards"],
+          "composers": ["Adolph Deutsch"]
+        },
+        "customCredits": [
+          { "label": "Based on the novel by", "people": ["Dashiell Hammett"] }
+        ],
+        "stills": [
+          { "file": "maltese-falcon-1.webp", "focus": "50% 12%" },
+          { "file": "maltese-falcon-2.jpg" },
+          { "file": "maltese-falcon-3.jpg" },
+          { "file": "maltese-falcon-4.webp", "focus": "50% 40%" },
+          { "file": "maltese-falcon-5.webp" },
+          { "file": "maltese-falcon-6.webp", "focus": "50% 10%" },
+          { "file": "maltese-falcon-7.webp", "focus": "50% 10%" }
+        ]
+      },
+      {
+        "title": "On the Waterfront",
+        "year": 1954,
+        "country": "USA",
+        "minutes": 108,
+        "chosenBy": "Scott Campbell",
+        "credits": {
+          "directors": ["Elia Kazan"],
+          "actors": ["Marlon Brando", "Karl Malden", "Lee J. Cobb", "Rod Steiger", "Eva Marie Saint"],
+          "writers": ["Budd Schulberg"],
+          "cinematographers": ["Boris Kaufman"],
+          "editors": ["Gene Milford"],
+          "composers": ["Leonard Bernstein"]
+        },
+        "stills": [
+          { "file": "on-the-waterfront-1.jpg", "focus": "50% 15%" },
+          { "file": "on-the-waterfront-8.jpg" },
+          { "file": "on-the-waterfront-9.webp" },
+          { "file": "on-the-waterfront-4.jpg", "focus": "50% 5%" },
+          { "file": "on-the-waterfront-2.jpg" },
+          { "file": "on-the-waterfront-3.jpg" },
+          { "file": "on-the-waterfront-7.webp", "focus": "50% 0%" },
+          { "file": "on-the-waterfront-5.jpg", "focus": "50% 30%" },
+          { "file": "on-the-waterfront-6.webp" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tron",
+    "theme": "Tron",
+    "chosenBy": "Scott Campbell",
+    "date": "2026-07-24",
+    "films": [
+      {
+        "title": "Tron",
+        "year": 1982,
+        "country": "USA",
+        "minutes": 96,
+        "chosenBy": "Scott Campbell",
+        "colour": "#53b3f0",
+        "credits": {
+          "directors": ["Steven Lisberger"],
+          "actors": ["Jeff Bridges", "Bruce Boxleitner", "David Warner", "Cindy Morgan", "Barnard Hughes"],
+          "writers": ["Steven Lisberger"],
+          "cinematographers": ["Bruce Logan"],
+          "editors": ["Jeff Gourson"],
+          "composers": ["Wendy Carlos"]
+        },
+        "stills": [
+          { "file": "tron-1.jpg", "focus": "100% 50%" },
+          { "file": "tron-2.jpg" },
+          { "file": "tron-3.webp" },
+          { "file": "tron-4.webp", "focus": "60% 50%" },
+          { "file": "tron-5.webp" },
+          { "file": "tron-6.jpg" },
+          { "file": "tron-7.jpg", "focus": "50% 50%" },
+          { "file": "tron-8.webp" },
+          { "file": "tron-9.jpg", "focus": "0% 50%" }
+        ]
+      },
+      {
+        "title": "Tron: Legacy",
+        "year": 2010,
+        "country": "USA",
+        "minutes": 125,
+        "chosenBy": "Scott Campbell",
+        "colour": "#72dbdc",
+        "credits": {
+          "directors": ["Joseph Kosinski"],
+          "actors": ["Jeff Bridges", "Garrett Hedlund", "Olivia Wilde", "Bruce Boxleitner", "Michael Sheen"],
+          "writers": ["Edward Kitsis", "Adam Horowitz"],
+          "cinematographers": ["Claudio Miranda"],
+          "editors": ["James Haygood"],
+          "composers": ["Daft Punk"]
+        },
+        "stills": [
+          { "file": "tron-legacy-1.webp" },
+          { "file": "tron-legacy-2.jpg" },
+          { "file": "tron-legacy-3.jpg" },
+          { "file": "tron-legacy-4.jpg" },
+          { "file": "tron-legacy-5.jpg", "focus": "50% 10%" },
+          { "file": "tron-legacy-6.webp" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vampires",
+    "theme": "Vampires, but not the one with Gary Oldman, or the one with Brad Pitt, or Hammer Horror, or the Swedish one",
+    "chosenBy": "David Cole",
+    "date": "2025-11-28",
+    "films": [
+      {
+        "title": "What We Do in the Shadows",
+        "year": 2014,
+        "country": "New Zealand",
+        "minutes": 85,
+        "chosenBy": "David Cole",
+        "colour": "#fcbd56",
+        "credits": {
+          "directors": ["Jemaine Clement", "Taika Waititi"],
+          "actors": ["Jemaine Clement", "Taika Waititi", "Jonathan Brugh", "Cori Gonzalez-Macuer", "Stu Rutherford"],
+          "writers": ["Jemaine Clement", "Taika Waititi"],
+          "cinematographers": ["D. J. Stipsen", "Richard Bluck"],
+          "editors": ["Jonathan Woodford-Robinson", "Yana Gorskaya", "Tom Eagles"],
+          "composers": ["Plan 9"]
+        },
+        "stills": [
+          { "file": "what-we-do-in-the-shadows-1.jpg", "focus": "50% 60%" },
+          { "file": "what-we-do-in-the-shadows-2.jpg" },
+          { "file": "what-we-do-in-the-shadows-3.jpg" },
+          { "file": "what-we-do-in-the-shadows-4.jpg", "focus": "50% 85%" },
+          { "file": "what-we-do-in-the-shadows-5.jpg", "focus": "50% 0%" },
+          { "file": "what-we-do-in-the-shadows-6.webp", "focus": "35% 50%" }
+        ]
+      },
+      {
+        "title": "Shadow of the Vampire",
+        "year": 2000,
+        "country": "USA",
+        "minutes": 92,
+        "chosenBy": "Scott Campbell",
+        "colour": "#c8242b",
+        "credits": {
+          "directors": ["E. Elias Merhige"],
+          "actors": ["John Malkovich", "Willem Dafoe", "Cary Elwes", "Eddie Izzard", "Udo Kier", "Catherine McCormack"],
+          "writers": ["Steven Katz"],
+          "cinematographers": ["Lou Bogue"],
+          "editors": ["Chris Wyatt"],
+          "composers": ["Dan Jones"]
+        },
+        "stills": [
+          { "file": "shadow-of-the-vampire-1.webp", "focus": "50% 90%" },
+          { "file": "shadow-of-the-vampire-2.webp", "focus": "35% 50%" },
+          { "file": "shadow-of-the-vampire-3.jpg", "focus": "50% 60%" },
+          { "file": "shadow-of-the-vampire-4.webp", "focus": "50% 50%" },
+          { "file": "shadow-of-the-vampire-5.jpg" },
+          { "file": "shadow-of-the-vampire-6.webp" },
+          { "file": "shadow-of-the-vampire-7.jpg" }
+        ]
+      }
+    ]
+  }
+]

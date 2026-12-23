@@ -1,0 +1,93 @@
+/* Reset and base type */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+img, svg { display: block; }
+a { color: inherit; text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: .18em; text-decoration-thickness: .07em; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+ul { list-style: none; }
+.sans { font-family: "Helvetica Neue", Helvetica, "Inter Tight", Arial, sans-serif; }
+
+.stills { display: grid; gap: var(--gap); }
+.row { gap: var(--gap); }
+.stills img, .night img { width: 100%; object-fit: cover; object-position: var(--focus, 50% 50%); }
+
+:root { --gap: 8px; --space: clamp(128px, 22vw, 220px); /* between every section */ --edge: 32px; /* page top and bottom */ --bg: #0e0c0c; --fg: #ece8de; --dim: #aaa49a; }
+/* The gap between photos and the text below them, and between a film title and
+   its credits. Set only here, for every film on every page. */
+:root { --title-gap: 48px; }
+@media (max-width: 760px) { :root { --title-gap: 32px; } }
+/* Supporting text: --text for film details and the line above a title,
+   --label for the small labels, --back for the link back to the index. On large screens they join a 1.6 scale with
+   the biggest fixed sizes: 15 label, 24 text, 60 date, 96 previous night. */
+:root { --text: 19px; --label: 12px; --back: 15px; --credit-gap: 16px; /* between names in the credits */ }
+@media (min-width: 1200px) { :root { --text: 24px; --label: 15px; --back: 19px; --credit-gap: 20px; } }
+body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.3; }
+.col { width: min(1240px, 100% - 64px); margin-inline: auto; }
+.cast { display: flex; justify-content: space-between; gap: 10px 20px; text-align: center; text-transform: uppercase; font-weight: 700; font-size: var(--text); line-height: 1; letter-spacing: -.01em; text-wrap: balance; }
+.cast small { display: block; font-size: var(--label); font-weight: 400; margin-bottom: 2px; letter-spacing: .01em; }
+/* Image rows hold one or two images: full, half and half, or a 2/5 and 3/5
+   split. The 4:3 and 2:1 shapes make a 2/5 and 3/5 pair exactly equal in height. */
+.row { display: grid; }
+.half { grid-template-columns: 1fr 1fr; }
+.two-three { grid-template-columns: 2fr 3fr; }
+.three-two { grid-template-columns: 3fr 2fr; }
+.stills img, .night img { min-width: 0; aspect-ratio: 16 / 9; }
+.two-three img:first-child, .three-two img:last-child { aspect-ratio: 4 / 3; }
+.two-three img:last-child, .three-two img:first-child { aspect-ratio: 2 / 1; }
+.theme, .film, .night, .end .bill { margin-top: var(--space); }
+/* Trim the built-in space above and below large type, so gaps measure true. */
+.fit, .date, .night b { text-box: trim-both cap alphabetic; }
+.fit { font-family: Anton, "League Gothic", Impact, sans-serif; font-weight: 400; text-transform: uppercase; white-space: nowrap; line-height: 1.22; display: block; width: max-content; }
+.fit + .fit { margin-top: 16px; } /* between the lines of a title */
+/* The link back to the index. The section space below it is the theme's own. */
+.back { padding-top: var(--edge); }
+.back a { display: block; width: fit-content; position: relative; text-transform: uppercase; font-size: var(--back); line-height: 1; }
+.back a::after { content: ""; position: absolute; inset: -16px; } /* a bigger tap area */
+.over { text-align: center; text-transform: uppercase; font-size: var(--text); }
+.date { font-weight: 300; font-size: clamp(30px, 4.4vw, 60px); line-height: 1; letter-spacing: -.02em; text-align: center; margin-top: clamp(20px, 4vw, 48px); }
+.film .cast { padding-bottom: 20px; }
+.film .over { padding-top: var(--title-gap); }
+.film h2 { color: var(--c, var(--fg)); margin-top: 24px; }
+.bill { font-family: "Six Caps", "League Gothic", Impact, sans-serif; text-transform: uppercase; text-align: center; font-size: 46px; line-height: 1.32; letter-spacing: .025em; word-spacing: .06em; max-width: 1060px; margin: var(--title-gap) auto 0; color: var(--dim); text-wrap: balance; }
+/* Names have no space between them in the HTML, only a <wbr> so lines can still
+   break there. Half of --credit-gap goes on each side, so lines stay centred. */
+.film .bill span { padding-inline: calc(var(--credit-gap) / 2); -webkit-box-decoration-break: clone; box-decoration-break: clone; /* on every line, if a group wraps */ }
+.film .bill .group span { padding-inline: 0; } /* directors and the film title read as one, with ordinary spaces */
+.bill span { white-space: nowrap; } /* keep names in one piece… */
+.bill .group { white-space: normal; } /* …but let a group wrap if it is too long for one line */
+/* Labels use the same face and size as the ones above each film: the narrow
+   billing face is unreadable when small. Their bottom line sits on the same
+   baseline as the names, which is the browser's default. */
+.bill i { display: inline-block; font: 400 var(--label)/1 "Helvetica Neue", Helvetica, "Inter Tight", Arial, sans-serif; letter-spacing: .01em; word-spacing: 0; text-align: right; }
+.film .bill i { margin-right: calc(var(--credit-gap) / 2); } /* half the gap between names */
+.end .bill i { margin: 0 .5em 0 .8em; } /* the foot of the page has ordinary spaces as well */
+.badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 24px; color: var(--dim); }
+.badges li { display: flex; align-items: stretch; border: 2px solid; font-size: 11px; font-weight: 700; line-height: 1.1; text-transform: uppercase; }
+.badges b { background: var(--dim); color: var(--bg); font-size: 22px; line-height: 1; padding: 4px 7px; }
+.badges span { padding: 4px 8px; align-self: center; }
+.end { padding-bottom: var(--edge); }
+/* A link to a night: the previous one at the foot of each page, and every one,
+   with a still, on the index. */
+.night { display: block; text-align: center; font-size: var(--text); text-transform: uppercase; }
+.night img { margin-bottom: var(--title-gap); }
+.night b { display: block; max-width: 1060px; margin: 20px auto 0; font: 400 clamp(32px, 7.5vw, 96px)/.94 Anton, Impact, sans-serif; text-wrap: balance; }
+@media (max-width: 760px) {
+  .col { width: calc(100% - 32px); }
+  .cast { font-size: 14px; gap: 8px; }
+  .fit + .fit { margin-top: 8px; }
+  .over { font-size: 15px; }
+  .back a { font-size: 14px; }
+  .film .cast { padding-bottom: 16px; }
+  .film h2 { margin-top: 16px; }
+  .night b { margin-top: 12px; line-height: 1; }
+  .bill { font-size: 32px; line-height: 1.32; letter-spacing: .04em; }
+}
+/* Four film details are too tight on phones, so length drops out. */
+@media (max-width: 520px) {
+  .film .length { display: none; }
+  /* Two directors stack, one name per line, in a box no wider than the names. */
+  .cast li:has(span) { width: min-content; flex-shrink: 0; }
+  .cast li span { white-space: nowrap; }
+}

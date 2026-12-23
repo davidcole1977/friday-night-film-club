@@ -1,0 +1,113 @@
+// Builds the website: reads nights.json, fills in the templates and writes the
+// finished pages to dist/. Run it with: node build.js
+import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { listParts } from './templates/html.js';
+import indexPage from './templates/index.js';
+import nightPage from './templates/night.js';
+
+// Link previews need full addresses, so the site has to know its own.
+const SITE_URL = 'https://davidcole1977.github.io/friday-night-film-club/';
+const here = import.meta.dirname;
+const dist = join(here, 'dist');
+
+// The order image rows come in, repeated for as long as there are stills.
+const ROWS = ['full', 'half', 'full', 'two-three'];
+
+function arrangeRows(stills) {
+  const rows = [];
+  for (let i = 0; i < stills.length;) {
+    const next = ROWS[rows.length % ROWS.length];
+    const layout = i === stills.length - 1 ? 'full' : next; // No partner left for a pair.
+    const count = layout === 'full' ? 1 : 2;
+    rows.push({ layout, stills: stills.slice(i, i + count) });
+    i += count;
+  }
+  return rows;
+}
+
+const CREDITS = ['directors', 'actors', 'writers', 'cinematographers', 'editors', 'composers'];
+
+function findProblems(nights) {
+  const problems = [];
+  const ids = new Set();
+  const isNames = list => Array.isArray(list) && list.every(name => typeof name === 'string' && name);
+  nights.forEach((night, i) => {
+    const where = night.id || `Night ${i + 1}`;
+    const check = (ok, message) => ok || problems.push(`${where}: ${message}`);
+    check(/^[a-z0-9-]+$/.test(night.id ?? ''), 'the id must be lowercase letters, numbers and hyphens');
+    check(night.id !== 'images', '"images" can\'t be used as an id');
+    check(!ids.has(night.id), 'another night has the same id');
+    ids.add(night.id);
+    for (const key of ['theme', 'chosenBy']) check(night[key], `${key} is missing`);
+    const date = new Date(`${night.date}T00:00:00Z`);
+    check(!isNaN(date) && date.toISOString().startsWith(night.date), `"${night.date}" is not a date like 2026-12-11`);
+    check(night.films?.length, 'there are no films');
+    for (const film of night.films ?? []) {
+      const checkFilm = (ok, message) => check(ok, `${film.title ?? 'a film'}: ${message}`);
+      for (const key of ['title', 'year', 'country', 'minutes', 'chosenBy']) checkFilm(film[key], `${key} is missing`);
+      checkFilm(film.credits?.directors?.length, 'directors are missing');
+      for (const [key, people] of Object.entries(film.credits ?? {})) {
+        checkFilm(CREDITS.includes(key), `"${key}" is not a standard credit`);
+        checkFilm(isNames(people), `${key} must be a list of names`);
+      }
+      for (const { label, people } of film.customCredits ?? []) {
+        checkFilm(label && isNames(people) && people.length, 'a custom credit needs a label and a list of people');
+      }
+      checkFilm(film.stills?.length, 'there are no stills');
+      for (const { file } of film.stills ?? []) {
+        checkFilm(file && existsSync(join(here, 'images', file)), `images/${file} doesn't exist`);
+      }
+    }
+  });
+  return problems;
+}
+
+const data = JSON.parse(readFileSync(join(here, 'nights.json'), 'utf8'));
+const problems = findProblems(data);
+if (problems.length) {
+  console.error(`The site wasn't built. Problems in nights.json:\n- ${problems.join('\n- ')}`);
+  process.exit(1);
+}
+
+// Add everything that can be worked out from the data.
+const nights = data
+  .toSorted((a, b) => b.date.localeCompare(a.date))
+  .map(night => ({
+    ...night,
+    shortDate: night.date.slice(2).split('-').reverse().join('.'),
+    filmTitles: listParts(night.films.map(film => film.title)).join(' '),
+    still: night.films[0].stills[0],
+    films: night.films.map(film => ({ ...film, rows: arrangeRows(film.stills) })),
+  }));
+
+const imageUrl = night => `${SITE_URL}images/${night.still.file}`;
+
+function writePage(folder, page) {
+  mkdirSync(join(dist, folder), { recursive: true });
+  writeFileSync(join(dist, folder, 'index.html'), String(page));
+}
+
+rmSync(dist, { recursive: true, force: true });
+cpSync(join(here, 'site'), dist, { recursive: true });
+for (const { file } of nights.flatMap(night => night.films).flatMap(film => film.stills)) {
+  cpSync(join(here, 'images', file), join(dist, 'images', file));
+}
+
+writePage('', indexPage({
+  nights,
+  root: './',
+  url: SITE_URL,
+  description: 'The films watched at Friday Night Film Club.',
+  image: imageUrl(nights[0]),
+}));
+nights.forEach((night, i) => writePage(night.id, nightPage({
+  night,
+  previous: nights[i + 1],
+  root: '../',
+  url: `${SITE_URL}${night.id}/`,
+  description: night.filmTitles,
+  image: imageUrl(night),
+})));
+
+console.log(`Built the index and ${nights.length} nights in dist/`);
