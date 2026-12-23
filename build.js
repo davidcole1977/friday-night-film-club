@@ -11,21 +11,35 @@ const SITE_URL = 'https://davidcole1977.github.io/friday-night-film-club/';
 const here = import.meta.dirname;
 const dist = join(here, 'dist');
 
-// The order image rows come in, repeated for as long as there are stills.
-const ROWS = ['full', 'half', 'full', 'two-three'];
-// The same for a night on the index, which has one still per film.
-const INDEX_ROWS = ['half', 'two-three'];
+// How a film's stills are laid out, by how many there are. Agreed one at a time
+// using mockups-poster/image-grids.html.
+const LAYOUTS = {
+  1: ['full'],
+  2: ['full', 'full'],
+  3: ['full', 'two-three'],
+  4: ['full', 'two-three', 'full'],
+  5: ['full', 'two-three', 'three-two'],
+  6: ['full', 'two-three', 'three-two', 'full'],
+  7: ['full', 'two-three', 'three-two', 'full', 'full'],
+  8: ['full', 'two-three', 'three-two', 'full', 'two-three'],
+  9: ['full', 'two-three', 'three-two', 'full', 'two-three', 'full'],
+  10: ['full', 'two-three', 'three-two', 'full', 'two-three', 'three-two'],
+};
+const MAX_STILLS = Math.max(...Object.keys(LAYOUTS));
 
-function arrangeRows(stills, pattern) {
-  const rows = [];
-  for (let i = 0; i < stills.length;) {
-    const next = pattern[rows.length % pattern.length];
-    const layout = i === stills.length - 1 ? 'full' : next; // No partner left for a pair.
-    const count = layout === 'full' ? 1 : 2;
-    rows.push({ layout, stills: stills.slice(i, i + count) });
-    i += count;
-  }
-  return rows;
+function arrangeRows(stills, layouts) {
+  let next = 0;
+  return layouts.map(layout => ({
+    layout,
+    stills: stills.slice(next, next += layout === 'full' ? 1 : 2),
+  }));
+}
+
+// On the index, a night has one still per film: in pairs, with any odd one out at
+// full width.
+function indexLayouts(count) {
+  const pairs = Array.from({ length: Math.floor(count / 2) }, (_, i) => i % 2 ? 'two-three' : 'half');
+  return count % 2 ? [...pairs, 'full'] : pairs;
 }
 
 const CREDITS = ['directors', 'actors', 'writers', 'cinematographers', 'editors', 'composers'];
@@ -57,6 +71,7 @@ function findProblems(nights) {
         checkFilm(label && isNames(people) && people.length, 'a custom credit needs a label and a list of people');
       }
       checkFilm(film.stills?.length, 'there are no stills');
+      checkFilm(!(film.stills?.length > MAX_STILLS), `there are ${film.stills?.length} stills, but the most is ${MAX_STILLS}`);
       for (const { file } of film.stills ?? []) {
         checkFilm(file && existsSync(join(here, 'images', file)), `images/${file} doesn't exist`);
       }
@@ -80,8 +95,8 @@ const nights = data
     shortDate: night.date.slice(2).split('-').reverse().join('.'),
     filmTitles: listParts(night.films.map(film => film.title)).join(' '),
     still: night.films[0].stills[0], // For link previews.
-    rows: arrangeRows(night.films.map(film => film.stills[0]), INDEX_ROWS),
-    films: night.films.map(film => ({ ...film, rows: arrangeRows(film.stills, ROWS) })),
+    rows: arrangeRows(night.films.map(film => film.stills[0]), indexLayouts(night.films.length)),
+    films: night.films.map(film => ({ ...film, rows: arrangeRows(film.stills, LAYOUTS[film.stills.length]) })),
   }));
 
 const imageUrl = night => `${SITE_URL}images/${night.still.file}`;

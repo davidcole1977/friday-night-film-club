@@ -26,7 +26,7 @@ Every push to `main` builds the site on GitHub and publishes `dist/`, so merge a
 - Pages are generated before publishing, not in the browser, so that shared links show the right preview. Test previews on the live site, as they need its full address (`SITE_URL` in `build.js`).
 - Anything that can be worked out isn't stored: short dates, plurals, "Previous theme", the list of film titles, the index images (the first still of each film), the link preview image (the first still of the first film).
 - Standard credits have fixed keys, and the templates supply their wording. Custom credits appear exactly as written, straight after the screenplay.
-- Image layout isn't in the data. Rows follow a repeating pattern (`ROWS` in `build.js`), a first version to improve later.
+- Image layout isn't in the data. It depends only on how many stills a film has (`LAYOUTS` in `build.js`).
 - Stills count as decoration, so their `alt` is empty and the data has no descriptions. The owner decided this knowingly.
 - Use the `html` tag in templates: it makes values safe, joins lists and skips empty values.
 
@@ -75,20 +75,35 @@ The templates already do this; keep it if you change them.
 ## Images
 
 - Use film stills. No posters as a rule; a few publicity shots have been accepted because they look good.
-- Up to about 10 per film. A little cropping is fine.
+- Up to 10 per film. A little cropping is fine.
 
 ### Rows
 
-The build decides the rows, so only the order of the stills can be chosen. These rules are for choosing that order and for improving the pattern.
+The build decides the rows, so only the order of the stills can be chosen. These rules are for choosing that order.
 
 - One or two images per row: `full`, `half` (50-50), `two-three` (2/5 + 3/5) or `three-two` (3/5 + 2/5).
 - **Never stack two 50-50 rows.** Make one of them 2/5 + 3/5.
 - Give full-width rows to large, sharp images and to group scenes that need the space. Put small, soft or squarer images in pairs.
 - In uneven rows, single faces crop well. Avoid shots with people right across the frame.
 
+### Layout by number of images
+
+Agreed one number at a time, using `mockups-poster/image-grids.html`, and set in `LAYOUTS` in `build.js`.
+
+- **Always start with a full-width image.** This is a hard rule.
+- **1 image:** full width.
+- **2 images:** both full width, stacked.
+- **3 images:** full width, then 2/5 + 3/5. Chosen over 50-50, and over 1/3 + 2/3, whose square slot crops too much for most stills.
+- **4 images:** full width, 2/5 + 3/5, full width.
+- **5 images:** full width, 2/5 + 3/5, 3/5 + 2/5.
+- **6 images:** full width, 2/5 + 3/5, 3/5 + 2/5, full width.
+- **7 images:** full width, 2/5 + 3/5, 3/5 + 2/5, full width, full width. Chosen over three rows of pairs in a row, and over alternating full width and pairs. End on two contrasting stills, such as a group shot then a close-up.
+- **8 images:** full width, 2/5 + 3/5, 3/5 + 2/5, full width, 2/5 + 3/5.
+- **9 images:** full width, 2/5 + 3/5, 3/5 + 2/5, full width, 2/5 + 3/5, full width. The longest of all, so prefer 8 or 10.
+- **10 images:** full width, 2/5 + 3/5, 3/5 + 2/5, full width, 2/5 + 3/5, 3/5 + 2/5. This is the most a film can have.
+
 ### Still to decide
 
-- Row order: alternate one big image and one pair, or one big image then two pairs (as on The Breakfast Club)?
 - Very wide films lose their sides in the 16:9 full-width slot (about a fifth on Tron). Add a wider slot?
 - Squarer photos lose their top or bottom at full width. Always put them in pairs?
 - A minimum image size for full-width rows?
@@ -104,5 +119,5 @@ The build decides the rows, so only the order of the stills can be chosen. These
 
 ## Later
 
-- Agree the image row rules above.
+- Settle the image questions above.
 - Find a home for the links All the Films and About the Eejits. The footer has been suggested.
