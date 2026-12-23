@@ -24,7 +24,7 @@ Every push to `main` builds the site on GitHub and publishes `dist/`, so merge a
 
 - Node only, with no packages. In Claude's shell, Node may not be on the path: use `/usr/local/bin/node`.
 - Pages are generated before publishing, not in the browser, so that shared links show the right preview. Test previews on the live site, as they need its full address (`SITE_URL` in `build.js`).
-- Anything that can be worked out isn't stored: short dates, plurals, "Previous night", the list of film titles, the index image (the first still of the first film).
+- Anything that can be worked out isn't stored: short dates, plurals, "Previous night", the list of film titles, the index images (the first still of each film), the link preview image (the first still of the first film).
 - Standard credits have fixed keys, and the templates supply their wording. Custom credits appear exactly as written, straight after the screenplay.
 - Image layout isn't in the data. Rows follow a repeating pattern (`ROWS` in `build.js`), a first version to improve later.
 - Stills count as decoration, so their `alt` is empty and the data has no descriptions. The owner decided this knowingly.
@@ -55,6 +55,8 @@ Every push to `main` builds the site on GitHub and publishes `dist/`, so merge a
 - Film details are director, year, country and length. List one main country only. On phones, length is hidden, not country.
 - No verdicts, ratings or press quotes.
 - `fit.js` sizes every big title to the exact width of the photos and decides where long titles break. Don't set title sizes or line breaks by hand.
+- In links to a night, the text and each still are separate links. The blank space around them must not be clickable.
+- On the index, a night's stills stack at full width up to 760px, and sit side by side from 761px. Night pages keep their pairs at every width.
 
 ### Title colours
 
@@ -93,7 +95,7 @@ The build decides the rows, so only the order of the stills can be chosen. These
 ### Adding stills
 
 1. Copy them to `images/` as `film-title-1.jpg`, `film-title-2.jpg` and so on. Convert AVIF to JPEG (`sips` can do this).
-2. List them in `nights.json` in display order, using the row rules to decide which land in the big slots. The first still of the first film is also the index and link preview image.
+2. List them in `nights.json` in display order, using the row rules to decide which land in the big slots. A film's first still also appears on the index, and the first film's is the link preview image.
 3. Set `focus` (an `object-position` value) where the default centre crop cuts off a head or something important.
 4. Choose the title colour.
 5. Check phone, tablet and desktop widths. Reordering stills changes their slots, so check the crops again.

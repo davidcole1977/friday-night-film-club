@@ -1,7 +1,7 @@
 // A film night.
 import { html, listParts } from './html.js';
 import base from './base.js';
-import still from './still.js';
+import rows from './rows.js';
 
 const plural = (people, one, many) => people.length > 1 ? many : one;
 
@@ -37,11 +37,7 @@ const directorNames = directors => directors.length === 1
 
 const film = (film, root) => html`<article class="film col"${film.colour && html` style="--c:${film.colour}"`}>
 <ul class="cast"><li><small>${plural(film.credits.directors, 'Director', 'Directors')}</small>${directorNames(film.credits.directors)}</li><li><small>Year</small>${film.year}</li><li><small>Country</small>${film.country}</li><li class="length"><small>Length</small>${film.minutes} min</li></ul>
-<div class="stills">
-${film.rows.map(({ layout, stills }) => html`  <div class="row ${layout}">
-${stills.map(image => html`    ${still(image, root)}
-`)}  </div>
-`)}</div>
+${rows(film.rows, root)}
 <p class="over">Chosen by <b>${film.chosenBy}</b></p>
 <div class="fit-box"><h2 class="fit">${film.title}</h2></div>
 ${credits(film)}
@@ -57,5 +53,5 @@ export default ({ night, previous, ...page }) => base({
 <p class="date"><time datetime="${night.date}">${night.shortDate}</time></p>
 </div>
 ${night.films.map(item => film(item, page.root))}`,
-  previous: previous && html`<a class="night" href="${page.root}${previous.id}/">Previous night <b>${previous.theme}</b></a>`,
+  previous: previous && html`<p class="night"><a href="${page.root}${previous.id}/">Previous night</a> <b><a href="${page.root}${previous.id}/">${previous.theme}</a></b></p>`,
 });

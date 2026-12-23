@@ -1,7 +1,7 @@
 // The index: every night, newest first.
 import { html } from './html.js';
 import base from './base.js';
-import still from './still.js';
+import rows from './rows.js';
 
 export default ({ nights, ...page }) => base({
   ...page,
@@ -10,6 +10,9 @@ export default ({ nights, ...page }) => base({
 <div class="fit-box"><h1 class="fit">Friday Night Film Club</h1></div>
 </div>
 <ul class="col">
-${nights.map(night => html`<li><a class="night" href="${night.id}/">${still(night.still, page.root)}${night.filmTitles} <b>${night.theme}</b></a></li>
+${nights.map(night => html`<li class="night">
+${rows(night.rows, page.root, `${night.id}/`)}
+<a href="${night.id}/">${night.filmTitles}</a> <b><a href="${night.id}/">${night.theme}</a></b>
+</li>
 `)}</ul>`,
 });

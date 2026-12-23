@@ -11,7 +11,7 @@ ul { list-style: none; }
 
 .stills { display: grid; gap: var(--gap); }
 .row { gap: var(--gap); }
-.stills img, .night img { width: 100%; object-fit: cover; object-position: var(--focus, 50% 50%); }
+.stills img { width: 100%; object-fit: cover; object-position: var(--focus, 50% 50%); }
 
 :root { --gap: 8px; --space: clamp(128px, 22vw, 220px); /* between every section */ --edge: 32px; /* page top and bottom */ --bg: #0e0c0c; --fg: #ece8de; --dim: #aaa49a; }
 /* The gap between photos and the text below them, and between a film title and
@@ -33,9 +33,10 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
 .half { grid-template-columns: 1fr 1fr; }
 .two-three { grid-template-columns: 2fr 3fr; }
 .three-two { grid-template-columns: 3fr 2fr; }
-.stills img, .night img { min-width: 0; aspect-ratio: 16 / 9; }
-.two-three img:first-child, .three-two img:last-child { aspect-ratio: 4 / 3; }
-.two-three img:last-child, .three-two img:first-child { aspect-ratio: 2 / 1; }
+.row > * { min-width: 0; }
+.stills img { aspect-ratio: var(--shape, 16 / 9); }
+.two-three > :first-child, .three-two > :last-child { --shape: 4 / 3; }
+.two-three > :last-child, .three-two > :first-child { --shape: 2 / 1; }
 .theme, .film, .night, .end .bill { margin-top: var(--space); }
 /* Trim the built-in space above and below large type, so gaps measure true. */
 .fit, .date, .night b { text-box: trim-both cap alphabetic; }
@@ -68,10 +69,11 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
 .badges b { background: var(--dim); color: var(--bg); font-size: 22px; line-height: 1; padding: 4px 7px; }
 .badges span { padding: 4px 8px; align-self: center; }
 .end { padding-bottom: var(--edge); }
-/* A link to a night: the previous one at the foot of each page, and every one,
-   with a still, on the index. */
-.night { display: block; text-align: center; font-size: var(--text); text-transform: uppercase; }
-.night img { margin-bottom: var(--title-gap); }
+/* Links to a night: the previous one at the foot of each page, and every one,
+   with a still from each film, on the index. The text and each still are separate
+   links, so the blank space around them can't be clicked. */
+.night { text-align: center; font-size: var(--text); text-transform: uppercase; }
+.night .stills { margin-bottom: var(--title-gap); }
 .night b { display: block; max-width: 1060px; margin: 20px auto 0; font: 400 clamp(32px, 7.5vw, 96px)/.94 Anton, Impact, sans-serif; text-wrap: balance; }
 @media (max-width: 760px) {
   .col { width: calc(100% - 32px); }
@@ -82,6 +84,9 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
   .film .cast { padding-bottom: 16px; }
   .film h2 { margin-top: 16px; }
   .night b { margin-top: 12px; line-height: 1; }
+  /* Stills on the index stack, each at full width. */
+  .night .row { grid-template-columns: 1fr; }
+  .night .row > * { --shape: 16 / 9; }
   .bill { font-size: 32px; line-height: 1.32; letter-spacing: .04em; }
 }
 /* Four film details are too tight on phones, so length drops out. */

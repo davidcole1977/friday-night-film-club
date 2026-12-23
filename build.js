@@ -13,11 +13,13 @@ const dist = join(here, 'dist');
 
 // The order image rows come in, repeated for as long as there are stills.
 const ROWS = ['full', 'half', 'full', 'two-three'];
+// The same for a night on the index, which has one still per film.
+const INDEX_ROWS = ['half', 'two-three'];
 
-function arrangeRows(stills) {
+function arrangeRows(stills, pattern) {
   const rows = [];
   for (let i = 0; i < stills.length;) {
-    const next = ROWS[rows.length % ROWS.length];
+    const next = pattern[rows.length % pattern.length];
     const layout = i === stills.length - 1 ? 'full' : next; // No partner left for a pair.
     const count = layout === 'full' ? 1 : 2;
     rows.push({ layout, stills: stills.slice(i, i + count) });
@@ -77,8 +79,9 @@ const nights = data
     ...night,
     shortDate: night.date.slice(2).split('-').reverse().join('.'),
     filmTitles: listParts(night.films.map(film => film.title)).join(' '),
-    still: night.films[0].stills[0],
-    films: night.films.map(film => ({ ...film, rows: arrangeRows(film.stills) })),
+    still: night.films[0].stills[0], // For link previews.
+    rows: arrangeRows(night.films.map(film => film.stills[0]), INDEX_ROWS),
+    films: night.films.map(film => ({ ...film, rows: arrangeRows(film.stills, ROWS) })),
   }));
 
 const imageUrl = night => `${SITE_URL}images/${night.still.file}`;
