@@ -48,6 +48,7 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
 .back a::after { content: ""; position: absolute; inset: -16px; } /* a bigger tap area */
 .over { text-align: center; text-transform: uppercase; font-size: var(--text); }
 .date { font-weight: 300; font-size: clamp(30px, 4.4vw, 60px); line-height: 1; letter-spacing: -.02em; text-align: center; margin-top: clamp(20px, 4vw, 48px); }
+.cast li span, .cast .length { white-space: nowrap; } /* never split a director's name or the length */
 .film .cast { padding-bottom: 20px; }
 .film .over { padding-top: var(--title-gap); }
 .film h2 { color: var(--c, var(--fg)); margin-top: 24px; }
@@ -98,5 +99,4 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
   .film .length { display: none; }
   /* Two directors stack, one name per line, in a box no wider than the names. */
   .cast li:has(span) { width: min-content; flex-shrink: 0; }
-  .cast li span { white-space: nowrap; }
 }

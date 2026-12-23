@@ -60,6 +60,116 @@
     ]
   },
   {
+    "id": "patrick-stewart",
+    "theme": "Sir Patrick Stewart",
+    "chosenBy": "TBC",
+    "date": "2026-11-27",
+    "films": [
+      {
+        "title": "Excalibur",
+        "year": 1981,
+        "country": "UK",
+        "minutes": 140,
+        "chosenBy": "TBC",
+        "colour": "#d3c285",
+        "credits": {
+          "directors": ["John Boorman"],
+          "actors": ["Nigel Terry", "Helen Mirren", "Nicholas Clay", "Cherie Lunghi", "Paul Geoffrey", "Nicol Williamson"],
+          "writers": ["Rospo Pallenberg", "John Boorman"],
+          "cinematographers": ["Alex Thomson"],
+          "editors": ["John Merritt"],
+          "composers": ["Trevor Jones"]
+        },
+        "customCredits": [
+          { "label": "Based on Le Morte d’Arthur by", "people": ["Thomas Malory"] }
+        ],
+        "stills": [
+          { "file": "excalibur-1.jpg", "focus": "50% 0%" },
+          { "file": "excalibur-4.jpg", "focus": "0% 50%" },
+          { "file": "excalibur-2.jpg", "focus": "50% 0%" },
+          { "file": "excalibur-3.jpg" }
+        ]
+      },
+      {
+        "title": "Star Trek: First Contact",
+        "year": 1996,
+        "country": "USA",
+        "minutes": 111,
+        "chosenBy": "TBC",
+        "colour": "#77a4e8",
+        "credits": {
+          "directors": ["Jonathan Frakes"],
+          "actors": ["Patrick Stewart", "Jonathan Frakes", "Brent Spiner", "LeVar Burton", "Michael Dorn", "Alfre Woodard", "James Cromwell", "Alice Krige"],
+          "writers": ["Brannon Braga", "Ronald D. Moore"],
+          "cinematographers": ["Matthew F. Leonetti"],
+          "editors": ["John W. Wheeler"],
+          "composers": ["Jerry Goldsmith"]
+        },
+        "customCredits": [
+          { "label": "Story by", "people": ["Rick Berman", "Brannon Braga", "Ronald D. Moore"] }
+        ],
+        "stills": [
+          { "file": "first-contact-3.jpg" },
+          { "file": "first-contact-2.jpg" },
+          { "file": "first-contact-1.jpg" },
+          { "file": "first-contact-4.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "herzog",
+    "theme": "Werner Herzog",
+    "chosenBy": "TBC",
+    "date": "2026-10-23",
+    "films": [
+      {
+        "title": "Aguirre, the Wrath of God",
+        "year": 1972,
+        "country": "West Germany",
+        "minutes": 94,
+        "chosenBy": "TBC",
+        "colour": "#c3a977",
+        "credits": {
+          "directors": ["Werner Herzog"],
+          "actors": ["Klaus Kinski", "Helena Rojo", "Del Negro", "Ruy Guerra", "Peter Berling", "Cecilia Rivera"],
+          "writers": ["Werner Herzog"],
+          "cinematographers": ["Thomas Mauch"],
+          "editors": ["Beate Mainka-Jellinghaus"],
+          "composers": ["Popol Vuh"]
+        },
+        "stills": [
+          { "file": "aguirre-1.jpg" },
+          { "file": "aguirre-3.jpg" },
+          { "file": "aguirre-4.jpg", "focus": "50% 60%" },
+          { "file": "aguirre-2.jpg" }
+        ]
+      },
+      {
+        "title": "Fitzcarraldo",
+        "year": 1982,
+        "country": "West Germany",
+        "minutes": 157,
+        "chosenBy": "TBC",
+        "colour": "#7fa878",
+        "credits": {
+          "directors": ["Werner Herzog"],
+          "actors": ["Klaus Kinski", "Claudia Cardinale", "José Lewgoy", "Miguel Ángel Fuentes", "Paul Hittscher"],
+          "writers": ["Werner Herzog"],
+          "cinematographers": ["Thomas Mauch"],
+          "editors": ["Beate Mainka-Jellinghaus"],
+          "composers": ["Popol Vuh"]
+        },
+        "stills": [
+          { "file": "fitzcarraldo-1.jpg" },
+          { "file": "fitzcarraldo-2.jpg", "focus": "100% 50%" },
+          { "file": "fitzcarraldo-3.jpg" },
+          { "file": "fitzcarraldo-4.jpg" }
+        ]
+      }
+    ]
+  },
+  {
     "id": "eighties",
     "theme": "The most eighties film ever",
     "chosenBy": "David Cole",
@@ -182,6 +292,111 @@
     ]
   },
   {
+    "id": "hitchcock",
+    "theme": "Alfred Hitchcock",
+    "chosenBy": "TBC",
+    "date": "2026-09-18",
+    "films": [
+      {
+        "title": "Rear Window",
+        "year": 1954,
+        "country": "USA",
+        "minutes": 112,
+        "chosenBy": "TBC",
+        "colour": "#d98a5f",
+        "credits": {
+          "directors": ["Alfred Hitchcock"],
+          "actors": ["James Stewart", "Grace Kelly", "Wendell Corey", "Thelma Ritter", "Raymond Burr"],
+          "writers": ["John Michael Hayes"],
+          "cinematographers": ["Robert Burks"],
+          "editors": ["George Tomasini"],
+          "composers": ["Franz Waxman"]
+        },
+        "customCredits": [
+          { "label": "Based on the short story by", "people": ["Cornell Woolrich"] }
+        ],
+        "stills": [
+          { "file": "rear-window-2.jpg" },
+          { "file": "rear-window-1.jpg", "focus": "60% 50%" },
+          { "file": "rear-window-3.jpg", "focus": "50% 10%" },
+          { "file": "rear-window-4.jpg" }
+        ]
+      },
+      {
+        "title": "The Trouble with Harry",
+        "year": 1955,
+        "country": "USA",
+        "minutes": 99,
+        "chosenBy": "TBC",
+        "colour": "#e0a54f",
+        "credits": {
+          "directors": ["Alfred Hitchcock"],
+          "actors": ["Edmund Gwenn", "John Forsythe", "Shirley MacLaine"],
+          "writers": ["John Michael Hayes"],
+          "cinematographers": ["Robert Burks"],
+          "editors": ["Alma Macrorie"],
+          "composers": ["Bernard Herrmann"]
+        },
+        "customCredits": [
+          { "label": "Based on the novel by", "people": ["Jack Trevor Story"] }
+        ],
+        "stills": [
+          { "file": "the-trouble-with-harry-4.jpg" },
+          { "file": "the-trouble-with-harry-3.jpg", "focus": "40% 50%" },
+          { "file": "the-trouble-with-harry-2.jpg" },
+          { "file": "the-trouble-with-harry-1.jpg", "focus": "50% 0%" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pot-luck",
+    "theme": "Pot luck",
+    "chosenBy": "TBC",
+    "date": "2026-08-14",
+    "films": [
+      {
+        "title": "Child of Peach",
+        "year": 1987,
+        "country": "Taiwan",
+        "minutes": 96,
+        "chosenBy": "TBC",
+        "colour": "#57b8cd",
+        "credits": {
+          "directors": ["Chen Chun-liang", "Chao Chung-hsing"],
+          "actors": ["Lin Hsiao-lan"]
+        },
+        "stills": [
+          { "file": "child-of-peach-4.jpg" },
+          { "file": "child-of-peach-3.jpg", "focus": "70% 50%" },
+          { "file": "child-of-peach-1.jpg", "focus": "50% 40%" }
+        ]
+      },
+      {
+        "title": "Berberian Sound Studio",
+        "year": 2012,
+        "country": "UK",
+        "minutes": 92,
+        "chosenBy": "TBC",
+        "colour": "#c9935f",
+        "credits": {
+          "directors": ["Peter Strickland"],
+          "actors": ["Toby Jones", "Cosimo Fusco", "Antonio Mancino", "Fatma Mohamed", "Tonia Sotiropoulou"],
+          "writers": ["Peter Strickland"],
+          "cinematographers": ["Nic Knowland"],
+          "editors": ["Chris Dickens"],
+          "composers": ["Broadcast"]
+        },
+        "stills": [
+          { "file": "berberian-sound-studio-1.jpg" },
+          { "file": "berberian-sound-studio-4.jpg" },
+          { "file": "berberian-sound-studio-2.jpg" },
+          { "file": "berberian-sound-studio-3.jpg" }
+        ]
+      }
+    ]
+  },
+  {
     "id": "tron",
     "theme": "Tron",
     "chosenBy": "Scott Campbell",
@@ -241,6 +456,379 @@
     ]
   },
   {
+    "id": "rotoscoping",
+    "theme": "Rotoscoping",
+    "chosenBy": "TBC",
+    "date": "2026-07-10",
+    "films": [
+      {
+        "title": "Loving Vincent",
+        "year": 2017,
+        "country": "Poland",
+        "minutes": 95,
+        "chosenBy": "TBC",
+        "colour": "#dcae4a",
+        "credits": {
+          "directors": ["Dorota Kobiela", "Hugh Welchman"],
+          "actors": ["Robert Gulaczyk", "Douglas Booth", "Jerome Flynn", "Saoirse Ronan", "Helen McCrory", "Chris O’Dowd"],
+          "writers": ["Dorota Kobiela", "Hugh Welchman", "Jacek Dehnel"],
+          "cinematographers": ["Tristan Oliver", "Łukasz Żal"],
+          "editors": ["Dorota Kobiela", "Justyna Wierszynska"],
+          "composers": ["Clint Mansell"]
+        },
+        "stills": [
+          { "file": "loving-vincent-4.jpg" },
+          { "file": "loving-vincent-2.jpg" },
+          { "file": "loving-vincent-3.jpg", "focus": "50% 15%" },
+          { "file": "loving-vincent-1.png", "focus": "50% 40%" }
+        ]
+      },
+      {
+        "title": "Waking Life",
+        "year": 2001,
+        "country": "USA",
+        "minutes": 101,
+        "chosenBy": "TBC",
+        "colour": "#f0e783",
+        "credits": {
+          "directors": ["Richard Linklater"],
+          "actors": ["Wiley Wiggins", "Ethan Hawke", "Julie Delpy", "Kim Krizan", "Timothy “Speed” Levitch"],
+          "writers": ["Richard Linklater"],
+          "cinematographers": ["Richard Linklater", "Tommy Pallotta"],
+          "editors": ["Sandra Adair"],
+          "composers": ["Glover Gill"]
+        },
+        "stills": [
+          { "file": "waking-life-1.jpg" },
+          { "file": "waking-life-4.jpg", "focus": "100% 50%" },
+          { "file": "waking-life-3.jpg", "focus": "50% 0%" },
+          { "file": "waking-life-2.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "inspired-by-other-movies",
+    "theme": "Movies inspired by other movies",
+    "chosenBy": "TBC",
+    "date": "2026-06-26",
+    "films": [
+      {
+        "title": "Paprika",
+        "year": 2006,
+        "country": "Japan",
+        "minutes": 90,
+        "chosenBy": "TBC",
+        "colour": "#d8281c",
+        "credits": {
+          "directors": ["Satoshi Kon"],
+          "actors": ["Megumi Hayashibara", "Tōru Emori", "Katsunosuke Hori", "Tōru Furuya", "Akio Otsuka", "Koichi Yamadera"],
+          "writers": ["Seishi Minakami", "Satoshi Kon"],
+          "cinematographers": ["Michiya Katou"],
+          "editors": ["Takeshi Seyama"],
+          "composers": ["Susumu Hirasawa"]
+        },
+        "customCredits": [
+          { "label": "Based on the novel by", "people": ["Yasutaka Tsutsui"] }
+        ],
+        "stills": [
+          { "file": "paprika-2.jpg" },
+          { "file": "paprika-1.jpg", "focus": "70% 50%" },
+          { "file": "paprika-4.jpg" },
+          { "file": "paprika-3.jpg" }
+        ]
+      },
+      {
+        "title": "Inception",
+        "year": 2010,
+        "country": "USA",
+        "minutes": 148,
+        "chosenBy": "TBC",
+        "colour": "#c9a878",
+        "credits": {
+          "directors": ["Christopher Nolan"],
+          "actors": ["Leonardo DiCaprio", "Ken Watanabe", "Joseph Gordon-Levitt", "Marion Cotillard", "Elliot Page", "Tom Hardy", "Cillian Murphy"],
+          "writers": ["Christopher Nolan"],
+          "cinematographers": ["Wally Pfister"],
+          "editors": ["Lee Smith"],
+          "composers": ["Hans Zimmer"]
+        },
+        "stills": [
+          { "file": "inception-2.jpg" },
+          { "file": "inception-3.jpg" },
+          { "file": "inception-1.jpg" },
+          { "file": "inception-4.jpg", "focus": "0% 50%" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "art-house-sleaze",
+    "theme": "Art house sleaze",
+    "chosenBy": "TBC",
+    "date": "2026-04-03",
+    "films": [
+      {
+        "title": "The Laughing Woman",
+        "year": 1969,
+        "country": "Italy",
+        "minutes": 90,
+        "chosenBy": "TBC",
+        "colour": "#869ec9",
+        "credits": {
+          "directors": ["Piero Schivazappa"],
+          "actors": ["Philippe Leroy", "Dagmar Lassander", "Lorenza Guerrieri", "Mirella Pamphili"],
+          "writers": ["Piero Schivazappa"],
+          "cinematographers": ["Sante Achilli"],
+          "editors": ["Carlo Reali"],
+          "composers": ["Stelvio Cipriani"]
+        },
+        "stills": [
+          { "file": "the-laughing-woman-1.jpg" },
+          { "file": "the-laughing-woman-2.jpg" },
+          { "file": "the-laughing-woman-3.png", "focus": "50% 100%" },
+          { "file": "the-laughing-woman-4.jpg" }
+        ]
+      },
+      {
+        "title": "Salon Kitty",
+        "year": 1976,
+        "country": "Italy",
+        "minutes": 130,
+        "chosenBy": "TBC",
+        "colour": "#d1605b",
+        "credits": {
+          "directors": ["Tinto Brass"],
+          "actors": ["Helmut Berger", "Ingrid Thulin", "Teresa Ann Savoy", "John Steiner", "Sara Sperati", "John Ireland"],
+          "writers": ["Ennio De Concini", "Maria Pia Fusco", "Tinto Brass"],
+          "cinematographers": ["Silvano Ippoliti"],
+          "editors": ["Tinto Brass"],
+          "composers": ["Fiorenzo Carpi"]
+        },
+        "customCredits": [
+          { "label": "Based on the book by", "people": ["Peter Norden"] }
+        ],
+        "stills": [
+          { "file": "salon-kitty-2.jpg" },
+          { "file": "salon-kitty-4.jpg", "focus": "100% 50%" },
+          { "file": "salon-kitty-1.jpg" },
+          { "file": "salon-kitty-3.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "musicians-acting",
+    "theme": "Musicians in a prominent acting role",
+    "chosenBy": "TBC",
+    "date": "2026-03-20",
+    "films": [
+      {
+        "title": "Lisztomania",
+        "year": 1975,
+        "country": "UK",
+        "minutes": 103,
+        "chosenBy": "TBC",
+        "colour": "#d5482c",
+        "credits": {
+          "directors": ["Ken Russell"],
+          "actors": ["Roger Daltrey", "Sara Kestelman", "Paul Nicholas", "Ringo Starr", "Rick Wakeman"],
+          "writers": ["Ken Russell"],
+          "cinematographers": ["Peter Suschitzky"],
+          "editors": ["Stuart Baird"],
+          "composers": ["Rick Wakeman"]
+        },
+        "stills": [
+          { "file": "lisztomania-4.jpg", "focus": "50% 0%" },
+          { "file": "lisztomania-2.jpg" },
+          { "file": "lisztomania-3.jpg" }
+        ]
+      },
+      {
+        "title": "Basquiat",
+        "year": 1996,
+        "country": "USA",
+        "minutes": 106,
+        "chosenBy": "TBC",
+        "colour": "#e8961f",
+        "credits": {
+          "directors": ["Julian Schnabel"],
+          "actors": ["Jeffrey Wright", "David Bowie", "Dennis Hopper", "Gary Oldman", "Michael Wincott", "Benicio del Toro", "Claire Forlani"],
+          "writers": ["Julian Schnabel"],
+          "cinematographers": ["Ron Fortunato"],
+          "editors": ["Michael Berenbaum"],
+          "composers": ["John Cale"]
+        },
+        "customCredits": [
+          { "label": "Story by", "people": ["Lech Majewski"] }
+        ],
+        "stills": [
+          { "file": "basquiat-1.jpg" },
+          { "file": "basquiat-2.jpg", "focus": "70% 50%" },
+          { "file": "basquiat-4.jpg", "focus": "50% 25%" },
+          { "file": "basquiat-3.jpg", "focus": "50% 10%" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "j-horror",
+    "theme": "J Horror",
+    "chosenBy": "TBC",
+    "date": "2026-02-20",
+    "films": [
+      {
+        "title": "Tetsuo: The Iron Man",
+        "year": 1989,
+        "country": "Japan",
+        "minutes": 67,
+        "chosenBy": "TBC",
+        "credits": {
+          "directors": ["Shinya Tsukamoto"],
+          "actors": ["Tomorowo Taguchi", "Kei Fujiwara", "Shinya Tsukamoto"],
+          "writers": ["Shinya Tsukamoto"],
+          "cinematographers": ["Shinya Tsukamoto", "Kei Fujiwara"],
+          "editors": ["Shinya Tsukamoto"],
+          "composers": ["Chu Ishikawa"]
+        },
+        "stills": [
+          { "file": "tetsuo-2.jpg" },
+          { "file": "tetsuo-1.jpg" },
+          { "file": "tetsuo-4.jpg", "focus": "50% 100%" },
+          { "file": "tetsuo-3.jpg", "focus": "50% 10%" }
+        ]
+      },
+      {
+        "title": "Ring",
+        "year": 1998,
+        "country": "Japan",
+        "minutes": 95,
+        "chosenBy": "TBC",
+        "colour": "#5a7fe0",
+        "credits": {
+          "directors": ["Hideo Nakata"],
+          "actors": ["Nanako Matsushima", "Miki Nakatani", "Yuko Takeuchi", "Hitomi Sato", "Yoichi Numata", "Hiroyuki Sanada"],
+          "writers": ["Hiroshi Takahashi"],
+          "cinematographers": ["Junichiro Hayashi"],
+          "editors": ["Nobuyuki Takahashi"],
+          "composers": ["Kenji Kawai"]
+        },
+        "customCredits": [
+          { "label": "Based on the novel by", "people": ["Koji Suzuki"] }
+        ],
+        "stills": [
+          { "file": "ring-1.jpg" },
+          { "file": "ring-2.jpg", "focus": "30% 50%" },
+          { "file": "ring-3.jpg", "focus": "50% 70%" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jodorowsky",
+    "theme": "Alejandro Jodorowsky",
+    "chosenBy": "TBC",
+    "date": "2026-01-02",
+    "films": [
+      {
+        "title": "The Holy Mountain",
+        "year": 1973,
+        "country": "Mexico",
+        "minutes": 114,
+        "chosenBy": "TBC",
+        "colour": "#20bbcf",
+        "credits": {
+          "directors": ["Alejandro Jodorowsky"],
+          "actors": ["Alejandro Jodorowsky", "Horacio Salinas", "Zamira Saunders"],
+          "writers": ["Alejandro Jodorowsky"],
+          "cinematographers": ["Rafael Corkidi"],
+          "editors": ["Alejandro Jodorowsky", "Federico Landeros"],
+          "composers": ["Don Cherry", "Ronald Frangipane", "Alejandro Jodorowsky"]
+        },
+        "stills": [
+          { "file": "the-holy-mountain-2.jpg" },
+          { "file": "the-holy-mountain-1.jpg" },
+          { "file": "the-holy-mountain-4.jpg" },
+          { "file": "the-holy-mountain-3.jpg", "focus": "55% 50%" }
+        ]
+      },
+      {
+        "title": "El Topo",
+        "year": 1970,
+        "country": "Mexico",
+        "minutes": 124,
+        "chosenBy": "TBC",
+        "colour": "#d98f62",
+        "credits": {
+          "directors": ["Alejandro Jodorowsky"],
+          "actors": ["Alejandro Jodorowsky", "Brontis Jodorowsky", "Mara Lorenzio", "David Silva", "Paula Romo"],
+          "writers": ["Alejandro Jodorowsky"],
+          "cinematographers": ["Rafael Corkidi"],
+          "editors": ["Federico Landeros"],
+          "composers": ["Alejandro Jodorowsky"]
+        },
+        "stills": [
+          { "file": "el-topo-2.jpg" },
+          { "file": "el-topo-4.jpg" },
+          { "file": "el-topo-3.jpg" },
+          { "file": "el-topo-1.jpg", "focus": "50% 40%" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "three-colours",
+    "theme": "The Three Colours Trilogy",
+    "chosenBy": "TBC",
+    "date": "2025-12-05",
+    "films": [
+      {
+        "title": "Three Colours: Blue",
+        "year": 1993,
+        "country": "France",
+        "minutes": 98,
+        "chosenBy": "TBC",
+        "colour": "#3d62e6",
+        "credits": {
+          "directors": ["Krzysztof Kieślowski"],
+          "actors": ["Juliette Binoche", "Benoît Régent", "Hélène Vincent", "Florence Pernel", "Charlotte Véry", "Emmanuelle Riva"],
+          "writers": ["Krzysztof Piesiewicz", "Krzysztof Kieślowski"],
+          "cinematographers": ["Sławomir Idziak"],
+          "editors": ["Jacques Witta"],
+          "composers": ["Zbigniew Preisner"]
+        },
+        "stills": [
+          { "file": "three-colours-blue-1.jpg", "focus": "50% 0%" },
+          { "file": "three-colours-blue-3.jpg" },
+          { "file": "three-colours-blue-4.jpg" },
+          { "file": "three-colours-blue-2.jpg" }
+        ]
+      },
+      {
+        "title": "Three Colours: White",
+        "year": 1994,
+        "country": "France",
+        "minutes": 92,
+        "chosenBy": "TBC",
+        "colour": "#f3cfa0",
+        "credits": {
+          "directors": ["Krzysztof Kieślowski"],
+          "actors": ["Zbigniew Zamachowski", "Julie Delpy", "Janusz Gajos", "Jerzy Stuhr"],
+          "writers": ["Krzysztof Kieślowski", "Krzysztof Piesiewicz"],
+          "cinematographers": ["Edward Kłosiński"],
+          "editors": ["Urszula Lesiak"],
+          "composers": ["Zbigniew Preisner"]
+        },
+        "stills": [
+          { "file": "three-colours-white-1.jpg" },
+          { "file": "three-colours-white-4.jpg" },
+          { "file": "three-colours-white-3.jpg", "focus": "50% 45%" },
+          { "file": "three-colours-white-2.jpg" }
+        ]
+      }
+    ]
+  },
+  {
     "id": "vampires",
     "theme": "Vampires, but not the one with Gary Oldman, or the one with Brad Pitt, or Hammer Horror, or the Swedish one",
     "chosenBy": "David Cole",
@@ -293,6 +881,503 @@
           { "file": "shadow-of-the-vampire-5.jpg" },
           { "file": "shadow-of-the-vampire-4.webp", "focus": "50% 50%" },
           { "file": "shadow-of-the-vampire-7.jpg", "focus": "50% 0%" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "edinburgh",
+    "theme": "Edinburgh in film",
+    "chosenBy": "TBC",
+    "date": "2025-11-14",
+    "films": [
+      {
+        "title": "Filth",
+        "year": 2013,
+        "country": "UK",
+        "minutes": 97,
+        "chosenBy": "TBC",
+        "colour": "#e06a5e",
+        "credits": {
+          "directors": ["Jon S. Baird"],
+          "actors": ["James McAvoy", "Jamie Bell", "Joanne Froggatt", "Imogen Poots", "Eddie Marsan", "Jim Broadbent"],
+          "writers": ["Jon S. Baird"],
+          "cinematographers": ["Matthew Jensen"],
+          "editors": ["Mark Eckersley"],
+          "composers": ["Clint Mansell"]
+        },
+        "customCredits": [
+          { "label": "Based on the novel by", "people": ["Irvine Welsh"] }
+        ],
+        "stills": [
+          { "file": "filth-4.jpg" },
+          { "file": "filth-3.jpg" },
+          { "file": "filth-1.jpg", "focus": "50% 10%" },
+          { "file": "filth-2.jpg", "focus": "50% 0%" }
+        ]
+      },
+      {
+        "title": "Cloud Atlas",
+        "year": 2012,
+        "country": "Germany",
+        "minutes": 172,
+        "chosenBy": "TBC",
+        "colour": "#cfa673",
+        "credits": {
+          "directors": ["Lana Wachowski", "Tom Tykwer", "Lilly Wachowski"],
+          "actors": ["Tom Hanks", "Halle Berry", "Jim Broadbent", "Hugo Weaving", "Jim Sturgess", "Doona Bae", "Ben Whishaw"],
+          "writers": ["Lana Wachowski", "Tom Tykwer", "Lilly Wachowski"],
+          "cinematographers": ["John Toll", "Frank Griebe"],
+          "editors": ["Alexander Berner"],
+          "composers": ["Tom Tykwer", "Johnny Klimek", "Reinhold Heil"]
+        },
+        "customCredits": [
+          { "label": "Based on the novel by", "people": ["David Mitchell"] }
+        ],
+        "stills": [
+          { "file": "cloud-atlas-2.jpg", "focus": "50% 0%" },
+          { "file": "cloud-atlas-1.jpg", "focus": "40% 50%" },
+          { "file": "cloud-atlas-4.jpg" },
+          { "file": "cloud-atlas-3.jpg", "focus": "50% 0%" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bfi-directors-100",
+    "theme": "BFI Directors’ 100 Greatest Films of All Time",
+    "chosenBy": "TBC",
+    "date": "2025-09-12",
+    "films": [
+      {
+        "title": "Tokyo Story",
+        "year": 1953,
+        "country": "Japan",
+        "minutes": 136,
+        "chosenBy": "TBC",
+        "credits": {
+          "directors": ["Yasujirō Ozu"],
+          "actors": ["Setsuko Hara", "Chishū Ryū", "Chieko Higashiyama", "Kyōko Kagawa", "Haruko Sugimura", "So Yamamura"],
+          "writers": ["Kogo Noda", "Yasujirō Ozu"],
+          "cinematographers": ["Yūharu Atsuta"],
+          "editors": ["Yoshiyasu Hamamura"],
+          "composers": ["Takanobu Saitō"]
+        },
+        "stills": [
+          { "file": "tokyo-story-1.jpg", "focus": "50% 10%" },
+          { "file": "tokyo-story-4.jpg", "focus": "60% 50%" },
+          { "file": "tokyo-story-2.jpg" },
+          { "file": "tokyo-story-3.jpg", "focus": "50% 10%" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kurosawa",
+    "theme": "Akira Kurosawa",
+    "chosenBy": "TBC",
+    "date": "2025-08-29",
+    "films": [
+      {
+        "title": "Yojimbo",
+        "year": 1961,
+        "country": "Japan",
+        "minutes": 110,
+        "chosenBy": "TBC",
+        "credits": {
+          "directors": ["Akira Kurosawa"],
+          "actors": ["Toshiro Mifune", "Tatsuya Nakadai", "Yoko Tsukasa", "Isuzu Yamada", "Daisuke Katō", "Takashi Shimura"],
+          "writers": ["Ryūzō Kikushima", "Akira Kurosawa", "Hideo Oguni"],
+          "cinematographers": ["Kazuo Miyagawa"],
+          "editors": ["Akira Kurosawa"],
+          "composers": ["Masaru Sato"]
+        },
+        "stills": [
+          { "file": "yojimbo-2.jpg" },
+          { "file": "yojimbo-3.jpg" },
+          { "file": "yojimbo-4.jpg", "focus": "50% 40%" },
+          { "file": "yojimbo-1.jpg" }
+        ]
+      },
+      {
+        "title": "Dreams",
+        "year": 1990,
+        "country": "Japan",
+        "minutes": 119,
+        "chosenBy": "TBC",
+        "colour": "#d8382a",
+        "credits": {
+          "directors": ["Akira Kurosawa"],
+          "actors": ["Akira Terao", "Mitsuko Baisho", "Toshie Negishi", "Mieko Harada", "Chishū Ryū", "Martin Scorsese"],
+          "writers": ["Akira Kurosawa"],
+          "cinematographers": ["Takao Saito", "Shoji Ueda"],
+          "editors": ["Tome Minami"],
+          "composers": ["Shin’ichirō Ikebe"]
+        },
+        "stills": [
+          { "file": "dreams-3.png" },
+          { "file": "dreams-2.jpg", "focus": "80% 50%" },
+          { "file": "dreams-1.jpg", "focus": "50% 0%" },
+          { "file": "dreams-4.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "music-documentaries",
+    "theme": "Music documentaries",
+    "chosenBy": "TBC",
+    "date": "2025-07-04",
+    "films": [
+      {
+        "title": "20,000 Days on Earth",
+        "year": 2014,
+        "country": "UK",
+        "minutes": 95,
+        "chosenBy": "TBC",
+        "colour": "#d99d77",
+        "credits": {
+          "directors": ["Iain Forsyth", "Jane Pollard"],
+          "actors": ["Nick Cave"],
+          "writers": ["Iain Forsyth", "Jane Pollard", "Nick Cave"],
+          "cinematographers": ["Erik Wilson"],
+          "editors": ["Jonathan Amos"],
+          "composers": ["Nick Cave", "Warren Ellis"]
+        },
+        "stills": [
+          { "file": "20000-days-on-earth-3.jpg", "focus": "50% 30%" },
+          { "file": "20000-days-on-earth-4.jpg", "focus": "75% 50%" },
+          { "file": "20000-days-on-earth-2.jpg" },
+          { "file": "20000-days-on-earth-1.jpg", "focus": "90% 50%" }
+        ]
+      },
+      {
+        "title": "The Great Hip Hop Hoax",
+        "year": 2013,
+        "country": "UK",
+        "minutes": 93,
+        "chosenBy": "TBC",
+        "colour": "#e5a831",
+        "credits": {
+          "directors": ["Jeanie Finlay"],
+          "actors": ["Gavin Bain", "Billy Boyd"],
+          "cinematographers": ["Roger Knott-Fayle"],
+          "editors": ["Jim Scott"],
+          "composers": ["Paul Finlay", "Mike Brennan"]
+        },
+        "stills": [
+          { "file": "the-great-hip-hop-hoax-3.jpg", "focus": "50% 15%" },
+          { "file": "the-great-hip-hop-hoax-2.jpg" },
+          { "file": "the-great-hip-hop-hoax-4.jpg" },
+          { "file": "the-great-hip-hop-hoax-1.jpg", "focus": "50% 10%" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "coen-brothers",
+    "theme": "The Coen Brothers",
+    "chosenBy": "TBC",
+    "date": "2025-06-27",
+    "films": [
+      {
+        "title": "The Big Lebowski",
+        "year": 1998,
+        "country": "USA",
+        "minutes": 117,
+        "chosenBy": "TBC",
+        "colour": "#d9553f",
+        "credits": {
+          "directors": ["Joel Coen"],
+          "actors": ["Jeff Bridges", "John Goodman", "Julianne Moore", "Steve Buscemi", "John Turturro"],
+          "writers": ["Ethan Coen", "Joel Coen"],
+          "cinematographers": ["Roger Deakins"],
+          "editors": ["Roderick Jaynes", "Tricia Cooke"],
+          "composers": ["Carter Burwell"]
+        },
+        "stills": [
+          { "file": "the-big-lebowski-2.jpg", "focus": "50% 0%" },
+          { "file": "the-big-lebowski-3.jpg" },
+          { "file": "the-big-lebowski-4.jpg" },
+          { "file": "the-big-lebowski-1.jpg" }
+        ]
+      },
+      {
+        "title": "Miller’s Crossing",
+        "year": 1990,
+        "country": "USA",
+        "minutes": 115,
+        "chosenBy": "TBC",
+        "colour": "#d48370",
+        "credits": {
+          "directors": ["Joel Coen"],
+          "actors": ["Gabriel Byrne", "Marcia Gay Harden", "John Turturro", "Jon Polito", "J. E. Freeman", "Albert Finney"],
+          "writers": ["Joel Coen", "Ethan Coen"],
+          "cinematographers": ["Barry Sonnenfeld"],
+          "editors": ["Michael R. Miller"],
+          "composers": ["Carter Burwell"]
+        },
+        "stills": [
+          { "file": "millers-crossing-1.jpg" },
+          { "file": "millers-crossing-2.jpg", "focus": "60% 50%" },
+          { "file": "millers-crossing-3.jpg" },
+          { "file": "millers-crossing-4.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "architecture",
+    "theme": "Architecture",
+    "chosenBy": "TBC",
+    "date": "2025-05-02",
+    "films": [
+      {
+        "title": "Playtime",
+        "year": 1967,
+        "country": "France",
+        "minutes": 124,
+        "chosenBy": "TBC",
+        "colour": "#84b8e3",
+        "credits": {
+          "directors": ["Jacques Tati"],
+          "actors": ["Jacques Tati"],
+          "writers": ["Jacques Tati"],
+          "cinematographers": ["Jean Badal", "Andréas Winding"],
+          "editors": ["Gérard Pollicand"],
+          "composers": ["Francis Lemarque"]
+        },
+        "stills": [
+          { "file": "playtime-2.jpg" },
+          { "file": "playtime-1.jpg", "focus": "35% 50%" },
+          { "file": "playtime-4.jpg" },
+          { "file": "playtime-3.png" }
+        ]
+      },
+      {
+        "title": "Columbus",
+        "year": 2017,
+        "country": "USA",
+        "minutes": 104,
+        "chosenBy": "TBC",
+        "colour": "#9fb56a",
+        "credits": {
+          "directors": ["Kogonada"],
+          "actors": ["John Cho", "Haley Lu Richardson", "Michelle Forbes", "Rory Culkin", "Parker Posey"],
+          "writers": ["Kogonada"],
+          "cinematographers": ["Elisha Christian"],
+          "editors": ["Kogonada"],
+          "composers": ["Hammock"]
+        },
+        "stills": [
+          { "file": "columbus-1.png" },
+          { "file": "columbus-4.jpg" },
+          { "file": "columbus-2.jpg" },
+          { "file": "columbus-3.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "swedish-cinema",
+    "theme": "Swedish cinema",
+    "chosenBy": "TBC",
+    "date": "2025-04-11",
+    "films": [
+      {
+        "title": "Persona",
+        "year": 1966,
+        "country": "Sweden",
+        "minutes": 84,
+        "chosenBy": "TBC",
+        "credits": {
+          "directors": ["Ingmar Bergman"],
+          "actors": ["Bibi Andersson", "Liv Ullmann"],
+          "writers": ["Ingmar Bergman"],
+          "cinematographers": ["Sven Nykvist"],
+          "editors": ["Ulla Ryghe"],
+          "composers": ["Lars Johan Werle"]
+        },
+        "stills": [
+          { "file": "persona-3.jpg" },
+          { "file": "persona-2.jpg" },
+          { "file": "persona-4.jpg", "focus": "50% 30%" },
+          { "file": "persona-1.png", "focus": "50% 0%" }
+        ]
+      },
+      {
+        "title": "Together",
+        "year": 2000,
+        "country": "Sweden",
+        "minutes": 106,
+        "chosenBy": "TBC",
+        "colour": "#f0b93a",
+        "credits": {
+          "directors": ["Lukas Moodysson"],
+          "actors": ["Lisa Lindgren", "Michael Nyqvist", "Emma Samuelsson", "Sam Kessel", "Gustaf Hammarsten", "Anja Lundqvist"],
+          "writers": ["Lukas Moodysson"],
+          "cinematographers": ["Ulf Brantås"],
+          "editors": ["Michal Leszczylowski", "Fredrik Abrahamsen"]
+        },
+        "stills": [
+          { "file": "together-4.jpg" },
+          { "file": "together-1.jpg", "focus": "90% 50%" },
+          { "file": "together-3.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "godzilla",
+    "theme": "Godzilla",
+    "chosenBy": "TBC",
+    "date": "2025-03-28",
+    "films": [
+      {
+        "title": "Godzilla Minus One",
+        "year": 2023,
+        "country": "Japan",
+        "minutes": 125,
+        "chosenBy": "TBC",
+        "colour": "#7fb0b0",
+        "credits": {
+          "directors": ["Takashi Yamazaki"],
+          "actors": ["Ryunosuke Kamiki", "Minami Hamabe", "Yuki Yamada", "Munetaka Aoki", "Hidetaka Yoshioka", "Sakura Ando"],
+          "writers": ["Takashi Yamazaki"],
+          "cinematographers": ["Kōzō Shibasaki"],
+          "editors": ["Ryūji Miyajima"],
+          "composers": ["Naoki Satō"]
+        },
+        "stills": [
+          { "file": "godzilla-minus-one-1.jpg" },
+          { "file": "godzilla-minus-one-2.jpg" },
+          { "file": "godzilla-minus-one-3.jpg" },
+          { "file": "godzilla-minus-one-4.jpg" }
+        ]
+      },
+      {
+        "title": "Godzilla",
+        "year": 1954,
+        "country": "Japan",
+        "minutes": 96,
+        "chosenBy": "TBC",
+        "credits": {
+          "directors": ["Ishirō Honda"],
+          "actors": ["Akira Takarada", "Momoko Kōchi", "Akihiko Hirata", "Takashi Shimura"],
+          "writers": ["Takeo Murata", "Ishirō Honda"],
+          "cinematographers": ["Masao Tamai"],
+          "editors": ["Taichi Taira"],
+          "composers": ["Akira Ifukube"]
+        },
+        "customCredits": [
+          { "label": "Story by", "people": ["Shigeru Kayama"] }
+        ],
+        "stills": [
+          { "file": "godzilla-1.jpg", "focus": "50% 0%" },
+          { "file": "godzilla-3.jpg", "focus": "50% 0%" },
+          { "file": "godzilla-4.jpg", "focus": "50% 60%" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "year-of-your-birth",
+    "theme": "Films from the year of your birth",
+    "chosenBy": "TBC",
+    "date": "2025-01-31",
+    "films": [
+      {
+        "title": "Annie Hall",
+        "year": 1977,
+        "country": "USA",
+        "minutes": 93,
+        "chosenBy": "TBC",
+        "colour": "#c98b55",
+        "credits": {
+          "directors": ["Woody Allen"],
+          "actors": ["Woody Allen", "Diane Keaton", "Tony Roberts", "Carol Kane", "Paul Simon", "Shelley Duvall"],
+          "writers": ["Woody Allen", "Marshall Brickman"],
+          "cinematographers": ["Gordon Willis"],
+          "editors": ["Ralph Rosenblum", "Wendy Greene Bricmont"]
+        },
+        "stills": [
+          { "file": "annie-hall-1.jpg", "focus": "50% 0%" },
+          { "file": "annie-hall-3.png", "focus": "40% 50%" },
+          { "file": "annie-hall-4.jpg" },
+          { "file": "annie-hall-2.jpg", "focus": "50% 0%" }
+        ]
+      },
+      {
+        "title": "Murder by Death",
+        "year": 1976,
+        "country": "USA",
+        "minutes": 94,
+        "chosenBy": "TBC",
+        "colour": "#d89a58",
+        "credits": {
+          "directors": ["Robert Moore"],
+          "actors": ["Eileen Brennan", "Truman Capote", "James Coco", "Peter Falk", "Alec Guinness", "David Niven", "Peter Sellers", "Maggie Smith"],
+          "writers": ["Neil Simon"],
+          "cinematographers": ["David M. Walsh"],
+          "editors": ["John F. Burnett"],
+          "composers": ["Dave Grusin"]
+        },
+        "stills": [
+          { "file": "murder-by-death-4.jpg", "focus": "50% 10%" },
+          { "file": "murder-by-death-2.jpg" },
+          { "file": "murder-by-death-3.jpg", "focus": "50% 0%" },
+          { "file": "murder-by-death-1.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "utter-debauchery",
+    "theme": "Utter debauchery",
+    "chosenBy": "TBC",
+    "date": "2025-01-24",
+    "films": [
+      {
+        "title": "Salò, or the 120 Days of Sodom",
+        "year": 1975,
+        "country": "Italy",
+        "minutes": 116,
+        "chosenBy": "TBC",
+        "colour": "#d09a8a",
+        "credits": {
+          "directors": ["Pier Paolo Pasolini"],
+          "actors": ["Paolo Bonacelli", "Giorgio Cataldi", "Uberto P. Quintavalle", "Aldo Valletti", "Caterina Boratto", "Hélène Surgère"],
+          "writers": ["Pier Paolo Pasolini", "Sergio Citti"],
+          "cinematographers": ["Tonino Delli Colli"],
+          "editors": ["Nino Baragli"],
+          "composers": ["Ennio Morricone"]
+        },
+        "customCredits": [
+          { "label": "Based on the novel by", "people": ["Marquis de Sade"] }
+        ],
+        "stills": [
+          { "file": "salo-1.jpg" },
+          { "file": "salo-3.jpg" }
+        ]
+      },
+      {
+        "title": "Urotsukidōji: Legend of the Overfiend",
+        "year": 1989,
+        "country": "Japan",
+        "minutes": 108,
+        "chosenBy": "TBC",
+        "colour": "#d0473a",
+        "credits": {
+          "directors": ["Hideki Takayama"],
+          "writers": ["Shō Aikawa"],
+          "composers": ["Masamichi Amano"]
+        },
+        "customCredits": [
+          { "label": "Based on the manga by", "people": ["Toshio Maeda"] }
+        ],
+        "stills": [
+          { "file": "urotsukidoji-1.jpg" },
+          { "file": "urotsukidoji-2.jpg" }
         ]
       }
     ]
