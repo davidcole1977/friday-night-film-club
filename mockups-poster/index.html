@@ -65,17 +65,8 @@
 <footer class="end col"><a class="prev" href="#">Previous night <b>Sir Patrick Stewart</b></a>
 <p class="bill"><span>Friday Night Film Club</span> <i>presents</i> <span>Two Eejits</span> <i>in</i> <span>Every Second Friday</span></p>
 <ul class="badges"><li><b>2</b><span>Two eejits<br>strongly cautioned</span></li><li><b>FNFC</b><span>Friday Night<br>Film Club</span></li><li><span>Challenging, cult, art house<br>or just slightly crap</span></li></ul></footer>
-<script>
-// Scale each .fit line so it exactly fills its container.
-function fit() {
-  document.querySelectorAll('.fit').forEach(el => {
-    el.style.fontSize = '100px';
-    el.style.fontSize = 100 * el.parentElement.clientWidth / el.getBoundingClientRect().width + 'px';
-  });
-}
-document.fonts.ready.then(fit);
-addEventListener('resize', fit);
-</script>
+<script src="fit.js"></script>
+<script src="pages.js"></script>
 <script src="breakpoints.js"></script>
 </body>
 </html>

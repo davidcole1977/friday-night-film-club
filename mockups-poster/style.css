@@ -36,6 +36,7 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
 /* Trim the built-in space above and below large type, so gaps measure true. */
 .fit, .date, .bill, .end .prev b { text-box: trim-both cap alphabetic; }
 .fit { font-family: Anton, "League Gothic", Impact, sans-serif; font-weight: 400; text-transform: uppercase; white-space: nowrap; line-height: 1.22; display: block; width: max-content; }
+.fit + .fit { margin-top: 16px; } /* between the lines of a two-line title */
 .over { text-align: center; text-transform: uppercase; font-size: var(--text); }
 .date { font-weight: 300; font-size: clamp(30px, 4.4vw, 60px); line-height: 1; letter-spacing: -.02em; text-align: center; margin-top: clamp(20px, 4vw, 48px); }
 .film .cast { padding-bottom: 20px; }
@@ -56,6 +57,7 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
 @media (max-width: 760px) {
   .col { width: calc(100% - 32px); }
   .cast { font-size: 14px; gap: 8px; }
+  .fit + .fit { margin-top: 8px; }
   .over { font-size: 15px; }
   .film .cast { padding-bottom: 16px; }
   .film .over { padding-top: 32px; }
