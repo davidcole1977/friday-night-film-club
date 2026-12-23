@@ -20,7 +20,7 @@ ul { list-style: none; }
 @media (max-width: 760px) { :root { --title-gap: 32px; } }
 /* Supporting text: --text for film details and the line above a title,
    --label for the small labels, --back for the link back to the index. On large screens they join a 1.6 scale with
-   the biggest fixed sizes: 15 label, 24 text, 60 date, 96 previous night. */
+   the biggest fixed sizes: 15 label, 24 text, 60 date, 96 previous theme. */
 :root { --text: 19px; --label: 12px; --back: 15px; --credit-gap: 16px; /* between names in the credits */ }
 @media (min-width: 1200px) { :root { --text: 24px; --label: 15px; --back: 19px; --credit-gap: 20px; } }
 body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.3; }

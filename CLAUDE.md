@@ -24,7 +24,7 @@ Every push to `main` builds the site on GitHub and publishes `dist/`, so merge a
 
 - Node only, with no packages. In Claude's shell, Node may not be on the path: use `/usr/local/bin/node`.
 - Pages are generated before publishing, not in the browser, so that shared links show the right preview. Test previews on the live site, as they need its full address (`SITE_URL` in `build.js`).
-- Anything that can be worked out isn't stored: short dates, plurals, "Previous night", the list of film titles, the index images (the first still of each film), the link preview image (the first still of the first film).
+- Anything that can be worked out isn't stored: short dates, plurals, "Previous theme", the list of film titles, the index images (the first still of each film), the link preview image (the first still of the first film).
 - Standard credits have fixed keys, and the templates supply their wording. Custom credits appear exactly as written, straight after the screenplay.
 - Image layout isn't in the data. Rows follow a repeating pattern (`ROWS` in `build.js`), a first version to improve later.
 - Stills count as decoration, so their `alt` is empty and the data has no descriptions. The owner decided this knowingly.
@@ -50,8 +50,8 @@ Every push to `main` builds the site on GitHub and publishes `dist/`, so merge a
   - **Agreed exception:** `fit.js` shifts big titles slightly left so the first letter lines up exactly with the edge of the photos. The owner asked for this, so keep it.
   - **Agreed exception:** the large text (theme and film titles, dates, and the titles in links to other nights) has the empty space above and below its letters trimmed with `text-box`, because it is sized differently from the rest. Don't trim anything else.
 - Don't make all the text scale with the screen. Only large type does.
-- Black page, no site header. Each night just has a small "All the nights" link to the index, top left.
-- "Chosen by **Name**" goes above each film title, naming the club member who picked the film.
+- Black page, no site header. Each night just has a small "All themes" link to the index, top left.
+- "Selected by **Name**" goes above each film title, naming the club member who picked the film.
 - Film details are director, year, country and length. List one main country only. On phones, length is hidden, not country.
 - No verdicts, ratings or press quotes.
 - `fit.js` sizes every big title to the exact width of the photos and decides where long titles break. Don't set title sizes or line breaks by hand.

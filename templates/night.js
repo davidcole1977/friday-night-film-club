@@ -38,7 +38,7 @@ const directorNames = directors => directors.length === 1
 const film = (film, root) => html`<article class="film col"${film.colour && html` style="--c:${film.colour}"`}>
 <ul class="cast"><li><small>${plural(film.credits.directors, 'Director', 'Directors')}</small>${directorNames(film.credits.directors)}</li><li><small>Year</small>${film.year}</li><li><small>Country</small>${film.country}</li><li class="length"><small>Length</small>${film.minutes} min</li></ul>
 ${rows(film.rows, root)}
-<p class="over">Chosen by <b>${film.chosenBy}</b></p>
+<p class="over">Selected by <b>${film.chosenBy}</b></p>
 <div class="fit-box"><h2 class="fit">${film.title}</h2></div>
 ${credits(film)}
 </article>
@@ -47,11 +47,11 @@ ${credits(film)}
 export default ({ night, previous, ...page }) => base({
   ...page,
   title: `${night.theme} – Friday Night Film Club`,
-  nav: html`<nav class="back col"><a href="${page.root}"><span aria-hidden="true">←</span> All the nights</a></nav>`,
+  nav: html`<nav class="back col"><a href="${page.root}"><span aria-hidden="true">←</span> All themes</a></nav>`,
   main: html`<div class="theme col">
 <div class="fit-box"><h1 class="fit">${night.theme}</h1></div>
 <p class="date"><time datetime="${night.date}">${night.shortDate}</time></p>
 </div>
 ${night.films.map(item => film(item, page.root))}`,
-  previous: previous && html`<p class="night"><a href="${page.root}${previous.id}/">Previous night</a> <b><a href="${page.root}${previous.id}/">${previous.theme}</a></b></p>`,
+  previous: previous && html`<p class="night"><a href="${page.root}${previous.id}/">Previous theme</a> <b><a href="${page.root}${previous.id}/">${previous.theme}</a></b></p>`,
 });
