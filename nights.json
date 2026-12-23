@@ -1652,7 +1652,7 @@
   {
     "id": "blaxploitation",
     "theme": "Blaxploitation",
-    "chosenBy": "TBC",
+    "chosenBy": "Scott Campbell",
     "date": null,
     "films": [
       {
@@ -1660,7 +1660,7 @@
         "year": 1972,
         "country": "USA",
         "minutes": 93,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "colour": "#62b3b4",
         "credits": {
           "directors": ["William Crain"],
@@ -1682,7 +1682,7 @@
         "year": 1975,
         "country": "USA",
         "minutes": 83,
-        "chosenBy": "TBC",
+        "chosenBy": "Scott Campbell",
         "colour": "#d54739",
         "credits": {
           "directors": ["Ralph Bakshi"],
@@ -1707,7 +1707,7 @@
   {
     "id": "french-new-wave",
     "theme": "French new wave",
-    "chosenBy": "TBC",
+    "chosenBy": "David Cole",
     "date": null,
     "films": [
       {
@@ -1715,7 +1715,7 @@
         "year": 1964,
         "country": "France",
         "minutes": 97,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "credits": {
           "directors": ["Jean-Luc Godard"],
           "actors": ["Anna Karina", "Sami Frey", "Claude Brasseur", "Louisa Colpeyn"],
@@ -1739,7 +1739,7 @@
         "year": 1965,
         "country": "France",
         "minutes": 99,
-        "chosenBy": "TBC",
+        "chosenBy": "Scott Campbell",
         "credits": {
           "directors": ["Jean-Luc Godard"],
           "actors": ["Eddie Constantine", "Anna Karina", "Akim Tamiroff", "Howard Vernon"],
@@ -1760,7 +1760,7 @@
   {
     "id": "wenders",
     "theme": "Wim Wenders",
-    "chosenBy": "TBC",
+    "chosenBy": "David Cole",
     "date": null,
     "films": [
       {
@@ -1768,7 +1768,7 @@
         "year": 1984,
         "country": "West Germany",
         "minutes": 147,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "colour": "#d32f30",
         "credits": {
           "directors": ["Wim Wenders"],
@@ -1793,7 +1793,7 @@
         "year": 2023,
         "country": "Japan",
         "minutes": 124,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "colour": "#6a8fd0",
         "credits": {
           "directors": ["Wim Wenders"],
@@ -1814,7 +1814,7 @@
   {
     "id": "silent-movies",
     "theme": "Silent movies",
-    "chosenBy": "TBC",
+    "chosenBy": "David Cole",
     "date": null,
     "films": [
       {
@@ -1822,7 +1822,7 @@
         "year": 2022,
         "country": "USA",
         "minutes": 108,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "credits": {
           "directors": ["Mike Cheslik"],
           "actors": ["Ryland Tews", "Olivia Graves", "Wes Tank", "Doug Mancheski", "Luis Rico"],
@@ -1843,7 +1843,7 @@
         "year": 1926,
         "country": "USA",
         "minutes": 79,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "credits": {
           "directors": ["Buster Keaton", "Clyde Bruckman"],
           "actors": ["Buster Keaton", "Marion Mack", "Glen Cavender", "Jim Farley"],
@@ -1866,7 +1866,7 @@
         "year": 1924,
         "country": "USA",
         "minutes": 45,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "credits": {
           "directors": ["Buster Keaton"],
           "actors": ["Buster Keaton", "Kathryn McGuire", "Joe Keaton", "Erwin Connelly", "Ward Crane"],

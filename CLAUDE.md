@@ -66,10 +66,6 @@ After a push, check that the new pages load on the live site, as publishing can 
    - Use "TBC" for a name that isn't known yet. It shows on the site for films, but not for themes.
 4. Add the stills, as described under Images.
 
-### Names still to fill in
-
-It isn't known who chose the themes and films for Blaxploitation, French new wave, Wim Wenders and Silent movies, so they say "TBC" in `nights.json`. Ask the owner, one at a time.
-
 ### Nights still to add
 
 The Tumblr export is in `~/Downloads/e4e0edfb85c4a39141caa810454cd19a4491c9f1a164816a0e35a4cae5a1c9dc`: 91 posts, one per film, each with a poster and four stills. The posts don't name the films or say who chose them. 21 films aren't on the site yet, because their themes are unclear. Only the owner can settle the themes and which films go together, so don't guess. Take each one off this list once it has been added.
