@@ -41,7 +41,7 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
 .date { font-weight: 300; font-size: clamp(30px, 4.4vw, 60px); line-height: 1; letter-spacing: -.02em; text-align: center; margin-top: clamp(20px, 4vw, 48px); }
 .film .cast { padding-bottom: 20px; }
 .film .over { padding-top: 48px; }
-.film h2 { color: var(--c); margin-top: 24px; }
+.film h2 { color: var(--c, var(--fg)); margin-top: 24px; }
 .bill { font-family: "Six Caps", "League Gothic", Impact, sans-serif; text-transform: uppercase; text-align: center; font-size: 46px; line-height: 1.32; letter-spacing: .025em; word-spacing: .06em; max-width: 1060px; margin: 72px auto 0; color: var(--dim); text-wrap: balance; }
 .bill span { white-space: nowrap; } /* keep names in one piece… */
 .bill .title { display: inline-block; white-space: normal; } /* …but wrap a film title that is too long for one line */
