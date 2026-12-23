@@ -13,6 +13,7 @@ export default ({ nights, ...page }) => base({
 ${nights.map(night => html`<li class="night">
 ${rows(night.rows, page.root, `${night.id}/`)}
 <a href="${night.id}/">${night.filmTitles}</a> <b><a href="${night.id}/">${night.theme}</a></b>
+<p class="date"><time datetime="${night.date}">${night.shortDate}</time></p>
 </li>
 `)}</ul>`,
 });
