@@ -944,6 +944,110 @@
     ]
   },
   {
+    "id": "melt-movies",
+    "theme": "Melt movies",
+    "chosenBy": "Scott Campbell",
+    "date": "2025-11-07",
+    "films": [
+      {
+        "title": "Body Melt",
+        "year": 1993,
+        "country": "Australia",
+        "minutes": 81,
+        "chosenBy": "Scott Campbell",
+        "colour": "#c9603f",
+        "credits": {
+          "directors": ["Philip Brophy"],
+          "actors": ["Gerard Kennedy", "Andrew Daddo", "Ian Smith", "Vincent Gil", "Regina Gaigalas"],
+          "writers": ["Philip Brophy", "Rod Bishop"],
+          "cinematographers": ["Ray Argall"],
+          "editors": ["Bill Murphy"],
+          "composers": ["Philip Brophy"]
+        },
+        "stills": [
+          { "file": "body-melt-4.jpg" },
+          { "file": "body-melt-1.jpg" },
+          { "file": "body-melt-3.jpg" },
+          { "file": "body-melt-2.jpg" }
+        ]
+      },
+      {
+        "title": "Street Trash",
+        "year": 1987,
+        "country": "USA",
+        "minutes": 101,
+        "chosenBy": "David Cole",
+        "colour": "#2f86d0",
+        "credits": {
+          "directors": ["J. Michael Muro"],
+          "actors": ["Mike Lackey", "Bill Chepil", "Vic Noto", "Mark Sferrazza", "Jane Arakawa", "R. L. Ryan"],
+          "writers": ["Roy Frumkes"],
+          "cinematographers": ["David Sperling"],
+          "editors": ["Dennis Werner"],
+          "composers": ["Rick Ulfik"]
+        },
+        "stills": [
+          { "file": "street-trash-4.jpg" },
+          { "file": "street-trash-1.jpg", "focus": "100% 50%" },
+          { "file": "street-trash-3.jpg" },
+          { "file": "street-trash-2.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cronenberg",
+    "theme": "David Cronenberg",
+    "chosenBy": "David Cole",
+    "date": "2025-10-24",
+    "films": [
+      {
+        "title": "eXistenZ",
+        "year": 1999,
+        "country": "Canada",
+        "minutes": 97,
+        "chosenBy": "Scott Campbell",
+        "colour": "#5b82bb",
+        "credits": {
+          "directors": ["David Cronenberg"],
+          "actors": ["Jennifer Jason Leigh", "Jude Law", "Ian Holm", "Don McKellar", "Callum Keith Rennie", "Sarah Polley", "Christopher Eccleston", "Willem Dafoe"],
+          "writers": ["David Cronenberg"],
+          "cinematographers": ["Peter Suschitzky"],
+          "editors": ["Ronald Sanders"],
+          "composers": ["Howard Shore"]
+        },
+        "stills": [
+          { "file": "existenz-4.jpg" },
+          { "file": "existenz-1.jpg" },
+          { "file": "existenz-3.jpg" },
+          { "file": "existenz-2.jpg" }
+        ]
+      },
+      {
+        "title": "Videodrome",
+        "year": 1983,
+        "country": "Canada",
+        "minutes": 89,
+        "chosenBy": "David Cole",
+        "colour": "#d9966b",
+        "credits": {
+          "directors": ["David Cronenberg"],
+          "actors": ["James Woods", "Sonja Smits", "Deborah Harry", "Peter Dvorsky", "Les Carlson", "Jack Creley"],
+          "writers": ["David Cronenberg"],
+          "cinematographers": ["Mark Irwin"],
+          "editors": ["Ronald Sanders"],
+          "composers": ["Howard Shore"]
+        },
+        "stills": [
+          { "file": "videodrome-4.jpg" },
+          { "file": "videodrome-3.jpg" },
+          { "file": "videodrome-1.jpg", "focus": "50% 40%" },
+          { "file": "videodrome-2.jpg" }
+        ]
+      }
+    ]
+  },
+  {
     "id": "bfi-directors-100",
     "theme": "BFI Directors’ 100 Greatest Films of All Time",
     "chosenBy": "David Cole",
