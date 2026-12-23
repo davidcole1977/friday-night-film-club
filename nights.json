@@ -1484,5 +1484,62 @@
         ]
       }
     ]
+  },
+  {
+    "id": "david-lynch",
+    "theme": "David Lynch",
+    "chosenBy": "Scott Campbell",
+    "date": "2025-01-17",
+    "films": [
+      {
+        "title": "The Elephant Man",
+        "year": 1980,
+        "country": "UK",
+        "minutes": 123,
+        "chosenBy": "Scott Campbell",
+        "credits": {
+          "directors": ["David Lynch"],
+          "actors": ["Anthony Hopkins", "John Hurt", "Anne Bancroft", "John Gielgud", "Wendy Hiller", "Freddie Jones"],
+          "writers": ["Christopher De Vore", "Eric Bergren", "David Lynch"],
+          "cinematographers": ["Freddie Francis"],
+          "editors": ["Anne V. Coates"],
+          "composers": ["John Morris"]
+        },
+        "customCredits": [
+          { "label": "Based on the books by", "people": ["Frederick Treves", "Ashley Montagu"] }
+        ],
+        "stills": [
+          { "file": "the-elephant-man-4.jpg", "focus": "50% 100%" },
+          { "file": "the-elephant-man-3.jpg" },
+          { "file": "the-elephant-man-1.jpg", "focus": "50% 0%" },
+          { "file": "the-elephant-man-2.jpg", "focus": "50% 20%" }
+        ]
+      },
+      {
+        "title": "Twin Peaks: Fire Walk with Me",
+        "year": 1992,
+        "country": "USA",
+        "minutes": 134,
+        "chosenBy": "David Cole",
+        "colour": "#d3222b",
+        "credits": {
+          "directors": ["David Lynch"],
+          "actors": ["Sheryl Lee", "Moira Kelly", "David Bowie", "Chris Isaak", "Harry Dean Stanton", "Ray Wise", "Kyle MacLachlan"],
+          "writers": ["David Lynch", "Robert Engels"],
+          "cinematographers": ["Ron Garcia"],
+          "editors": ["Mary Sweeney"],
+          "composers": ["Angelo Badalamenti"]
+        },
+        "customCredits": [
+          { "label": "Based on the series by", "people": ["Mark Frost", "David Lynch"] }
+        ],
+        "stills": [
+          { "file": "fire-walk-with-me-1.jpg" },
+          { "file": "fire-walk-with-me-3.jpg", "focus": "0% 50%" },
+          { "file": "fire-walk-with-me-2.jpg", "focus": "50% 10%" },
+          { "file": "fire-walk-with-me-4.jpg" }
+        ]
+      }
+    ]
   }
 ]
