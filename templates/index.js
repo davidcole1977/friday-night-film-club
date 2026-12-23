@@ -1,4 +1,5 @@
-// The index: every night, newest first.
+// The index: every night, newest first. Only the first night's stills load
+// straight away, as the page is very long.
 import { html } from './html.js';
 import base from './base.js';
 import rows from './rows.js';
@@ -10,8 +11,8 @@ export default ({ nights, ...page }) => base({
 <div class="fit-box"><h1 class="fit">Friday Night Film Club</h1></div>
 </div>
 <ul class="col">
-${nights.map(night => html`<li class="night">
-${rows(night.rows, page.root, `${night.id}/`)}
+${nights.map((night, i) => html`<li class="night">
+${rows(night.rows, page.root, { href: `${night.id}/`, lazy: i > 0 })}
 ${night.filmTitles} <b><a href="${night.id}/">${night.theme}</a></b>
 <p class="date"><time datetime="${night.date}">${night.shortDate}</time></p>
 </li>

@@ -120,6 +120,7 @@ The templates already do this; keep it if you change them.
 - Use film stills. No posters as a rule; a few publicity shots have been accepted because they look good.
 - Up to 10 per film. A little cropping is fine.
 - Every screen downloads the original file. The owner has chosen not to make smaller versions yet.
+- On the index, only the first night's stills load straight away. The rest load as they are about to be scrolled into view. Night pages load everything at once.
 
 ### Rows
 
