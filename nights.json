@@ -303,7 +303,7 @@
         "country": "USA",
         "minutes": 112,
         "chosenBy": "David Cole",
-        "colour": "#d98a5f",
+        "colour": "#9cc6a6",
         "credits": {
           "directors": ["Alfred Hitchcock"],
           "actors": ["James Stewart", "Grace Kelly", "Wendell Corey", "Thelma Ritter", "Raymond Burr"],
@@ -361,7 +361,7 @@
         "country": "Taiwan",
         "minutes": 96,
         "chosenBy": "Scott Campbell",
-        "colour": "#57b8cd",
+        "colour": "#e2949c",
         "credits": {
           "directors": ["Chen Chun-liang", "Chao Chung-hsing"],
           "actors": ["Lin Hsiao-lan"]
@@ -467,7 +467,7 @@
         "country": "Poland",
         "minutes": 95,
         "chosenBy": "Scott Campbell",
-        "colour": "#dcae4a",
+        "colour": "#dd5b3c",
         "credits": {
           "directors": ["Dorota Kobiela", "Hugh Welchman"],
           "actors": ["Robert Gulaczyk", "Douglas Booth", "Jerome Flynn", "Saoirse Ronan", "Helen McCrory", "Chris O’Dowd"],
@@ -574,7 +574,7 @@
         "country": "Italy",
         "minutes": 90,
         "chosenBy": "Scott Campbell",
-        "colour": "#869ec9",
+        "colour": "#d1c57b",
         "credits": {
           "directors": ["Piero Schivazappa"],
           "actors": ["Philippe Leroy", "Dagmar Lassander", "Lorenza Guerrieri", "Mirella Pamphili"],
