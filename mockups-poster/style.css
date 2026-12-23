@@ -36,14 +36,15 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
 /* Trim the built-in space above and below large type, so gaps measure true. */
 .fit, .date, .bill, .end .prev b { text-box: trim-both cap alphabetic; }
 .fit { font-family: Anton, "League Gothic", Impact, sans-serif; font-weight: 400; text-transform: uppercase; white-space: nowrap; line-height: 1.22; display: block; width: max-content; }
-.fit + .fit { margin-top: 16px; } /* between the lines of a two-line title */
+.fit + .fit { margin-top: 16px; } /* between the lines of a title */
 .over { text-align: center; text-transform: uppercase; font-size: var(--text); }
 .date { font-weight: 300; font-size: clamp(30px, 4.4vw, 60px); line-height: 1; letter-spacing: -.02em; text-align: center; margin-top: clamp(20px, 4vw, 48px); }
 .film .cast { padding-bottom: 20px; }
 .film .over { padding-top: 48px; }
 .film h2 { color: var(--c); margin-top: 24px; }
 .bill { font-family: "Six Caps", "League Gothic", Impact, sans-serif; text-transform: uppercase; text-align: center; font-size: 46px; line-height: 1.32; letter-spacing: .025em; word-spacing: .06em; max-width: 1060px; margin: 72px auto 0; color: var(--dim); text-wrap: balance; }
-.bill span { white-space: nowrap; }
+.bill span { white-space: nowrap; } /* keep names in one piece… */
+.bill .title { display: inline-block; white-space: normal; } /* …but wrap a film title that is too long for one line */
 /* Labels use the same face and size as the ones above each film: the narrow
    billing face is unreadable when small. */
 .bill i { display: inline-block; font: 400 var(--label)/1 "Helvetica Neue", Helvetica, "Inter Tight", Arial, sans-serif; letter-spacing: .01em; word-spacing: 0; text-align: right; vertical-align: .25em; margin: 0 .5em 0 .8em; }

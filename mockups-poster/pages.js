@@ -1,6 +1,6 @@
 // Mockup-only switcher between the test film nights.
 // To add a night: create its page and add it to this list.
-const pages = ['index.html', 'golden-age.html', 'eighties.html', 'tron.html'];
+const pages = ['index.html', 'golden-age.html', 'eighties.html', 'tron.html', 'vampires.html'];
 
 const nav = document.createElement('nav');
 nav.setAttribute('aria-label', 'Mockup pages');

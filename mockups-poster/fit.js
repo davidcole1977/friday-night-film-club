@@ -1,32 +1,57 @@
-// Titles over this many characters run over two lines.
-const MAX_ONE_LINE = 20;
+// How big titles break into lines. Lengths are in characters.
+const MAX_ONE_LINE = 20;  // Longer titles run over two lines or more…
+const LINE_LENGTH = 25;   // …adding a line for roughly every 25 characters,
+const LINE_LENGTH_SMALL = 18; // or every 18 on small screens.
+const smallScreen = matchMedia('(max-width: 760px)'); // Same breakpoint as style.css.
 
-// Break at the space that gives the most even lines. If even the best break is
-// lopsided (one line under half the other), keep one line: a single short word
-// stretched to full width would dwarf the rest of the title.
-function splitTitle(text) {
-  if (text.length <= MAX_ONE_LINE) return null;
-  const words = text.split(/\s+/);
-  let best = null;
-  for (let i = 1; i < words.length; i++) {
-    const lines = [words.slice(0, i).join(' '), words.slice(i).join(' ')];
-    const [short, long] = lines.map(line => line.length).sort((a, b) => a - b);
-    if (!best || short / long > best.balance) best = { lines, balance: short / long };
+// Every way of dividing the words into this many lines.
+function* divide(words, count) {
+  if (count === 1) return yield [words.join(' ')];
+  for (let i = 1; i <= words.length - count + 1; i++) {
+    for (const rest of divide(words.slice(i), count - 1)) yield [words.slice(0, i).join(' '), ...rest];
   }
-  return best && best.balance >= 0.5 ? best.lines : null;
 }
 
-document.querySelectorAll('.fit').forEach(title => {
-  const lines = splitTitle(title.textContent.trim());
-  if (!lines) return;
-  title.classList.remove('fit');
-  title.replaceChildren(...lines.flatMap((line, i) => {
-    const span = document.createElement('span');
-    span.className = 'fit';
-    span.textContent = line;
-    return i ? [' ', span] : [span];
-  }));
-});
+// "Killers, or Pardon": the first word belongs to the phrase on the line above.
+const startsWithLeftover = line => /^\S+[,:;.!?] /.test(line);
+
+// Choose the breaks that give the most even lines without splitting off the last
+// word of a phrase. If even the best is lopsided (one line under half another),
+// use fewer lines: a short word stretched to full width would dwarf the rest.
+function splitTitle(text) {
+  if (text.length <= MAX_ONE_LINE) return [text];
+  const words = text.split(/\s+/);
+  const target = Math.max(2, Math.ceil(text.length / (smallScreen.matches ? LINE_LENGTH_SMALL : LINE_LENGTH)));
+  for (let count = Math.min(target, words.length); count > 1; count--) {
+    let best = null;
+    for (const lines of divide(words, count)) {
+      if (lines.slice(1).some(startsWithLeftover)) continue;
+      const lengths = lines.map(line => line.length);
+      const balance = Math.min(...lengths) / Math.max(...lengths);
+      if (!best || balance > best.balance) best = { lines, balance };
+    }
+    if (best && best.balance >= 0.5) return best.lines;
+  }
+  return [text];
+}
+
+const titles = [...document.querySelectorAll('.fit')].map(el => ({ el, text: el.textContent.trim() }));
+
+function breakLines() {
+  titles.forEach(({ el, text }) => {
+    const lines = splitTitle(text);
+    el.removeAttribute('style');
+    el.classList.toggle('fit', lines.length === 1);
+    if (lines.length === 1) return el.replaceChildren(text);
+    el.replaceChildren(...lines.flatMap((line, i) => {
+      const span = document.createElement('span');
+      span.className = 'fit';
+      span.textContent = line;
+      return i ? [' ', span] : [span];
+    }));
+  });
+}
+breakLines();
 
 // Scale each .fit line so its visible letters exactly fill the container.
 // Letters have blank space built into their sides, so measuring the text box
@@ -44,4 +69,5 @@ function fit() {
   });
 }
 document.fonts.ready.then(fit);
+smallScreen.addEventListener('change', () => { breakLines(); fit(); });
 addEventListener('resize', fit);
