@@ -32,6 +32,8 @@ One design has been chosen. It is a static HTML and CSS mockup in `mockups-poste
 
 Preview with the `mockups-poster` server in `.claude/launch.json` (port 4174). The browser caches hard, so force a refresh after editing.
 
+Pushing to `main` publishes `mockups-poster/` to GitHub Pages, so only merge and push when the owner asks.
+
 ## Design rules
 
 - **It must work for any film.** No type sizes, spacing or tweaks for one particular film. If something doesn't fit, change the rule or the content.
@@ -50,6 +52,12 @@ Preview with the `mockups-poster` server in `.claude/launch.json` (port 4174). T
 
 - Set `--c` on the film's `<article>`, sampled from its own stills. Prefer a colour that runs through several of them.
 - Black-and-white films have no `--c`, so they use the default `--fg`.
+
+### Credits
+
+- Put a `<wbr>` between names, not a space.
+- The exception is the opening "A film by" line, where the directors and film title read as one piece of text (`class="group"`), with ordinary spaces and an ampersand between two directors.
+- Every other credit, including "Directed by", lists names separately with no ampersand.
 
 ## Images
 
