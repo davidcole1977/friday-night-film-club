@@ -28,11 +28,19 @@ document.querySelectorAll('.fit').forEach(title => {
   }));
 });
 
-// Scale each .fit line so it exactly fills its container.
+// Scale each .fit line so its visible letters exactly fill the container.
+// Letters have blank space built into their sides, so measuring the text box
+// would leave big titles slightly inset. Measure the drawn letters instead, and
+// shift each line left to cancel the space before its first letter.
+const ruler = document.createElement('canvas').getContext('2d');
+
 function fit() {
   document.querySelectorAll('.fit').forEach(el => {
-    el.style.fontSize = '100px';
-    el.style.fontSize = 100 * el.parentElement.clientWidth / el.getBoundingClientRect().width + 'px';
+    ruler.font = `100px ${getComputedStyle(el).fontFamily}`;
+    const ink = ruler.measureText(el.textContent.trim().toUpperCase()); // Titles are uppercase in the CSS.
+    const scale = el.parentElement.getBoundingClientRect().width / (ink.actualBoundingBoxLeft + ink.actualBoundingBoxRight);
+    el.style.fontSize = `${100 * scale}px`;
+    el.style.marginLeft = `${ink.actualBoundingBoxLeft * scale}px`;
   });
 }
 document.fonts.ready.then(fit);

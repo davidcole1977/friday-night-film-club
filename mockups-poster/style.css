@@ -13,7 +13,7 @@ ul { list-style: none; }
 .row { gap: var(--gap); }
 .stills img { width: 100%; object-fit: cover; object-position: var(--focus, 50% 50%); }
 
-:root { --gap: 8px; --space: clamp(96px, 22vw, 220px); /* between every section */ --edge: 32px; /* page bottom */ --bg: #0e0c0c; --fg: #ece8de; --dim: #aaa49a; }
+:root { --gap: 8px; --space: clamp(128px, 22vw, 220px); /* between every section */ --edge: 32px; /* page bottom */ --bg: #0e0c0c; --fg: #ece8de; --dim: #aaa49a; }
 /* Supporting text: --text for film details and the line above a title,
    --label for the small labels. On large screens they join a 1.6 scale with
    the biggest fixed sizes: 15 label, 24 text, 60 date, 96 previous night. */
@@ -52,8 +52,8 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
 .badges b { background: var(--dim); color: var(--bg); font-size: 22px; line-height: 1; padding: 4px 7px; }
 .badges span { padding: 4px 8px; align-self: center; }
 .end { padding-bottom: var(--edge); }
-.end .prev { display: block; text-align: center; font-size: var(--text); text-transform: uppercase; }
-.end .prev b { display: block; margin-top: 20px; font: 400 clamp(32px, 7.5vw, 96px)/1.25 Anton, Impact, sans-serif; }
+.end .prev { display: block; max-width: 1060px; margin-inline: auto; text-align: center; font-size: var(--text); text-transform: uppercase; }
+.end .prev b { display: block; margin-top: 20px; font: 400 clamp(32px, 7.5vw, 96px)/.94 Anton, Impact, sans-serif; text-wrap: balance; }
 @media (max-width: 760px) {
   .col { width: calc(100% - 32px); }
   .cast { font-size: 14px; gap: 8px; }
@@ -62,7 +62,7 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
   .film .cast { padding-bottom: 16px; }
   .film .over { padding-top: 32px; }
   .film h2 { margin-top: 16px; }
-  .end .prev b { margin-top: 12px; }
+  .end .prev b { margin-top: 12px; line-height: 1; }
   .bill { margin-top: 48px; font-size: 32px; line-height: 1.32; letter-spacing: .04em; }
 }
 /* Four film details are too tight on phones, so length drops out. */
