@@ -1541,5 +1541,57 @@
         ]
       }
     ]
+  },
+  {
+    "id": "christmas",
+    "theme": "Christmas",
+    "chosenBy": "Scott Campbell",
+    "date": "2024-12-20",
+    "films": [
+      {
+        "title": "Tokyo Godfathers",
+        "year": 2003,
+        "country": "Japan",
+        "minutes": 92,
+        "chosenBy": "David Cole",
+        "colour": "#d9b04c",
+        "credits": {
+          "directors": ["Satoshi Kon"],
+          "actors": ["Tōru Emori", "Yoshiaki Umegaki", "Aya Okamoto"],
+          "writers": ["Keiko Nobumoto", "Satoshi Kon"],
+          "cinematographers": ["Katsutoshi Sugai"],
+          "editors": ["Takeshi Seyama", "Kashiko Kimura"],
+          "composers": ["Keiichi Suzuki", "Moonriders"]
+        },
+        "stills": [
+          { "file": "tokyo-godfathers-2.jpg" },
+          { "file": "tokyo-godfathers-3.jpg" },
+          { "file": "tokyo-godfathers-1.jpg", "focus": "50% 0%" },
+          { "file": "tokyo-godfathers-4.jpg", "focus": "50% 0%" }
+        ]
+      },
+      {
+        "title": "Violent Night",
+        "year": 2022,
+        "country": "USA",
+        "minutes": 112,
+        "chosenBy": "Scott Campbell",
+        "colour": "#c8202f",
+        "credits": {
+          "directors": ["Tommy Wirkola"],
+          "actors": ["David Harbour", "John Leguizamo", "Alex Hassell", "Alexis Louder", "Beverly D’Angelo"],
+          "writers": ["Pat Casey", "Josh Miller"],
+          "cinematographers": ["Matthew Weston"],
+          "editors": ["Jim Page"],
+          "composers": ["Dominic Lewis"]
+        },
+        "stills": [
+          { "file": "violent-night-4.jpg" },
+          { "file": "violent-night-2.jpg", "focus": "85% 50%" },
+          { "file": "violent-night-3.jpg", "focus": "50% 5%" },
+          { "file": "violent-night-1.jpg" }
+        ]
+      }
+    ]
   }
 ]
