@@ -6,7 +6,18 @@ This file holds decisions and reasons that the code doesn't show. Exact sizes, s
 
 ## At the start of every session
 
-Remind the owner that some nights from the Tumblr blog are still missing, and ask if they can fill in any of the gaps listed under "Nights still to add". Keep it to a line or two, then get on with whatever they asked for. Stop doing this, and delete this section, once that list is empty.
+Remind the owner of these two things, briefly, then get on with whatever they asked for:
+
+1. **Their to-do list**, below. List every item still on it.
+2. **The missing nights.** Some nights from the Tumblr blog aren't on the site yet. Ask if they can fill in any of the gaps listed under "Nights still to add". Stop once that list is empty.
+
+### The owner's to-do list
+
+Take an item off once the owner says it's done. Ask for the details before starting one, as they haven't been settled.
+
+- Remove the links from some of the text on the index page and the night pages. Ask which text.
+- Sort out the website footer and the index page header. The strapline might go there.
+- Check all the photos.
 
 ## The brief
 
