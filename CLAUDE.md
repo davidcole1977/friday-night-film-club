@@ -38,7 +38,7 @@ Preview with the `mockups-poster` server in `.claude/launch.json` (port 4174). T
 - **Same role, same style.** When changing an element, change everything that does the same job. Use the shared CSS variables.
 - Don't make all the text scale with the screen. Only large type does.
 - Black page, no site header. Each night just has a small "All the nights" link to the index, top left.
-- "A film by **Name**" stays above each film title.
+- "Chosen by **Name**" goes above each film title, naming the club member who picked the film.
 - Film details are director, year, country and length. List one main country only. On phones, length is hidden, not country.
 - No verdicts, ratings or press quotes.
 - `fit.js` sizes every big title to the exact width of the photos and decides where long titles break. Don't set title sizes or line breaks by hand.
