@@ -90,9 +90,9 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
   .film h2 { margin-top: 16px; }
   .night b { margin-top: 12px; line-height: 1; }
   .night .date { font-size: 30px; }
-  /* Stills on the index stack, each at full width. */
-  .night .row { grid-template-columns: 1fr; }
-  .night .row > * { --shape: 16 / 9; }
+  /* A pair of stills on the index stacks, each at full width. Nights with more
+     than two films have several rows, and keep the same layout as on large screens. */
+  .night .row:only-child { grid-template-columns: 1fr; }
   .bill { font-size: 32px; line-height: 1.32; letter-spacing: .04em; }
 }
 /* Four film details are too tight on phones, so length drops out. */
