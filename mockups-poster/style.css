@@ -13,7 +13,7 @@ ul { list-style: none; }
 .row { gap: var(--gap); }
 .stills img { width: 100%; object-fit: cover; object-position: var(--focus, 50% 50%); }
 
-:root { --gap: 8px; --space: clamp(96px, 22vw, 220px); /* between every section */ --edge: 28px; /* page bottom */ --bg: #0e0c0c; --fg: #ece8de; --dim: #aaa49a; }
+:root { --gap: 8px; --space: clamp(96px, 22vw, 220px); /* between every section */ --edge: 32px; /* page bottom */ --bg: #0e0c0c; --fg: #ece8de; --dim: #aaa49a; }
 /* Supporting text: --text for film details and the line above a title,
    --label for the small labels. On large screens they join a 1.6 scale with
    the biggest fixed sizes: 15 label, 24 text, 60 date, 96 previous night. */
@@ -39,14 +39,14 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
 .over { text-align: center; text-transform: uppercase; font-size: var(--text); }
 .date { font-weight: 300; font-size: clamp(30px, 4.4vw, 60px); line-height: 1; letter-spacing: -.02em; text-align: center; margin-top: clamp(20px, 4vw, 48px); }
 .film .cast { padding-bottom: 20px; }
-.film .over { padding-top: 34px; }
+.film .over { padding-top: 48px; }
 .film h2 { color: var(--c); margin-top: 24px; }
-.bill { font-family: "Six Caps", "League Gothic", Impact, sans-serif; text-transform: uppercase; text-align: center; font-size: 46px; line-height: 1.32; letter-spacing: .025em; word-spacing: .06em; max-width: 1060px; margin: clamp(32px, 5vw, 60px) auto 0; color: var(--dim); text-wrap: balance; }
+.bill { font-family: "Six Caps", "League Gothic", Impact, sans-serif; text-transform: uppercase; text-align: center; font-size: 46px; line-height: 1.32; letter-spacing: .025em; word-spacing: .06em; max-width: 1060px; margin: 72px auto 0; color: var(--dim); text-wrap: balance; }
 .bill span { white-space: nowrap; }
 /* Labels use the same face and size as the ones above each film: the narrow
    billing face is unreadable when small. */
 .bill i { display: inline-block; font: 400 var(--label)/1 "Helvetica Neue", Helvetica, "Inter Tight", Arial, sans-serif; letter-spacing: .01em; word-spacing: 0; text-align: right; vertical-align: .25em; margin: 0 .5em 0 .8em; }
-.badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 26px; color: var(--dim); }
+.badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 24px; color: var(--dim); }
 .badges li { display: flex; align-items: stretch; border: 2px solid; font-size: 11px; font-weight: 700; line-height: 1.1; text-transform: uppercase; }
 .badges b { background: var(--dim); color: var(--bg); font-size: 22px; line-height: 1; padding: 4px 7px; }
 .badges span { padding: 4px 8px; align-self: center; }
@@ -58,9 +58,10 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
   .cast { font-size: 14px; gap: 8px; }
   .over { font-size: 15px; }
   .film .cast { padding-bottom: 16px; }
-  .film .over { padding-top: 20px; }
-  .film h2 { margin-top: 14px; }
-  .bill { font-size: 32px; line-height: 1.32; letter-spacing: .04em; }
+  .film .over { padding-top: 32px; }
+  .film h2 { margin-top: 16px; }
+  .end .prev b { margin-top: 12px; }
+  .bill { margin-top: 48px; font-size: 32px; line-height: 1.32; letter-spacing: .04em; }
 }
 /* Four film details are too tight on phones, so length drops out. */
 @media (max-width: 520px) {
