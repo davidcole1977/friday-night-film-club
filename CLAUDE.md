@@ -15,7 +15,6 @@ Remind the owner of these two things, briefly, then get on with whatever they as
 
 Take an item off once the owner says it's done. Ask for the details before starting one, as they haven't been settled.
 
-- Remove the links from some of the text on the index page and the night pages. Ask which text.
 - Sort out the website footer and the index page header. The strapline might go there.
 - Check all the photos.
 
@@ -97,7 +96,7 @@ The Tumblr export is in `~/Downloads/e4e0edfb85c4a39141caa810454cd19a4491c9f1a16
 - Several directors go one per line at every width, so the names always sit flush with the edge of the photos. The details are centred vertically against each other. The owner chose this over aligning them at the top or bottom.
 - No verdicts, ratings or press quotes.
 - `fit.js` sizes every big title to the exact width of the photos and decides where long titles break. Don't set title sizes or line breaks by hand.
-- In links to a night, the text and each still are separate links. The blank space around them must not be clickable.
+- On the index, the theme title and each still link to the night, as separate links. The film names are plain text, and so is "Previous theme" on the night pages, where only the title below it links. The blank space around them must not be clickable.
 - Links dim to `--dim` on hover. No underlines: they cut through large titles that run over two lines.
 - On the index, a night's stills stack at full width up to 760px, and sit side by side from 761px. Night pages keep their pairs at every width.
 
