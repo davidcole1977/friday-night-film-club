@@ -43,7 +43,9 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
 .film h2 { color: var(--c); margin-top: 24px; }
 .bill { font-family: "Six Caps", "League Gothic", Impact, sans-serif; text-transform: uppercase; text-align: center; font-size: 46px; line-height: 1.32; letter-spacing: .025em; word-spacing: .06em; max-width: 1060px; margin: clamp(32px, 5vw, 60px) auto 0; color: var(--dim); text-wrap: balance; }
 .bill span { white-space: nowrap; }
-.bill i { display: inline-block; font-style: normal; font-size: .46em; line-height: .95; text-align: right; vertical-align: .08em; margin: 0 .22em 0 .5em; letter-spacing: .05em; }
+/* Labels use the same face and size as the ones above each film: the narrow
+   billing face is unreadable when small. */
+.bill i { display: inline-block; font: 400 var(--label)/1 "Helvetica Neue", Helvetica, "Inter Tight", Arial, sans-serif; letter-spacing: .01em; word-spacing: 0; text-align: right; vertical-align: .25em; margin: 0 .5em 0 .8em; }
 .badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 26px; color: var(--dim); }
 .badges li { display: flex; align-items: stretch; border: 2px solid; font-size: 11px; font-weight: 700; line-height: 1.1; text-transform: uppercase; }
 .badges b { background: var(--dim); color: var(--bg); font-size: 22px; line-height: 1; padding: 4px 7px; }
