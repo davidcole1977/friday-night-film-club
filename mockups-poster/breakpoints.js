@@ -1,6 +1,6 @@
 // Mockup-only breakpoint indicator: shows the current width and range.
 // The ranges come from the page's own media queries, so they stay up to date.
-// Press B to hide or show it.
+// Hidden by default. Press B to show or hide it.
 const starts = new Set([0]);
 for (const sheet of document.styleSheets) {
   let rules = [];
@@ -16,7 +16,7 @@ const ranges = [...starts].sort((a, b) => a - b);
 
 const bar = document.createElement('div');
 bar.setAttribute('aria-hidden', 'true');
-bar.style.cssText = 'position:fixed;z-index:9;left:0;bottom:0;display:flex;pointer-events:none;white-space:nowrap;font:500 11px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;font-variant-numeric:tabular-nums';
+bar.style.cssText = 'position:fixed;z-index:9;left:0;bottom:0;display:none;pointer-events:none;white-space:nowrap;font:500 11px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;font-variant-numeric:tabular-nums';
 const width = document.createElement('b');
 width.style.cssText = 'padding:8px;min-width:6ch;text-align:center;background:#ffe14d;color:#111';
 bar.append(width);
