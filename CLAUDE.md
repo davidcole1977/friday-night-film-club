@@ -117,7 +117,7 @@ The templates already do this; keep it if you change them.
 
 The build decides the rows, so only the order of the stills can be chosen. These rules are for choosing that order.
 
-- **Full width (16:9):** big, sharp stills and group scenes that need the space. At least 1280px wide.
+- **Full width (16:9):** big, sharp stills and group scenes that need the space. At least 1280px wide. Very wide films lose their sides here (about a fifth on Tron). The owner is happy with that, so don't add a wider slot. Squarer photos lose some of their top or bottom, and the owner is happy with that too: they don't have to go in pairs, where the 3/5 slot crops them even more.
 - **3/5 slot (2:1):** two people or a wider scene. Squarer photos lose a lot of their top and bottom.
 - **2/5 slot (4:3):** a close-up of one person, or a small, soft or squarer still. It is only 128px wide on a small phone, so avoid groups.
 - The 4:3 and 2:1 shapes keep a pair equal in height. The owner has agreed these shapes, so don't change them.
@@ -138,11 +138,6 @@ Agreed one number at a time, using `mockups-poster/image-grids.html`, and set in
 - **8 images:** full width, 2/5 + 3/5, 3/5 + 2/5, full width, 2/5 + 3/5.
 - **9 images:** full width, 2/5 + 3/5, 3/5 + 2/5, full width, 2/5 + 3/5, full width. The longest of all, so prefer 8 or 10.
 - **10 images:** full width, 2/5 + 3/5, 3/5 + 2/5, full width, 2/5 + 3/5, 3/5 + 2/5. This is the most a film can have.
-
-### Still to decide
-
-- Very wide films lose their sides in the 16:9 full-width slot (about a fifth on Tron). Add a wider slot?
-- Squarer photos lose their top or bottom at full width. Always put them in pairs?
 
 ### Adding stills
 
@@ -165,5 +160,4 @@ Agreed one number at a time, using `mockups-poster/image-grids.html`, and set in
 
 - Replace the stills that are too small for their slots. The worst are in Filth, Godzilla Minus One, Together, El Topo, Body Melt, Grand Theft Auto, Bande a part (2), Alphaville (3 and 4), Paris, Texas (2), The Great Hip Hop Hoax (2) and Child of Peach (1 and 3). Among the unthemed films, they are The Abominable Dr. Phibes (all), Stalker (all), Danger: Diabolik (2), Plan 9 from Outer Space (2), Nausicaa (1), Pinocchio 964 (2), The Secret Adventures of Tom Thumb (3), Suspiria (3) and Re-Animator (3). The numbers are the ones in the filenames.
 - Replace `fire-walk-with-me-3.jpg` and `nausicaa-of-the-valley-of-the-wind-1.jpg`, which have Blu-ray.com watermarks. The page crops nearly all of the first one out, but the second shows faintly.
-- Settle the image questions above.
 - Find a home for the links All the Films and About the Eejits. The footer has been suggested.
