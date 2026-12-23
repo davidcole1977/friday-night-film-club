@@ -58,8 +58,9 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
 .bill span { white-space: nowrap; } /* keep names in one piece… */
 .bill .group { white-space: normal; } /* …but let a group wrap if it is too long for one line */
 /* Labels use the same face and size as the ones above each film: the narrow
-   billing face is unreadable when small. */
-.bill i { display: inline-block; font: 400 var(--label)/1 "Helvetica Neue", Helvetica, "Inter Tight", Arial, sans-serif; letter-spacing: .01em; word-spacing: 0; text-align: right; vertical-align: .25em; margin: 0 .5em 0 .8em; }
+   billing face is unreadable when small. Their bottom line sits on the same
+   baseline as the names, which is the browser's default. */
+.bill i { display: inline-block; font: 400 var(--label)/1 "Helvetica Neue", Helvetica, "Inter Tight", Arial, sans-serif; letter-spacing: .01em; word-spacing: 0; text-align: right; margin: 0 .5em 0 .8em; }
 .film .bill i { margin-left: 0; }
 .badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 24px; color: var(--dim); }
 .badges li { display: flex; align-items: stretch; border: 2px solid; font-size: 11px; font-weight: 700; line-height: 1.1; text-transform: uppercase; }
