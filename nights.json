@@ -1648,5 +1648,239 @@
         ]
       }
     ]
+  },
+  {
+    "id": "blaxploitation",
+    "theme": "Blaxploitation",
+    "chosenBy": "TBC",
+    "date": null,
+    "films": [
+      {
+        "title": "Blacula",
+        "year": 1972,
+        "country": "USA",
+        "minutes": 93,
+        "chosenBy": "TBC",
+        "colour": "#62b3b4",
+        "credits": {
+          "directors": ["William Crain"],
+          "actors": ["William Marshall", "Vonetta McGee", "Denise Nicholas", "Gordon Pinsent", "Charles Macaulay", "Thalmus Rasulala"],
+          "writers": ["Joan Torres", "Raymond Koenig"],
+          "cinematographers": ["John M. Stephens"],
+          "editors": ["Allan Jacobs"],
+          "composers": ["Gene Page"]
+        },
+        "stills": [
+          { "file": "blacula-2.jpg" },
+          { "file": "blacula-1.jpg", "focus": "50% 0%" },
+          { "file": "blacula-3.jpg", "focus": "50% 15%" },
+          { "file": "blacula-4.jpg" }
+        ]
+      },
+      {
+        "title": "Coonskin",
+        "year": 1975,
+        "country": "USA",
+        "minutes": 83,
+        "chosenBy": "TBC",
+        "colour": "#d54739",
+        "credits": {
+          "directors": ["Ralph Bakshi"],
+          "actors": ["Barry White", "Charles Gordone", "Philip Michael Thomas", "Scatman Crothers"],
+          "writers": ["Ralph Bakshi"],
+          "cinematographers": ["William A. Fraker"],
+          "editors": ["Donald W. Ernst"],
+          "composers": ["Chico Hamilton"]
+        },
+        "customCredits": [
+          { "label": "Based on the Uncle Remus stories by", "people": ["Joel Chandler Harris"] }
+        ],
+        "stills": [
+          { "file": "coonskin-4.jpg" },
+          { "file": "coonskin-1.jpg" },
+          { "file": "coonskin-3.jpg" },
+          { "file": "coonskin-2.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "french-new-wave",
+    "theme": "French new wave",
+    "chosenBy": "TBC",
+    "date": null,
+    "films": [
+      {
+        "title": "Bande à part",
+        "year": 1964,
+        "country": "France",
+        "minutes": 97,
+        "chosenBy": "TBC",
+        "credits": {
+          "directors": ["Jean-Luc Godard"],
+          "actors": ["Anna Karina", "Sami Frey", "Claude Brasseur", "Louisa Colpeyn"],
+          "writers": ["Jean-Luc Godard"],
+          "cinematographers": ["Raoul Coutard"],
+          "editors": ["Agnès Guillemot", "Françoise Collin"],
+          "composers": ["Michel Legrand"]
+        },
+        "customCredits": [
+          { "label": "Based on the novel by", "people": ["Dolores Hitchens"] }
+        ],
+        "stills": [
+          { "file": "bande-a-part-1.jpg", "focus": "50% 60%" },
+          { "file": "bande-a-part-2.jpg", "focus": "30% 50%" },
+          { "file": "bande-a-part-4.jpg", "focus": "50% 60%" },
+          { "file": "bande-a-part-3.jpg", "focus": "50% 40%" }
+        ]
+      },
+      {
+        "title": "Alphaville",
+        "year": 1965,
+        "country": "France",
+        "minutes": 99,
+        "chosenBy": "TBC",
+        "credits": {
+          "directors": ["Jean-Luc Godard"],
+          "actors": ["Eddie Constantine", "Anna Karina", "Akim Tamiroff", "Howard Vernon"],
+          "writers": ["Jean-Luc Godard"],
+          "cinematographers": ["Raoul Coutard"],
+          "editors": ["Agnès Guillemot"],
+          "composers": ["Paul Misraki"]
+        },
+        "stills": [
+          { "file": "alphaville-2.jpg", "focus": "50% 40%" },
+          { "file": "alphaville-3.jpg" },
+          { "file": "alphaville-4.jpg", "focus": "50% 45%" },
+          { "file": "alphaville-1.jpg", "focus": "50% 50%" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wenders",
+    "theme": "Wim Wenders",
+    "chosenBy": "TBC",
+    "date": null,
+    "films": [
+      {
+        "title": "Paris, Texas",
+        "year": 1984,
+        "country": "West Germany",
+        "minutes": 147,
+        "chosenBy": "TBC",
+        "colour": "#d32f30",
+        "credits": {
+          "directors": ["Wim Wenders"],
+          "actors": ["Harry Dean Stanton", "Nastassja Kinski", "Dean Stockwell", "Aurore Clément", "Hunter Carson"],
+          "writers": ["Sam Shepard"],
+          "cinematographers": ["Robby Müller"],
+          "editors": ["Peter Przygodda"],
+          "composers": ["Ry Cooder"]
+        },
+        "customCredits": [
+          { "label": "Adapted by", "people": ["L. M. Kit Carson"] }
+        ],
+        "stills": [
+          { "file": "paris-texas-4.jpg" },
+          { "file": "paris-texas-2.jpg" },
+          { "file": "paris-texas-1.jpg" },
+          { "file": "paris-texas-3.jpg" }
+        ]
+      },
+      {
+        "title": "Perfect Days",
+        "year": 2023,
+        "country": "Japan",
+        "minutes": 124,
+        "chosenBy": "TBC",
+        "colour": "#6a8fd0",
+        "credits": {
+          "directors": ["Wim Wenders"],
+          "actors": ["Kōji Yakusho", "Tokio Emoto", "Arisa Nakano", "Aoi Yamada", "Yumi Asō", "Sayuri Ishikawa", "Tomokazu Miura", "Min Tanaka"],
+          "writers": ["Wim Wenders", "Takuma Takasaki"],
+          "cinematographers": ["Franz Lustig"],
+          "editors": ["Toni Froschhammer"]
+        },
+        "stills": [
+          { "file": "perfect-days-4.jpg" },
+          { "file": "perfect-days-1.jpg" },
+          { "file": "perfect-days-2.jpg" },
+          { "file": "perfect-days-3.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "silent-movies",
+    "theme": "Silent movies",
+    "chosenBy": "TBC",
+    "date": null,
+    "films": [
+      {
+        "title": "Hundreds of Beavers",
+        "year": 2022,
+        "country": "USA",
+        "minutes": 108,
+        "chosenBy": "TBC",
+        "credits": {
+          "directors": ["Mike Cheslik"],
+          "actors": ["Ryland Tews", "Olivia Graves", "Wes Tank", "Doug Mancheski", "Luis Rico"],
+          "writers": ["Mike Cheslik", "Ryland Tews"],
+          "cinematographers": ["Quinn Hester"],
+          "editors": ["Mike Cheslik"],
+          "composers": ["Chris Ryan"]
+        },
+        "stills": [
+          { "file": "hundreds-of-beavers-2.jpg" },
+          { "file": "hundreds-of-beavers-3.jpg", "focus": "50% 0%" },
+          { "file": "hundreds-of-beavers-4.jpg" },
+          { "file": "hundreds-of-beavers-1.jpg", "focus": "50% 20%" }
+        ]
+      },
+      {
+        "title": "The General",
+        "year": 1926,
+        "country": "USA",
+        "minutes": 79,
+        "chosenBy": "TBC",
+        "credits": {
+          "directors": ["Buster Keaton", "Clyde Bruckman"],
+          "actors": ["Buster Keaton", "Marion Mack", "Glen Cavender", "Jim Farley"],
+          "writers": ["Al Boasberg", "Clyde Bruckman", "Buster Keaton", "Charles Smith"],
+          "cinematographers": ["Devereaux Jennings", "Bert Haines"],
+          "editors": ["Buster Keaton", "Sherman Kell"]
+        },
+        "customCredits": [
+          { "label": "Based on the memoir by", "people": ["William Pittenger"] }
+        ],
+        "stills": [
+          { "file": "the-general-1.jpg" },
+          { "file": "the-general-2.jpg" },
+          { "file": "the-general-3.jpg" },
+          { "file": "the-general-4.jpg" }
+        ]
+      },
+      {
+        "title": "Sherlock Jr.",
+        "year": 1924,
+        "country": "USA",
+        "minutes": 45,
+        "chosenBy": "TBC",
+        "credits": {
+          "directors": ["Buster Keaton"],
+          "actors": ["Buster Keaton", "Kathryn McGuire", "Joe Keaton", "Erwin Connelly", "Ward Crane"],
+          "writers": ["Jean Havez", "Joseph A. Mitchell", "Clyde Bruckman"],
+          "cinematographers": ["Elgin Lessley", "Byron Houck"],
+          "editors": ["Buster Keaton"]
+        },
+        "stills": [
+          { "file": "sherlock-jr-2.jpg" },
+          { "file": "sherlock-jr-4.jpg", "focus": "50% 0%" },
+          { "file": "sherlock-jr-3.jpg", "focus": "50% 10%" },
+          { "file": "sherlock-jr-1.jpg", "focus": "50% 30%" }
+        ]
+      }
+    ]
   }
 ]

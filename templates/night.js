@@ -50,7 +50,7 @@ export default ({ night, previous, ...page }) => base({
   nav: html`<nav class="back col"><a href="${page.root}"><span aria-hidden="true">←</span> All themes</a></nav>`,
   main: html`<div class="theme col">
 <div class="fit-box"><h1 class="fit">${night.theme}</h1></div>
-<p class="date"><time datetime="${night.date}">${night.shortDate}</time></p>
+${night.date && html`<p class="date"><time datetime="${night.date}">${night.shortDate}</time></p>`}
 </div>
 ${night.films.map(item => film(item, page.root))}`,
   previous: previous && html`<p class="night">Previous theme <b><a href="${page.root}${previous.id}/">${previous.theme}</a></b></p>`,

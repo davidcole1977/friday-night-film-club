@@ -56,8 +56,10 @@ function findProblems(nights) {
     check(!ids.has(night.id), 'another night has the same id');
     ids.add(night.id);
     for (const key of ['theme', 'chosenBy']) check(night[key], `${key} is missing`);
-    const date = new Date(`${night.date}T00:00:00Z`);
-    check(!isNaN(date) && date.toISOString().startsWith(night.date), `"${night.date}" is not a date like 2026-12-11`);
+    if (night.date !== null) {
+      const date = new Date(`${night.date}T00:00:00Z`);
+      check(!isNaN(date) && date.toISOString().startsWith(night.date), `"${night.date}" is not a date like 2026-12-11, or null if it isn't known`);
+    }
     check(night.films?.length, 'there are no films');
     for (const film of night.films ?? []) {
       const checkFilm = (ok, message) => check(ok, `${film.title ?? 'a film'}: ${message}`);
@@ -87,12 +89,17 @@ if (problems.length) {
   process.exit(1);
 }
 
+// Newest first. Nights without a date come last, in the order they appear in the file.
+const sorted = [
+  ...data.filter(night => night.date).toSorted((a, b) => b.date.localeCompare(a.date)),
+  ...data.filter(night => !night.date),
+];
+
 // Add everything that can be worked out from the data.
-const nights = data
-  .toSorted((a, b) => b.date.localeCompare(a.date))
+const nights = sorted
   .map(night => ({
     ...night,
-    shortDate: night.date.slice(2).split('-').reverse().join('.'),
+    shortDate: night.date?.slice(2).split('-').reverse().join('.'),
     filmTitles: listParts(night.films.map(film => film.title)).join(' '),
     still: night.films[0].stills[0], // For link previews.
     rows: arrangeRows(night.films.map(film => film.stills[0]), indexLayouts(night.films.length)),
