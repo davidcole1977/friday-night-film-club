@@ -2,6 +2,10 @@
 
 Website for Friday Night Film Club.
 
+## Live site
+
+The mockups are published at https://davidcole1977.github.io/friday-night-film-club/. The site updates by itself whenever a change to `mockups-poster/` is pushed to `main`.
+
 ## Mockup tools
 
 On any mockup page, press **B** to show or hide the mockup tools. They're hidden by default, including each time a page loads.
