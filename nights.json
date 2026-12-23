@@ -62,7 +62,7 @@
   {
     "id": "patrick-stewart",
     "theme": "Sir Patrick Stewart",
-    "chosenBy": "TBC",
+    "chosenBy": "David Cole",
     "date": "2026-11-27",
     "films": [
       {
@@ -70,7 +70,7 @@
         "year": 1981,
         "country": "UK",
         "minutes": 140,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "colour": "#d3c285",
         "credits": {
           "directors": ["John Boorman"],
@@ -95,7 +95,7 @@
         "year": 1996,
         "country": "USA",
         "minutes": 111,
-        "chosenBy": "TBC",
+        "chosenBy": "Scott Campbell",
         "colour": "#77a4e8",
         "credits": {
           "directors": ["Jonathan Frakes"],
@@ -120,7 +120,7 @@
   {
     "id": "herzog",
     "theme": "Werner Herzog",
-    "chosenBy": "TBC",
+    "chosenBy": "David Cole",
     "date": "2026-10-23",
     "films": [
       {
@@ -128,7 +128,7 @@
         "year": 1972,
         "country": "West Germany",
         "minutes": 94,
-        "chosenBy": "TBC",
+        "chosenBy": "Scott Campbell",
         "colour": "#c3a977",
         "credits": {
           "directors": ["Werner Herzog"],
@@ -150,7 +150,7 @@
         "year": 1982,
         "country": "West Germany",
         "minutes": 157,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "colour": "#7fa878",
         "credits": {
           "directors": ["Werner Herzog"],
@@ -294,7 +294,7 @@
   {
     "id": "hitchcock",
     "theme": "Alfred Hitchcock",
-    "chosenBy": "TBC",
+    "chosenBy": "David Cole",
     "date": "2026-09-18",
     "films": [
       {
@@ -302,7 +302,7 @@
         "year": 1954,
         "country": "USA",
         "minutes": 112,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "colour": "#d98a5f",
         "credits": {
           "directors": ["Alfred Hitchcock"],
@@ -327,7 +327,7 @@
         "year": 1955,
         "country": "USA",
         "minutes": 99,
-        "chosenBy": "TBC",
+        "chosenBy": "Scott Campbell",
         "colour": "#e0a54f",
         "credits": {
           "directors": ["Alfred Hitchcock"],
@@ -352,7 +352,7 @@
   {
     "id": "pot-luck",
     "theme": "Pot luck",
-    "chosenBy": "TBC",
+    "chosenBy": "Scott Campbell",
     "date": "2026-08-14",
     "films": [
       {
@@ -360,7 +360,7 @@
         "year": 1987,
         "country": "Taiwan",
         "minutes": 96,
-        "chosenBy": "TBC",
+        "chosenBy": "Scott Campbell",
         "colour": "#57b8cd",
         "credits": {
           "directors": ["Chen Chun-liang", "Chao Chung-hsing"],
@@ -377,7 +377,7 @@
         "year": 2012,
         "country": "UK",
         "minutes": 92,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "colour": "#c9935f",
         "credits": {
           "directors": ["Peter Strickland"],
@@ -458,7 +458,7 @@
   {
     "id": "rotoscoping",
     "theme": "Rotoscoping",
-    "chosenBy": "TBC",
+    "chosenBy": "Scott Campbell",
     "date": "2026-07-10",
     "films": [
       {
@@ -466,7 +466,7 @@
         "year": 2017,
         "country": "Poland",
         "minutes": 95,
-        "chosenBy": "TBC",
+        "chosenBy": "Scott Campbell",
         "colour": "#dcae4a",
         "credits": {
           "directors": ["Dorota Kobiela", "Hugh Welchman"],
@@ -488,7 +488,7 @@
         "year": 2001,
         "country": "USA",
         "minutes": 101,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "colour": "#f0e783",
         "credits": {
           "directors": ["Richard Linklater"],
@@ -510,7 +510,7 @@
   {
     "id": "inspired-by-other-movies",
     "theme": "Movies inspired by other movies",
-    "chosenBy": "TBC",
+    "chosenBy": "David Cole",
     "date": "2026-06-26",
     "films": [
       {
@@ -518,7 +518,7 @@
         "year": 2006,
         "country": "Japan",
         "minutes": 90,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "colour": "#d8281c",
         "credits": {
           "directors": ["Satoshi Kon"],
@@ -543,7 +543,7 @@
         "year": 2010,
         "country": "USA",
         "minutes": 148,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "colour": "#c9a878",
         "credits": {
           "directors": ["Christopher Nolan"],
@@ -565,7 +565,7 @@
   {
     "id": "art-house-sleaze",
     "theme": "Art house sleaze",
-    "chosenBy": "TBC",
+    "chosenBy": "Scott Campbell",
     "date": "2026-04-03",
     "films": [
       {
@@ -573,7 +573,7 @@
         "year": 1969,
         "country": "Italy",
         "minutes": 90,
-        "chosenBy": "TBC",
+        "chosenBy": "Scott Campbell",
         "colour": "#869ec9",
         "credits": {
           "directors": ["Piero Schivazappa"],
@@ -595,7 +595,7 @@
         "year": 1976,
         "country": "Italy",
         "minutes": 130,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "colour": "#d1605b",
         "credits": {
           "directors": ["Tinto Brass"],
@@ -620,7 +620,7 @@
   {
     "id": "musicians-acting",
     "theme": "Musicians in a prominent acting role",
-    "chosenBy": "TBC",
+    "chosenBy": "David Cole",
     "date": "2026-03-20",
     "films": [
       {
@@ -628,7 +628,7 @@
         "year": 1975,
         "country": "UK",
         "minutes": 103,
-        "chosenBy": "TBC",
+        "chosenBy": "Scott Campbell",
         "colour": "#d5482c",
         "credits": {
           "directors": ["Ken Russell"],
@@ -649,7 +649,7 @@
         "year": 1996,
         "country": "USA",
         "minutes": 106,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "colour": "#e8961f",
         "credits": {
           "directors": ["Julian Schnabel"],
@@ -674,7 +674,7 @@
   {
     "id": "j-horror",
     "theme": "J Horror",
-    "chosenBy": "TBC",
+    "chosenBy": "David Cole",
     "date": "2026-02-20",
     "films": [
       {
@@ -682,7 +682,7 @@
         "year": 1989,
         "country": "Japan",
         "minutes": 67,
-        "chosenBy": "TBC",
+        "chosenBy": "Scott Campbell",
         "credits": {
           "directors": ["Shinya Tsukamoto"],
           "actors": ["Tomorowo Taguchi", "Kei Fujiwara", "Shinya Tsukamoto"],
@@ -703,7 +703,7 @@
         "year": 1998,
         "country": "Japan",
         "minutes": 95,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "colour": "#5a7fe0",
         "credits": {
           "directors": ["Hideo Nakata"],
@@ -727,7 +727,7 @@
   {
     "id": "jodorowsky",
     "theme": "Alejandro Jodorowsky",
-    "chosenBy": "TBC",
+    "chosenBy": "David Cole",
     "date": "2026-01-02",
     "films": [
       {
@@ -735,7 +735,7 @@
         "year": 1973,
         "country": "Mexico",
         "minutes": 114,
-        "chosenBy": "TBC",
+        "chosenBy": "Scott Campbell",
         "colour": "#20bbcf",
         "credits": {
           "directors": ["Alejandro Jodorowsky"],
@@ -757,7 +757,7 @@
         "year": 1970,
         "country": "Mexico",
         "minutes": 124,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "colour": "#d98f62",
         "credits": {
           "directors": ["Alejandro Jodorowsky"],
@@ -779,7 +779,7 @@
   {
     "id": "three-colours",
     "theme": "The Three Colours Trilogy",
-    "chosenBy": "TBC",
+    "chosenBy": "David Cole",
     "date": "2025-12-05",
     "films": [
       {
@@ -787,7 +787,7 @@
         "year": 1993,
         "country": "France",
         "minutes": 98,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "colour": "#3d62e6",
         "credits": {
           "directors": ["Krzysztof Kieślowski"],
@@ -809,7 +809,7 @@
         "year": 1994,
         "country": "France",
         "minutes": 92,
-        "chosenBy": "TBC",
+        "chosenBy": "Scott Campbell",
         "colour": "#f3cfa0",
         "credits": {
           "directors": ["Krzysztof Kieślowski"],
@@ -888,7 +888,7 @@
   {
     "id": "edinburgh",
     "theme": "Edinburgh in film",
-    "chosenBy": "TBC",
+    "chosenBy": "David Cole",
     "date": "2025-11-14",
     "films": [
       {
@@ -896,7 +896,7 @@
         "year": 2013,
         "country": "UK",
         "minutes": 97,
-        "chosenBy": "TBC",
+        "chosenBy": "Scott Campbell",
         "colour": "#e06a5e",
         "credits": {
           "directors": ["Jon S. Baird"],
@@ -921,7 +921,7 @@
         "year": 2012,
         "country": "Germany",
         "minutes": 172,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "colour": "#cfa673",
         "credits": {
           "directors": ["Lana Wachowski", "Tom Tykwer", "Lilly Wachowski"],
@@ -946,7 +946,7 @@
   {
     "id": "bfi-directors-100",
     "theme": "BFI Directors’ 100 Greatest Films of All Time",
-    "chosenBy": "TBC",
+    "chosenBy": "David Cole",
     "date": "2025-09-12",
     "films": [
       {
@@ -954,7 +954,7 @@
         "year": 1953,
         "country": "Japan",
         "minutes": 136,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "credits": {
           "directors": ["Yasujirō Ozu"],
           "actors": ["Setsuko Hara", "Chishū Ryū", "Chieko Higashiyama", "Kyōko Kagawa", "Haruko Sugimura", "So Yamamura"],
@@ -975,7 +975,7 @@
   {
     "id": "kurosawa",
     "theme": "Akira Kurosawa",
-    "chosenBy": "TBC",
+    "chosenBy": "Scott Campbell",
     "date": "2025-08-29",
     "films": [
       {
@@ -983,7 +983,7 @@
         "year": 1961,
         "country": "Japan",
         "minutes": 110,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "credits": {
           "directors": ["Akira Kurosawa"],
           "actors": ["Toshiro Mifune", "Tatsuya Nakadai", "Yoko Tsukasa", "Isuzu Yamada", "Daisuke Katō", "Takashi Shimura"],
@@ -1004,7 +1004,7 @@
         "year": 1990,
         "country": "Japan",
         "minutes": 119,
-        "chosenBy": "TBC",
+        "chosenBy": "Scott Campbell",
         "colour": "#d8382a",
         "credits": {
           "directors": ["Akira Kurosawa"],
@@ -1026,7 +1026,7 @@
   {
     "id": "music-documentaries",
     "theme": "Music documentaries",
-    "chosenBy": "TBC",
+    "chosenBy": "David Cole",
     "date": "2025-07-04",
     "films": [
       {
@@ -1034,7 +1034,7 @@
         "year": 2014,
         "country": "UK",
         "minutes": 95,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "colour": "#d99d77",
         "credits": {
           "directors": ["Iain Forsyth", "Jane Pollard"],
@@ -1056,7 +1056,7 @@
         "year": 2013,
         "country": "UK",
         "minutes": 93,
-        "chosenBy": "TBC",
+        "chosenBy": "Scott Campbell",
         "colour": "#e5a831",
         "credits": {
           "directors": ["Jeanie Finlay"],
@@ -1077,7 +1077,7 @@
   {
     "id": "coen-brothers",
     "theme": "The Coen Brothers",
-    "chosenBy": "TBC",
+    "chosenBy": "Scott Campbell",
     "date": "2025-06-27",
     "films": [
       {
@@ -1085,7 +1085,7 @@
         "year": 1998,
         "country": "USA",
         "minutes": 117,
-        "chosenBy": "TBC",
+        "chosenBy": "Scott Campbell",
         "colour": "#d9553f",
         "credits": {
           "directors": ["Joel Coen"],
@@ -1107,7 +1107,7 @@
         "year": 1990,
         "country": "USA",
         "minutes": 115,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "colour": "#d48370",
         "credits": {
           "directors": ["Joel Coen"],
@@ -1129,7 +1129,7 @@
   {
     "id": "architecture",
     "theme": "Architecture",
-    "chosenBy": "TBC",
+    "chosenBy": "David Cole",
     "date": "2025-05-02",
     "films": [
       {
@@ -1137,7 +1137,7 @@
         "year": 1967,
         "country": "France",
         "minutes": 124,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "colour": "#84b8e3",
         "credits": {
           "directors": ["Jacques Tati"],
@@ -1159,7 +1159,7 @@
         "year": 2017,
         "country": "USA",
         "minutes": 104,
-        "chosenBy": "TBC",
+        "chosenBy": "Scott Campbell",
         "colour": "#9fb56a",
         "credits": {
           "directors": ["Kogonada"],
@@ -1181,7 +1181,7 @@
   {
     "id": "swedish-cinema",
     "theme": "Swedish cinema",
-    "chosenBy": "TBC",
+    "chosenBy": "Scott Campbell",
     "date": "2025-04-11",
     "films": [
       {
@@ -1189,7 +1189,7 @@
         "year": 1966,
         "country": "Sweden",
         "minutes": 84,
-        "chosenBy": "TBC",
+        "chosenBy": "Scott Campbell",
         "credits": {
           "directors": ["Ingmar Bergman"],
           "actors": ["Bibi Andersson", "Liv Ullmann"],
@@ -1210,7 +1210,7 @@
         "year": 2000,
         "country": "Sweden",
         "minutes": 106,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "colour": "#f0b93a",
         "credits": {
           "directors": ["Lukas Moodysson"],
@@ -1230,7 +1230,7 @@
   {
     "id": "godzilla",
     "theme": "Godzilla",
-    "chosenBy": "TBC",
+    "chosenBy": "David Cole",
     "date": "2025-03-28",
     "films": [
       {
@@ -1238,7 +1238,7 @@
         "year": 2023,
         "country": "Japan",
         "minutes": 125,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "colour": "#7fb0b0",
         "credits": {
           "directors": ["Takashi Yamazaki"],
@@ -1260,7 +1260,7 @@
         "year": 1954,
         "country": "Japan",
         "minutes": 96,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "credits": {
           "directors": ["Ishirō Honda"],
           "actors": ["Akira Takarada", "Momoko Kōchi", "Akihiko Hirata", "Takashi Shimura"],
@@ -1282,7 +1282,7 @@
   {
     "id": "year-of-your-birth",
     "theme": "Films from the year of your birth",
-    "chosenBy": "TBC",
+    "chosenBy": "David Cole",
     "date": "2025-01-31",
     "films": [
       {
@@ -1290,7 +1290,7 @@
         "year": 1977,
         "country": "USA",
         "minutes": 93,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "colour": "#c98b55",
         "credits": {
           "directors": ["Woody Allen"],
@@ -1311,7 +1311,7 @@
         "year": 1976,
         "country": "USA",
         "minutes": 94,
-        "chosenBy": "TBC",
+        "chosenBy": "Scott Campbell",
         "colour": "#d89a58",
         "credits": {
           "directors": ["Robert Moore"],
@@ -1333,7 +1333,7 @@
   {
     "id": "utter-debauchery",
     "theme": "Utter debauchery",
-    "chosenBy": "TBC",
+    "chosenBy": "David Cole",
     "date": "2025-01-24",
     "films": [
       {
@@ -1341,7 +1341,7 @@
         "year": 1975,
         "country": "Italy",
         "minutes": 116,
-        "chosenBy": "TBC",
+        "chosenBy": "David Cole",
         "colour": "#d09a8a",
         "credits": {
           "directors": ["Pier Paolo Pasolini"],
@@ -1364,7 +1364,7 @@
         "year": 1989,
         "country": "Japan",
         "minutes": 108,
-        "chosenBy": "TBC",
+        "chosenBy": "Scott Campbell",
         "colour": "#d0473a",
         "credits": {
           "directors": ["Hideki Takayama"],
