@@ -1,6 +1,7 @@
 // Mockup-only breakpoint indicator: shows the current width and range.
 // The ranges come from the page's own media queries, so they stay up to date.
-// Hidden by default. Press B to show or hide it.
+// Hidden by default. Press B to show or hide it, along with the page switcher
+// (`nav`, from pages.js). The browser remembers the choice from page to page.
 const starts = new Set([0]);
 for (const sheet of document.styleSheets) {
   let rules = [];
@@ -41,7 +42,15 @@ function showBreakpoint() {
 showBreakpoint();
 addEventListener('resize', showBreakpoint);
 document.body.append(bar);
+function showDebugger() {
+  const on = localStorage.getItem('debugger') === 'on';
+  bar.style.display = on ? 'flex' : 'none';
+  nav.style.display = on ? 'grid' : 'none';
+}
+addEventListener('pageshow', showDebugger); // Also runs when going back to a page.
+showDebugger();
 addEventListener('keydown', e => {
   if (e.key.toLowerCase() !== 'b' || e.metaKey || e.ctrlKey || e.altKey) return;
-  bar.style.display = bar.style.display === 'none' ? 'flex' : 'none';
+  localStorage.setItem('debugger', localStorage.getItem('debugger') === 'on' ? 'off' : 'on');
+  showDebugger();
 });
