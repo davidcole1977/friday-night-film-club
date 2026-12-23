@@ -58,9 +58,8 @@ After a push, check that the new pages load on the live site, as publishing can 
 ### Adding a night
 
 1. Add it to `nights.json`. `id` becomes its address, so don't change it later.
-2. The date is the film night itself, a Friday. For nights from the Tumblr blog, a rough date is fine: suggest one free Friday that fits the usual gap of two weeks, and move on. Posts often went up a week or more after the night, so the post date is only a guide.
-   If the date can't be known, set it to `null`: no date is shown, and the night goes after all the dated ones on the index, in file order. This was the owner's choice for the four Tumblr nights whose themes were known but not their dates.
-3. Check film credits, don't guess them. Ask the owner for the theme, who chose it and who chose each film. Nights not from the Tumblr blog also need stills from the owner.
+2. The date is the film night itself, a Friday. If the owner doesn't know it, as with the remaining Tumblr nights, set it to `null` rather than suggesting a rough one. No date is shown, and the night goes after all the dated ones on the index, in the order they appear in `nights.json`. That order also decides where their "Previous theme" links go.
+3. Check film credits, don't guess them. Where sources disagree, go by the on-screen credits. Leave out scores written later for silent films. Ask the owner for the theme, who chose it and who chose each film. Nights not from the Tumblr blog also need stills from the owner.
    - The club is Scott Campbell and David Cole. "Scott" and "David" mean them.
    - Ask who chose each theme and film one question at a time, not as a list.
    - Use "TBC" for a name that isn't known yet. It shows on the site for films, but not for themes.
@@ -161,13 +160,13 @@ Agreed one number at a time, using `mockups-poster/image-grids.html`, and set in
 ### Films with adult imagery
 
 - Claude doesn't open or screenshot their stills, on the night's page or the index. The owner reviews them, and Claude edits by filename and tests the layout with grey blocks in their place.
-- This covers three nights so far: Utter debauchery, Art house sleaze, and Musicians in a prominent acting role. Ask before viewing the stills of any other film likely to need it. Coonskin's haven't been viewed: the owner hasn't yet said whether Claude may.
+- This covers three nights so far: Utter debauchery, Art house sleaze, and Musicians in a prominent acting role. Ask before viewing the stills of any other film likely to need it. The owner has said Claude can view Coonskin's.
 - No sexualised images of anyone who is, or looks, under 18, drawn or real.
 
 ## Later
 
 - Add the remaining Tumblr nights, listed under "Nights still to add".
-- Replace the stills that are too small for their slots. The worst are in Filth, Godzilla Minus One, Together, El Topo, Body Melt and Grand Theft Auto.
+- Replace the stills that are too small for their slots. The worst are in Filth, Godzilla Minus One, Together, El Topo, Body Melt, Grand Theft Auto, Bande a part (2), Alphaville (3 and 4), Paris, Texas (2), The Great Hip Hop Hoax (2) and Child of Peach (1 and 3). The numbers are the ones in the filenames.
 - Replace `fire-walk-with-me-3.jpg`, which has a Blu-ray.com watermark. The page crops nearly all of it out.
 - Settle the image questions above.
 - Find a home for the links All the Films and About the Eejits. The footer has been suggested.
