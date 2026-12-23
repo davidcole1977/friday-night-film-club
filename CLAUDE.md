@@ -12,7 +12,7 @@ Remind the owner of their to-do list, below, briefly, then get on with whatever 
 
 Take an item off once the owner says it's done. Ask for the details before starting one, as they haven't been settled.
 
-- Sort out the website footer and the index page header. The strapline might go there.
+- Sort out the index page header. The strapline might go there.
 - Check all the photos.
 
 ## The brief
@@ -81,7 +81,7 @@ The Tumblr export is in `~/Downloads/e4e0edfb85c4a39141caa810454cd19a4491c9f1a16
   - **Agreed exception:** `fit.js` shifts big titles slightly left so the first letter lines up exactly with the edge of the photos. The owner asked for this, so keep it.
   - **Agreed exception:** the large text (theme and film titles, dates, and the titles in links to other nights) has the empty space above and below its letters trimmed with `text-box`, because it is sized differently from the rest. Don't trim anything else.
 - Don't make all the text scale with the screen. Only large type does.
-- Black page, no site header. Each night just has a small "All themes" link to the index, top left.
+- Black page, no site header or footer. The owner removed the footer, so pages end with the same space as between sections. Each night just has a small "All themes" link to the index, top left.
 - "Selected by **Name**" goes above each film title, naming the club member who picked the film.
 - Film details are director, year, country and length. List one main country only. On phones, length is hidden, not country.
 - Several directors go one per line at every width, so the names always sit flush with the edge of the photos. The details are centred vertically against each other. The owner chose this over aligning them at the top or bottom.
@@ -160,4 +160,4 @@ Agreed one number at a time, using `mockups-poster/image-grids.html`, and set in
 
 - Replace the stills that are too small for their slots. The worst are in Filth, Godzilla Minus One, Together, El Topo, Body Melt, Grand Theft Auto, Bande a part (2), Alphaville (3 and 4), Paris, Texas (2), The Great Hip Hop Hoax (2) and Child of Peach (1 and 3). Among the unthemed films, they are The Abominable Dr. Phibes (all), Stalker (all), Danger: Diabolik (2), Plan 9 from Outer Space (2), Nausicaa (1), Pinocchio 964 (2), The Secret Adventures of Tom Thumb (3), Suspiria (3) and Re-Animator (3). The numbers are the ones in the filenames.
 - Replace `fire-walk-with-me-3.jpg` and `nausicaa-of-the-valley-of-the-wind-1.jpg`, which have Blu-ray.com watermarks. The page crops nearly all of the first one out, but the second shows faintly.
-- Find a home for the links All the Films and About the Eejits. The footer has been suggested.
+- Find a home for the links All the Films and About the Eejits. There is no footer to put them in.

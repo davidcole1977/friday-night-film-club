@@ -13,7 +13,7 @@ ul { list-style: none; }
 .row { gap: var(--gap); }
 .stills img { width: 100%; object-fit: cover; object-position: var(--focus, 50% 50%); }
 
-:root { --gap: 8px; --space: clamp(128px, 22vw, 220px); /* between every section */ --edge: 32px; /* page top and bottom */ --bg: #0e0c0c; --fg: #ece8de; --dim: #aaa49a; }
+:root { --gap: 8px; --space: clamp(128px, 22vw, 220px); /* between every section, and below the last */ --edge: 32px; /* page top */ --bg: #0e0c0c; --fg: #ece8de; --dim: #aaa49a; }
 /* The gap between photos and the text below them, and between a film title and
    its credits. Set only here, for every film on every page. */
 :root { --title-gap: 48px; }
@@ -23,7 +23,7 @@ ul { list-style: none; }
    the biggest fixed sizes: 15 label, 24 text, 60 date, 96 previous theme. */
 :root { --text: 19px; --label: 12px; --back: 15px; --credit-gap: 16px; /* between names in the credits */ }
 @media (min-width: 1200px) { :root { --text: 24px; --label: 15px; --back: 19px; --credit-gap: 20px; } }
-body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.3; }
+body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.3; }
 .col { width: min(1240px, 100% - 64px); margin-inline: auto; }
 .cast { display: flex; justify-content: space-between; align-items: center; gap: 10px 20px; text-align: center; text-transform: uppercase; font-weight: 700; font-size: var(--text); line-height: 1; letter-spacing: -.01em; text-wrap: balance; }
 .cast small { display: block; font-size: var(--label); font-weight: 400; margin-bottom: 2px; letter-spacing: .01em; }
@@ -37,7 +37,7 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
 .stills img { aspect-ratio: var(--shape, 16 / 9); }
 .two-three > :first-child, .three-two > :last-child { --shape: 4 / 3; }
 .two-three > :last-child, .three-two > :first-child { --shape: 2 / 1; }
-.theme, .film, .night, .end .bill { margin-top: var(--space); }
+.theme, .film, .night { margin-top: var(--space); }
 /* Trim the built-in space above and below large type, so gaps measure true. */
 .fit, .date, .night b { text-box: trim-both cap alphabetic; }
 .fit { font-family: Anton, "League Gothic", Impact, sans-serif; font-weight: 400; text-transform: uppercase; white-space: nowrap; line-height: 1.22; display: block; width: max-content; }
@@ -65,12 +65,6 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
    baseline as the names, which is the browser's default. */
 .bill i { display: inline-block; font: 400 var(--label)/1 "Helvetica Neue", Helvetica, "Inter Tight", Arial, sans-serif; letter-spacing: .01em; word-spacing: 0; text-align: right; }
 .film .bill i { margin-right: calc(var(--credit-gap) / 2); } /* half the gap between names */
-.end .bill i { margin: 0 .5em 0 .8em; } /* the foot of the page has ordinary spaces as well */
-.badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 24px; color: var(--dim); }
-.badges li { display: flex; align-items: stretch; border: 2px solid; font-size: 11px; font-weight: 700; line-height: 1.1; text-transform: uppercase; }
-.badges b { background: var(--dim); color: var(--bg); font-size: 22px; line-height: 1; padding: 4px 7px; }
-.badges span { padding: 4px 8px; align-self: center; }
-.end { padding-bottom: var(--edge); }
 /* Links to a night: the previous one at the foot of each page, and every one,
    with a still from each film, on the index. The text and each still are separate
    links, so the blank space around them can't be clicked. */

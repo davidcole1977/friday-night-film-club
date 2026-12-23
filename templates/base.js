@@ -24,9 +24,7 @@ ${nav}
 <main>
 ${main}
 </main>
-<footer class="end col">${previous}
-<p class="bill"><span>Friday Night Film Club</span> <i>presents</i> <span>Two Eejits</span> <i>in</i> <span>Every Second Friday</span></p>
-<ul class="badges"><li><b>2</b><span>Two eejits<br>strongly cautioned</span></li><li><b>FNFC</b><span>Friday Night<br>Film Club</span></li><li><span>Challenging, cult, art house<br>or just slightly crap</span></li></ul></footer>
+${previous}
 <script src="${root}fit.js"></script>
 <script src="${root}breakpoints.js"></script>
 </body>
