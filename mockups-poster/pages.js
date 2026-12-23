@@ -1,6 +1,6 @@
-// Mockup-only switcher between the test film nights.
+// Mockup-only switcher between the index (0) and the test film nights.
 // To add a night: create its page and add it to this list.
-const pages = ['index.html', 'golden-age.html', 'eighties.html', 'tron.html', 'vampires.html'];
+const pages = ['index.html', 'almodovar.html', 'golden-age.html', 'eighties.html', 'tron.html', 'vampires.html'];
 
 const nav = document.createElement('nav');
 nav.setAttribute('aria-label', 'Mockup pages');
@@ -10,7 +10,7 @@ pages.forEach((page, i) => {
   const link = document.createElement('a');
   const current = page === here;
   link.href = page;
-  link.textContent = i + 1;
+  link.textContent = i;
   link.style.cssText = `padding:11px 12px;border:1px solid #111;background:${current ? '#111' : '#fff'};color:${current ? '#fff' : '#111'};outline:1px solid #888`;
   if (current) link.setAttribute('aria-current', 'page');
   nav.append(link);
@@ -19,5 +19,5 @@ document.body.append(nav);
 
 // Number keys switch too.
 addEventListener('keydown', e => {
-  if (!e.metaKey && !e.ctrlKey && !e.altKey) nav.children[e.key - 1]?.click();
+  if (!e.metaKey && !e.ctrlKey && !e.altKey) nav.children[e.key]?.click();
 });

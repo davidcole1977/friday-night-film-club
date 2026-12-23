@@ -11,7 +11,7 @@ ul { list-style: none; }
 
 .stills { display: grid; gap: var(--gap); }
 .row { gap: var(--gap); }
-.stills img { width: 100%; object-fit: cover; object-position: var(--focus, 50% 50%); }
+.stills img, .night img { width: 100%; object-fit: cover; object-position: var(--focus, 50% 50%); }
 
 :root { --gap: 8px; --space: clamp(128px, 22vw, 220px); /* between every section */ --edge: 32px; /* page bottom */ --bg: #0e0c0c; --fg: #ece8de; --dim: #aaa49a; }
 /* Supporting text: --text for film details and the line above a title,
@@ -29,12 +29,12 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
 .half { grid-template-columns: 1fr 1fr; }
 .two-three { grid-template-columns: 2fr 3fr; }
 .three-two { grid-template-columns: 3fr 2fr; }
-.stills img { min-width: 0; aspect-ratio: 16 / 9; }
+.stills img, .night img { min-width: 0; aspect-ratio: 16 / 9; }
 .two-three img:first-child, .three-two img:last-child { aspect-ratio: 4 / 3; }
 .two-three img:last-child, .three-two img:first-child { aspect-ratio: 2 / 1; }
-.theme, .film, .end .prev, .end .bill { margin-top: var(--space); }
+.theme, .film, .night, .end .bill { margin-top: var(--space); }
 /* Trim the built-in space above and below large type, so gaps measure true. */
-.fit, .date, .bill, .end .prev b { text-box: trim-both cap alphabetic; }
+.fit, .date, .bill, .night b { text-box: trim-both cap alphabetic; }
 .fit { font-family: Anton, "League Gothic", Impact, sans-serif; font-weight: 400; text-transform: uppercase; white-space: nowrap; line-height: 1.22; display: block; width: max-content; }
 .fit + .fit { margin-top: 16px; } /* between the lines of a title */
 .over { text-align: center; text-transform: uppercase; font-size: var(--text); }
@@ -53,8 +53,11 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
 .badges b { background: var(--dim); color: var(--bg); font-size: 22px; line-height: 1; padding: 4px 7px; }
 .badges span { padding: 4px 8px; align-self: center; }
 .end { padding-bottom: var(--edge); }
-.end .prev { display: block; max-width: 1060px; margin-inline: auto; text-align: center; font-size: var(--text); text-transform: uppercase; }
-.end .prev b { display: block; margin-top: 20px; font: 400 clamp(32px, 7.5vw, 96px)/.94 Anton, Impact, sans-serif; text-wrap: balance; }
+/* A link to a night: the previous one at the foot of each page, and every one,
+   with a still, on the index. */
+.night { display: block; text-align: center; font-size: var(--text); text-transform: uppercase; }
+.night img { margin-bottom: 48px; }
+.night b { display: block; max-width: 1060px; margin: 20px auto 0; font: 400 clamp(32px, 7.5vw, 96px)/.94 Anton, Impact, sans-serif; text-wrap: balance; }
 @media (max-width: 760px) {
   .col { width: calc(100% - 32px); }
   .cast { font-size: 14px; gap: 8px; }
@@ -63,7 +66,8 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
   .film .cast { padding-bottom: 16px; }
   .film .over { padding-top: 32px; }
   .film h2 { margin-top: 16px; }
-  .end .prev b { margin-top: 12px; line-height: 1; }
+  .night img { margin-bottom: 32px; }
+  .night b { margin-top: 12px; line-height: 1; }
   .bill { margin-top: 48px; font-size: 32px; line-height: 1.32; letter-spacing: .04em; }
 }
 /* Four film details are too tight on phones, so length drops out. */

@@ -18,7 +18,7 @@ One design has been chosen. It is a static HTML and CSS mockup in `mockups-poste
 
 | Page | Night | Films |
 |---|---|---|
-| `index.html` | Pedro Almodóvar | Live Flesh, Bad Education |
+| `almodovar.html` | Pedro Almodóvar | Live Flesh, Bad Education |
 | `golden-age.html` | The golden age of Hollywood | The Maltese Falcon, On the Waterfront |
 | `eighties.html` | The most eighties film ever | Caddyshack, The Breakfast Club |
 | `tron.html` | Tron | Tron, Tron: Legacy |
@@ -26,6 +26,7 @@ One design has been chosen. It is a static HTML and CSS mockup in `mockups-poste
 
 - The vampires theme is deliberately very long, to stress-test titles.
 - Dates are made up. Film credits are real and should be checked, not guessed.
+- `index.html` links to all five, each with one still, its films and its theme. Add new nights there and in `pages.js`.
 - "Previous night" links run through the pages in the order above, then loop.
 - `pages.js` (page switcher) and `breakpoints.js` (width indicator) are mockup tools, not part of the design.
 
