@@ -17,7 +17,6 @@ Take an item off once the owner says it's done. Ask for the details before start
 
 - Sort out the website footer and the index page header. The strapline might go there.
 - Check all the photos.
-- Defer the loading of images on the index page until they are needed, as the page is getting very long.
 
 ## The brief
 
