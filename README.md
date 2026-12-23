@@ -21,7 +21,9 @@ This writes the finished pages to `dist/`. Preview them with the `site` server i
 - `nights.json`: the film nights
 - `images/`: the stills
 - `templates/`: the HTML, with `index.js` for the index, `night.js` for a film night and `base.js` for what they share
-- `site/`: the CSS and browser script
+- `site/`: the CSS and browser scripts
+
+On any page, press **B** to show or hide the breakpoint debugger (bottom left): the current screen width and which breakpoint range is active. It's hidden by default, and the browser remembers your choice.
 
 ## Mockups
 
