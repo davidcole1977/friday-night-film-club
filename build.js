@@ -55,7 +55,11 @@ function findProblems(nights) {
     check(night.id !== 'images', '"images" can\'t be used as an id');
     check(!ids.has(night.id), 'another night has the same id');
     ids.add(night.id);
-    for (const key of ['theme', 'chosenBy']) check(night[key], `${key} is missing`);
+    if (night.theme === null) {
+      check(night.films?.length === 1, 'without a theme, there must be exactly one film');
+    } else {
+      for (const key of ['theme', 'chosenBy']) check(night[key], `${key} is missing`);
+    }
     if (night.date !== null) {
       const date = new Date(`${night.date}T00:00:00Z`);
       check(!isNaN(date) && date.toISOString().startsWith(night.date), `"${night.date}" is not a date like 2026-12-11, or null if it isn't known`);
@@ -99,6 +103,7 @@ const sorted = [
 const nights = sorted
   .map(night => ({
     ...night,
+    name: night.theme ?? night.films[0].title, // A film without a theme has a page of its own.
     shortDate: night.date?.slice(2).split('-').reverse().join('.'),
     filmTitles: listParts(night.films.map(film => film.title)).join(' '),
     still: night.films[0].stills[0], // For link previews.

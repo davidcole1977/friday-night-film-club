@@ -1882,5 +1882,663 @@
         ]
       }
     ]
+  },
+  {
+    "id": "stalker",
+    "theme": null,
+    "chosenBy": null,
+    "date": null,
+    "films": [
+      {
+        "title": "Stalker",
+        "year": 1979,
+        "country": "Soviet Union",
+        "minutes": 161,
+        "chosenBy": "TBC",
+        "colour": "#91a795",
+        "credits": {
+          "directors": ["Andrei Tarkovsky"],
+          "actors": ["Alexander Kaidanovsky", "Anatoly Solonitsyn", "Alisa Freindlich", "Nikolai Grinko"],
+          "writers": ["Arkady Strugatsky", "Boris Strugatsky"],
+          "cinematographers": ["Alexander Knyazhinsky"],
+          "editors": ["Lyudmila Feiginova"],
+          "composers": ["Eduard Artemyev"]
+        },
+        "customCredits": [
+          { "label": "Based on the novel by", "people": ["Arkady Strugatsky", "Boris Strugatsky"] }
+        ],
+        "stills": [
+          { "file": "stalker-4.jpg" },
+          { "file": "stalker-3.jpg" },
+          { "file": "stalker-2.jpg" },
+          { "file": "stalker-1.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thx-1138",
+    "theme": null,
+    "chosenBy": null,
+    "date": null,
+    "films": [
+      {
+        "title": "THX 1138",
+        "year": 1971,
+        "country": "USA",
+        "minutes": 88,
+        "chosenBy": "TBC",
+        "colour": "#70aeb2",
+        "credits": {
+          "directors": ["George Lucas"],
+          "actors": ["Robert Duvall", "Donald Pleasence", "Don Pedro Colley", "Maggie McOmie", "Ian Wolfe"],
+          "writers": ["George Lucas", "Walter Murch"],
+          "cinematographers": ["David Myers", "Albert Kihn"],
+          "editors": ["George Lucas"],
+          "composers": ["Lalo Schifrin"]
+        },
+        "customCredits": [
+          { "label": "Story by", "people": ["George Lucas"] }
+        ],
+        "stills": [
+          { "file": "thx-1138-2.jpg" },
+          { "file": "thx-1138-4.jpg" },
+          { "file": "thx-1138-1.jpg" },
+          { "file": "thx-1138-3.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "flash-gordon",
+    "theme": null,
+    "chosenBy": null,
+    "date": null,
+    "films": [
+      {
+        "title": "Flash Gordon",
+        "year": 1980,
+        "country": "UK",
+        "minutes": 114,
+        "chosenBy": "TBC",
+        "colour": "#e47852",
+        "credits": {
+          "directors": ["Mike Hodges"],
+          "actors": ["Sam J. Jones", "Melody Anderson", "Ornella Muti", "Max von Sydow", "Topol", "Timothy Dalton", "Mariangela Melato", "Brian Blessed", "Peter Wyngarde"],
+          "writers": ["Lorenzo Semple Jr."],
+          "cinematographers": ["Gilbert Taylor"],
+          "editors": ["Malcolm Cooke"],
+          "composers": ["Queen", "Howard Blake"]
+        },
+        "customCredits": [
+          { "label": "Based on characters by", "people": ["Alex Raymond"] }
+        ],
+        "stills": [
+          { "file": "flash-gordon-3.jpg" },
+          { "file": "flash-gordon-1.jpg", "focus": "40% 50%" },
+          { "file": "flash-gordon-2.jpg" },
+          { "file": "flash-gordon-4.jpg", "focus": "50% 10%" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-thing",
+    "theme": null,
+    "chosenBy": null,
+    "date": null,
+    "films": [
+      {
+        "title": "The Thing",
+        "year": 1982,
+        "country": "USA",
+        "minutes": 109,
+        "chosenBy": "TBC",
+        "colour": "#c0659c",
+        "credits": {
+          "directors": ["John Carpenter"],
+          "actors": ["Kurt Russell", "A. Wilford Brimley", "T. K. Carter", "David Clennon", "Keith David", "Richard Dysart", "Charles Hallahan", "Peter Maloney", "Richard Masur", "Donald Moffat", "Joel Polis", "Thomas Waites"],
+          "writers": ["Bill Lancaster"],
+          "cinematographers": ["Dean Cundey"],
+          "editors": ["Todd Ramsay"],
+          "composers": ["Ennio Morricone"]
+        },
+        "customCredits": [
+          { "label": "Based on the story by", "people": ["John W. Campbell Jr."] }
+        ],
+        "stills": [
+          { "file": "the-thing-4.jpg", "focus": "70% 50%" },
+          { "file": "the-thing-2.jpg", "focus": "0% 50%" },
+          { "file": "the-thing-3.jpg" },
+          { "file": "the-thing-1.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-lair-of-the-white-worm",
+    "theme": null,
+    "chosenBy": null,
+    "date": null,
+    "films": [
+      {
+        "title": "The Lair of the White Worm",
+        "year": 1988,
+        "country": "UK",
+        "minutes": 93,
+        "chosenBy": "TBC",
+        "colour": "#d67058",
+        "credits": {
+          "directors": ["Ken Russell"],
+          "actors": ["Amanda Donohoe", "Hugh Grant", "Catherine Oxenberg", "Peter Capaldi", "Sammi Davis", "Stratford Johns"],
+          "writers": ["Ken Russell"],
+          "cinematographers": ["Dick Bush"],
+          "editors": ["Peter Davies"],
+          "composers": ["Stanislas Syrewicz"]
+        },
+        "customCredits": [
+          { "label": "Based on the novel by", "people": ["Bram Stoker"] }
+        ],
+        "stills": [
+          { "file": "the-lair-of-the-white-worm-4.jpg" },
+          { "file": "the-lair-of-the-white-worm-1.jpg", "focus": "30% 50%" },
+          { "file": "the-lair-of-the-white-worm-2.jpg" },
+          { "file": "the-lair-of-the-white-worm-3.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eraserhead",
+    "theme": null,
+    "chosenBy": null,
+    "date": null,
+    "films": [
+      {
+        "title": "Eraserhead",
+        "year": 1977,
+        "country": "USA",
+        "minutes": 89,
+        "chosenBy": "TBC",
+        "credits": {
+          "directors": ["David Lynch"],
+          "actors": ["Jack Nance", "Charlotte Stewart", "Allen Joseph", "Jeanne Bates", "Judith Anna Roberts", "Laurel Near"],
+          "writers": ["David Lynch"],
+          "cinematographers": ["Frederick Elmes", "Herbert Cardwell"],
+          "editors": ["David Lynch"],
+          "composers": ["David Lynch", "Peter Ivers"]
+        },
+        "stills": [
+          { "file": "eraserhead-2.jpg" },
+          { "file": "eraserhead-1.jpg" },
+          { "file": "eraserhead-4.jpg", "focus": "50% 15%" },
+          { "file": "eraserhead-3.jpg", "focus": "50% 30%" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mad-god",
+    "theme": null,
+    "chosenBy": null,
+    "date": null,
+    "films": [
+      {
+        "title": "Mad God",
+        "year": 2021,
+        "country": "USA",
+        "minutes": 83,
+        "chosenBy": "TBC",
+        "colour": "#fabf48",
+        "credits": {
+          "directors": ["Phil Tippett"],
+          "actors": ["Alex Cox", "Niketa Roman", "Satish Ratakonda", "Harper Taylor"],
+          "writers": ["Phil Tippett"],
+          "cinematographers": ["Chris Morley", "Phil Tippett"],
+          "editors": ["Michael Cavanaugh", "Ken Rogerson"],
+          "composers": ["Dan Wool"]
+        },
+        "stills": [
+          { "file": "mad-god-1.jpg" },
+          { "file": "mad-god-3.jpg", "focus": "50% 40%" },
+          { "file": "mad-god-4.jpg" },
+          { "file": "mad-god-2.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "down-by-law",
+    "theme": null,
+    "chosenBy": null,
+    "date": null,
+    "films": [
+      {
+        "title": "Down by Law",
+        "year": 1986,
+        "country": "USA",
+        "minutes": 107,
+        "chosenBy": "TBC",
+        "credits": {
+          "directors": ["Jim Jarmusch"],
+          "actors": ["Tom Waits", "John Lurie", "Roberto Benigni", "Nicoletta Braschi", "Ellen Barkin"],
+          "writers": ["Jim Jarmusch"],
+          "cinematographers": ["Robby Müller"],
+          "editors": ["Melody London"],
+          "composers": ["John Lurie"]
+        },
+        "stills": [
+          { "file": "down-by-law-1.jpg", "focus": "50% 40%" },
+          { "file": "down-by-law-2.jpg" },
+          { "file": "down-by-law-3.jpg" },
+          { "file": "down-by-law-4.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "re-animator",
+    "theme": null,
+    "chosenBy": null,
+    "date": null,
+    "films": [
+      {
+        "title": "Re-Animator",
+        "year": 1985,
+        "country": "USA",
+        "minutes": 86,
+        "chosenBy": "TBC",
+        "colour": "#f1da87",
+        "credits": {
+          "directors": ["Stuart Gordon"],
+          "actors": ["Bruce Abbott", "Barbara Crampton", "David Gale", "Robert Sampson", "Jeffrey Combs"],
+          "writers": ["Dennis Paoli", "William J. Norris", "Stuart Gordon"],
+          "cinematographers": ["Mac Ahlberg"],
+          "editors": ["Lee Percy"],
+          "composers": ["Richard Band"]
+        },
+        "customCredits": [
+          { "label": "Based on the story by", "people": ["H. P. Lovecraft"] }
+        ],
+        "stills": [
+          { "file": "re-animator-1.jpg" },
+          { "file": "re-animator-4.jpg", "focus": "30% 50%" },
+          { "file": "re-animator-2.jpg" },
+          { "file": "re-animator-3.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "being-frank",
+    "theme": null,
+    "chosenBy": null,
+    "date": null,
+    "films": [
+      {
+        "title": "Being Frank: The Chris Sievey Story",
+        "year": 2018,
+        "country": "UK",
+        "minutes": 105,
+        "chosenBy": "TBC",
+        "colour": "#60b4d1",
+        "credits": {
+          "directors": ["Steve Sullivan"],
+          "actors": ["Chris Sievey", "John Cooper Clarke", "Johnny Vegas", "Mark Radcliffe", "Jon Ronson", "Ross Noble", "John Thomson"],
+          "writers": ["Steve Sullivan"],
+          "cinematographers": ["Ezra Byrne"],
+          "editors": ["Steve Sullivan"],
+          "composers": ["Chris Sievey"]
+        },
+        "stills": [
+          { "file": "being-frank-1.jpg" },
+          { "file": "being-frank-3.jpg" },
+          { "file": "being-frank-4.jpg", "focus": "50% 0%" },
+          { "file": "being-frank-2.jpg", "focus": "50% 30%" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-lighthouse",
+    "theme": null,
+    "chosenBy": null,
+    "date": null,
+    "films": [
+      {
+        "title": "The Lighthouse",
+        "year": 2019,
+        "country": "USA",
+        "minutes": 109,
+        "chosenBy": "TBC",
+        "credits": {
+          "directors": ["Robert Eggers"],
+          "actors": ["Willem Dafoe", "Robert Pattinson", "Valeriia Karaman"],
+          "writers": ["Robert Eggers", "Max Eggers"],
+          "cinematographers": ["Jarin Blaschke"],
+          "editors": ["Louise Ford"],
+          "composers": ["Mark Korven"]
+        },
+        "stills": [
+          { "file": "the-lighthouse-1.jpg", "focus": "50% 0%" },
+          { "file": "the-lighthouse-4.jpg", "focus": "50% 0%" },
+          { "file": "the-lighthouse-2.jpg", "focus": "50% 20%" },
+          { "file": "the-lighthouse-3.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "enys-men",
+    "theme": null,
+    "chosenBy": null,
+    "date": null,
+    "films": [
+      {
+        "title": "Enys Men",
+        "year": 2022,
+        "country": "UK",
+        "minutes": 91,
+        "chosenBy": "TBC",
+        "colour": "#b5444a",
+        "credits": {
+          "directors": ["Mark Jenkin"],
+          "actors": ["Mary Woodvine", "Edward Rowe", "Flo Crowe", "John Woodvine"],
+          "writers": ["Mark Jenkin"],
+          "cinematographers": ["Mark Jenkin"],
+          "editors": ["Mark Jenkin"],
+          "composers": ["Mark Jenkin"]
+        },
+        "stills": [
+          { "file": "enys-men-1.jpg" },
+          { "file": "enys-men-4.jpg", "focus": "40% 50%" },
+          { "file": "enys-men-3.jpg" },
+          { "file": "enys-men-2.jpg", "focus": "50% 15%" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-return-of-the-living-dead",
+    "theme": null,
+    "chosenBy": null,
+    "date": null,
+    "films": [
+      {
+        "title": "The Return of the Living Dead",
+        "year": 1985,
+        "country": "USA",
+        "minutes": 91,
+        "chosenBy": "TBC",
+        "colour": "#5f80a7",
+        "credits": {
+          "directors": ["Dan O’Bannon"],
+          "actors": ["Clu Gulager", "James Karen", "Don Calfa", "Thom Mathews", "Beverly Randolph", "Miguel A. Núñez Jr.", "Linnea Quigley"],
+          "writers": ["Dan O’Bannon"],
+          "cinematographers": ["Jules Brenner"],
+          "editors": ["Robert Gordon"],
+          "composers": ["Matt Clifford"]
+        },
+        "customCredits": [
+          { "label": "Story by", "people": ["Rudy Ricci", "John Russo", "Russell Streiner"] }
+        ],
+        "stills": [
+          { "file": "the-return-of-the-living-dead-2.jpg" },
+          { "file": "the-return-of-the-living-dead-3.jpg" },
+          { "file": "the-return-of-the-living-dead-4.jpg", "focus": "50% 20%" },
+          { "file": "the-return-of-the-living-dead-1.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "danger-diabolik",
+    "theme": null,
+    "chosenBy": null,
+    "date": null,
+    "films": [
+      {
+        "title": "Danger: Diabolik",
+        "year": 1968,
+        "country": "Italy",
+        "minutes": 105,
+        "chosenBy": "TBC",
+        "colour": "#d04347",
+        "credits": {
+          "directors": ["Mario Bava"],
+          "actors": ["John Phillip Law", "Marisa Mell", "Michel Piccoli", "Adolfo Celi", "Terry-Thomas"],
+          "writers": ["Dino Maiuri", "Brian Degas", "Tudor Gates", "Mario Bava"],
+          "cinematographers": ["Antonio Rinaldi"],
+          "editors": ["Romana Fortini"],
+          "composers": ["Ennio Morricone"]
+        },
+        "customCredits": [
+          { "label": "Story by", "people": ["Angela Giussani", "Luciana Giussani", "Dino Maiuri", "Adriano Baracco"] }
+        ],
+        "stills": [
+          { "file": "danger-diabolik-4.jpg" },
+          { "file": "danger-diabolik-1.jpg" },
+          { "file": "danger-diabolik-3.jpg", "focus": "50% 10%" },
+          { "file": "danger-diabolik-2.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan-9-from-outer-space",
+    "theme": null,
+    "chosenBy": null,
+    "date": null,
+    "films": [
+      {
+        "title": "Plan 9 from Outer Space",
+        "year": 1957,
+        "country": "USA",
+        "minutes": 80,
+        "chosenBy": "TBC",
+        "credits": {
+          "directors": ["Edward D. Wood Jr."],
+          "actors": ["Gregory Walcott", "Mona McKinnon", "Duke Moore", "Tom Keene", "Tor Johnson", "Dudley Manlove", "Lyle Talbot", "Vampira", "Bela Lugosi"],
+          "writers": ["Edward D. Wood Jr."],
+          "cinematographers": ["William C. Thompson"],
+          "editors": ["Edward D. Wood Jr."]
+        },
+        "customCredits": [
+          { "label": "Narrated by", "people": ["Criswell"] }
+        ],
+        "stills": [
+          { "file": "plan-9-from-outer-space-4.jpg", "focus": "50% 20%" },
+          { "file": "plan-9-from-outer-space-3.jpg" },
+          { "file": "plan-9-from-outer-space-1.jpg", "focus": "50% 40%" },
+          { "file": "plan-9-from-outer-space-2.jpg", "focus": "50% 5%" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nausicaa-of-the-valley-of-the-wind",
+    "theme": null,
+    "chosenBy": null,
+    "date": null,
+    "films": [
+      {
+        "title": "Nausicaa of the Valley of the Wind",
+        "year": 1984,
+        "country": "Japan",
+        "minutes": 117,
+        "chosenBy": "TBC",
+        "colour": "#268eb9",
+        "credits": {
+          "directors": ["Hayao Miyazaki"],
+          "actors": ["Sumi Shimamoto", "Gorō Naya", "Yōji Matsuda", "Yoshiko Sakakibara", "Iemasa Kayumi"],
+          "writers": ["Hayao Miyazaki"],
+          "cinematographers": ["Kōji Shiragami", "Yukitomo Shutō", "Yasuhiro Shimizu", "Mamoru Sugiura"],
+          "editors": ["Tomoko Kida", "Naoki Kaneko", "Shōji Sakai"],
+          "composers": ["Joe Hisaishi"]
+        },
+        "customCredits": [
+          { "label": "Based on the manga by", "people": ["Hayao Miyazaki"] }
+        ],
+        "stills": [
+          { "file": "nausicaa-of-the-valley-of-the-wind-3.jpg" },
+          { "file": "nausicaa-of-the-valley-of-the-wind-2.jpg" },
+          { "file": "nausicaa-of-the-valley-of-the-wind-4.jpg" },
+          { "file": "nausicaa-of-the-valley-of-the-wind-1.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-abominable-dr-phibes",
+    "theme": null,
+    "chosenBy": null,
+    "date": null,
+    "films": [
+      {
+        "title": "The Abominable Dr. Phibes",
+        "year": 1971,
+        "country": "UK",
+        "minutes": 94,
+        "chosenBy": "TBC",
+        "colour": "#af62aa",
+        "credits": {
+          "directors": ["Robert Fuest"],
+          "actors": ["Vincent Price", "Joseph Cotten", "Hugh Griffith", "Terry-Thomas", "Virginia North"],
+          "writers": ["James Whiton", "William Goldstein"],
+          "cinematographers": ["Norman Warwick"],
+          "editors": ["Tristam Cones"],
+          "composers": ["Basil Kirchin"]
+        },
+        "stills": [
+          { "file": "the-abominable-dr-phibes-4.jpg", "focus": "50% 20%" },
+          { "file": "the-abominable-dr-phibes-2.jpg" },
+          { "file": "the-abominable-dr-phibes-1.jpg" },
+          { "file": "the-abominable-dr-phibes-3.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suspiria",
+    "theme": null,
+    "chosenBy": null,
+    "date": null,
+    "films": [
+      {
+        "title": "Suspiria",
+        "year": 1977,
+        "country": "Italy",
+        "minutes": 99,
+        "chosenBy": "TBC",
+        "colour": "#e9023c",
+        "credits": {
+          "directors": ["Dario Argento"],
+          "actors": ["Jessica Harper", "Stefania Casini", "Flavio Bucci", "Miguel Bosé", "Barbara Magnolfi", "Susanna Javicoli", "Eva Axén", "Alida Valli", "Joan Bennett"],
+          "writers": ["Dario Argento", "Daria Nicolodi"],
+          "cinematographers": ["Luciano Tovoli"],
+          "editors": ["Franco Fraticelli"],
+          "composers": ["Goblin", "Dario Argento"]
+        },
+        "stills": [
+          { "file": "suspiria-1.jpg" },
+          { "file": "suspiria-2.jpg", "focus": "65% 50%" },
+          { "file": "suspiria-4.jpg", "focus": "80% 50%" },
+          { "file": "suspiria-3.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "critters",
+    "theme": null,
+    "chosenBy": null,
+    "date": null,
+    "films": [
+      {
+        "title": "Critters",
+        "year": 1986,
+        "country": "USA",
+        "minutes": 85,
+        "chosenBy": "TBC",
+        "colour": "#7e9fca",
+        "credits": {
+          "directors": ["Stephen Herek"],
+          "actors": ["Dee Wallace-Stone", "M. Emmet Walsh", "Billy Green Bush", "Scott Grimes", "Nadine van der Velde", "Don Opper", "Terrence Mann"],
+          "writers": ["Stephen Herek", "Domonic Muir"],
+          "cinematographers": ["Tim Suhrstedt"],
+          "editors": ["Larry Bock"],
+          "composers": ["David Newman"]
+        },
+        "customCredits": [
+          { "label": "Story by", "people": ["Domonic Muir"] }
+        ],
+        "stills": [
+          { "file": "critters-4.jpg" },
+          { "file": "critters-1.jpg" },
+          { "file": "critters-2.jpg" },
+          { "file": "critters-3.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pinocchio-964",
+    "theme": null,
+    "chosenBy": null,
+    "date": null,
+    "films": [
+      {
+        "title": "Pinocchio 964",
+        "year": 1991,
+        "country": "Japan",
+        "minutes": 97,
+        "chosenBy": "TBC",
+        "colour": "#65b1da",
+        "credits": {
+          "directors": ["Shozin Fukui"],
+          "actors": ["Haji Suzuki", "Onn-chan", "Kōji Ōtsubo", "Kyoko Hara"],
+          "writers": ["Shozin Fukui", "Makoto Hamaguchi", "Naoshi Gōda"],
+          "cinematographers": ["Kazunori Hirasawa"],
+          "editors": ["Shozin Fukui"],
+          "composers": ["Hiroyuki Nagashima"]
+        },
+        "stills": [
+          { "file": "pinocchio-964-3.jpg", "focus": "50% 15%" },
+          { "file": "pinocchio-964-1.jpg", "focus": "50% 30%" },
+          { "file": "pinocchio-964-4.jpg", "focus": "50% 0%" },
+          { "file": "pinocchio-964-2.jpg", "focus": "50% 30%" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-secret-adventures-of-tom-thumb",
+    "theme": null,
+    "chosenBy": null,
+    "date": null,
+    "films": [
+      {
+        "title": "The Secret Adventures of Tom Thumb",
+        "year": 1993,
+        "country": "UK",
+        "minutes": 60,
+        "chosenBy": "TBC",
+        "colour": "#c8aa71",
+        "credits": {
+          "directors": ["Dave Borthwick"],
+          "actors": ["Nick Upton", "Deborah Collard"],
+          "writers": ["Dave Borthwick"],
+          "cinematographers": ["Dave Borthwick", "Frank Passingham"],
+          "editors": ["Dave Borthwick"],
+          "composers": ["Startled Insects", "John Paul Jones"]
+        },
+        "stills": [
+          { "file": "the-secret-adventures-of-tom-thumb-4.jpg" },
+          { "file": "the-secret-adventures-of-tom-thumb-2.jpg" },
+          { "file": "the-secret-adventures-of-tom-thumb-1.jpg" },
+          { "file": "the-secret-adventures-of-tom-thumb-3.jpg", "focus": "50% 5%" }
+        ]
+      }
+    ]
   }
 ]

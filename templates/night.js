@@ -1,4 +1,5 @@
-// A film night.
+// A film night, or a single film without a theme. That has no theme heading, so the
+// film title is the page's main heading instead.
 import { html, listParts } from './html.js';
 import base from './base.js';
 import rows from './rows.js';
@@ -35,23 +36,23 @@ const directorNames = directors => directors.length === 1
   ? directors[0]
   : listParts(directors).map((name, i) => html`${i > 0 && ' '}<span>${name}</span>`);
 
-const film = (film, root) => html`<article class="film col"${film.colour && html` style="--c:${film.colour}"`}>
+const film = (film, root, heading) => html`<article class="film col"${film.colour && html` style="--c:${film.colour}"`}>
 <ul class="cast"><li><small>${plural(film.credits.directors, 'Director', 'Directors')}</small>${directorNames(film.credits.directors)}</li><li><small>Year</small>${film.year}</li><li><small>Country</small>${film.country}</li><li class="length"><small>Length</small>${film.minutes} min</li></ul>
 ${rows(film.rows, root)}
 <p class="over">Selected by <b>${film.chosenBy}</b></p>
-<div class="fit-box"><h2 class="fit">${film.title}</h2></div>
+<div class="fit-box"><${heading} class="fit">${film.title}</${heading}></div>
 ${credits(film)}
 </article>
 `;
 
 export default ({ night, previous, ...page }) => base({
   ...page,
-  title: `${night.theme} – Friday Night Film Club`,
+  title: `${night.name} – Friday Night Film Club`,
   nav: html`<nav class="back col"><a href="${page.root}"><span aria-hidden="true">←</span> All themes</a></nav>`,
-  main: html`<div class="theme col">
+  main: html`${night.theme && html`<div class="theme col">
 <div class="fit-box"><h1 class="fit">${night.theme}</h1></div>
 ${night.date && html`<p class="date"><time datetime="${night.date}">${night.shortDate}</time></p>`}
 </div>
-${night.films.map(item => film(item, page.root))}`,
-  previous: previous && html`<p class="night">Previous theme <b><a href="${page.root}${previous.id}/">${previous.theme}</a></b></p>`,
+`}${night.films.map(item => film(item, page.root, night.theme ? 'h2' : 'h1'))}`,
+  previous: previous && html`<p class="night">Previous ${previous.theme ? 'theme' : 'film'} <b><a href="${page.root}${previous.id}/">${previous.name}</a></b></p>`,
 });

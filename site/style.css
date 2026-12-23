@@ -52,7 +52,7 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
 .cast li span { display: block; } /* several directors go one per line, so the box is only as wide as the longest name */
 .film .cast { padding-bottom: 20px; }
 .film .over { padding-top: var(--title-gap); }
-.film h2 { color: var(--c, var(--fg)); margin-top: 24px; }
+.film .fit-box { color: var(--c, var(--fg)); margin-top: 24px; }
 .bill { font-family: "Six Caps", "League Gothic", Impact, sans-serif; text-transform: uppercase; text-align: center; font-size: 46px; line-height: 1.32; letter-spacing: .025em; word-spacing: .06em; max-width: 1060px; margin: var(--title-gap) auto 0; color: var(--dim); text-wrap: balance; }
 /* Names have no space between them in the HTML, only a <wbr> so lines can still
    break there. Half of --credit-gap goes on each side, so lines stay centred. */
@@ -87,7 +87,7 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
   .over { font-size: 15px; }
   .back a { font-size: 14px; }
   .film .cast { padding-bottom: 16px; }
-  .film h2 { margin-top: 16px; }
+  .film .fit-box { margin-top: 16px; }
   .night b { margin-top: 12px; line-height: 1; }
   .night .date { font-size: 30px; }
   /* A pair of stills on the index stacks, each at full width. Nights with more

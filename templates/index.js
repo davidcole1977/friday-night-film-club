@@ -13,7 +13,7 @@ export default ({ nights, ...page }) => base({
 <ul class="col">
 ${nights.map((night, i) => html`<li class="night">
 ${rows(night.rows, page.root, { href: `${night.id}/`, lazy: i > 0 })}
-${night.filmTitles} <b><a href="${night.id}/">${night.theme}</a></b>
+${night.theme && night.filmTitles} <b><a href="${night.id}/">${night.name}</a></b>
 ${night.date && html`<p class="date"><time datetime="${night.date}">${night.shortDate}</time></p>`}
 </li>
 `)}</ul>`,
