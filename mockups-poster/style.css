@@ -13,12 +13,12 @@ ul { list-style: none; }
 .row { gap: var(--gap); }
 .stills img, .night img { width: 100%; object-fit: cover; object-position: var(--focus, 50% 50%); }
 
-:root { --gap: 8px; --space: clamp(128px, 22vw, 220px); /* between every section */ --edge: 32px; /* page bottom */ --bg: #0e0c0c; --fg: #ece8de; --dim: #aaa49a; }
+:root { --gap: 8px; --space: clamp(128px, 22vw, 220px); /* between every section */ --edge: 32px; /* page top and bottom */ --bg: #0e0c0c; --fg: #ece8de; --dim: #aaa49a; }
 /* Supporting text: --text for film details and the line above a title,
-   --label for the small labels. On large screens they join a 1.6 scale with
+   --label for the small labels, --back for the link back to the index. On large screens they join a 1.6 scale with
    the biggest fixed sizes: 15 label, 24 text, 60 date, 96 previous night. */
-:root { --text: 19px; --label: 12px; }
-@media (min-width: 1200px) { :root { --text: 24px; --label: 15px; } }
+:root { --text: 19px; --label: 12px; --back: 15px; }
+@media (min-width: 1200px) { :root { --text: 24px; --label: 15px; --back: 19px; } }
 body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.3; }
 .col { width: min(1240px, 100% - 64px); margin-inline: auto; }
 .cast { display: flex; justify-content: space-between; gap: 10px 20px; text-align: center; text-transform: uppercase; font-weight: 700; font-size: var(--text); line-height: 1; letter-spacing: -.01em; text-wrap: balance; }
@@ -34,9 +34,13 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
 .two-three img:last-child, .three-two img:first-child { aspect-ratio: 2 / 1; }
 .theme, .film, .night, .end .bill { margin-top: var(--space); }
 /* Trim the built-in space above and below large type, so gaps measure true. */
-.fit, .date, .bill, .night b { text-box: trim-both cap alphabetic; }
+.fit, .date, .bill, .night b, .back a { text-box: trim-both cap alphabetic; }
 .fit { font-family: Anton, "League Gothic", Impact, sans-serif; font-weight: 400; text-transform: uppercase; white-space: nowrap; line-height: 1.22; display: block; width: max-content; }
 .fit + .fit { margin-top: 16px; } /* between the lines of a title */
+/* The link back to the index. The section space below it is the theme's own. */
+.back { padding-top: var(--edge); }
+.back a { display: block; width: fit-content; position: relative; text-transform: uppercase; font-size: var(--back); line-height: 1; }
+.back a::after { content: ""; position: absolute; inset: -16px; } /* a bigger tap area */
 .over { text-align: center; text-transform: uppercase; font-size: var(--text); }
 .date { font-weight: 300; font-size: clamp(30px, 4.4vw, 60px); line-height: 1; letter-spacing: -.02em; text-align: center; margin-top: clamp(20px, 4vw, 48px); }
 .film .cast { padding-bottom: 20px; }
@@ -63,6 +67,7 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
   .cast { font-size: 14px; gap: 8px; }
   .fit + .fit { margin-top: 8px; }
   .over { font-size: 15px; }
+  .back a { font-size: 14px; }
   .film .cast { padding-bottom: 16px; }
   .film .over { padding-top: 32px; }
   .film h2 { margin-top: 16px; }

@@ -37,7 +37,7 @@ Preview with the `mockups-poster` server in `.claude/launch.json` (port 4174). T
 - **It must work for any film.** No type sizes, spacing or tweaks for one particular film. If something doesn't fit, change the rule or the content.
 - **Same role, same style.** When changing an element, change everything that does the same job. Use the shared CSS variables.
 - Don't make all the text scale with the screen. Only large type does.
-- Black page, no site header.
+- Black page, no site header. Each night just has a small "All the nights" link to the index, top left.
 - "A film by **Name**" stays above each film title.
 - Film details are director, year, country and length. List one main country only. On phones, length is hidden, not country.
 - No verdicts, ratings or press quotes.
@@ -79,5 +79,5 @@ Preview with the `mockups-poster` server in `.claude/launch.json` (port 4174). T
 ## Later
 
 - Agree the image row rules above.
-- Find a home for the links All the Nights, All the Films and About the Eejits. The footer has been suggested.
+- Find a home for the links All the Films and About the Eejits. The footer has been suggested.
 - Build the real site. Current thinking: a static site, with a folder of images and a text file for each night.
