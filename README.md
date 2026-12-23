@@ -2,6 +2,9 @@
 
 Website for Friday Night Film Club.
 
-## Breakpoint debugger
+## Mockup tools
 
-On any mockup page, press **B** to show or hide the breakpoint debugger. It shows the current screen width and which breakpoint range is active. It's hidden by default, including each time a page loads.
+On any mockup page, press **B** to show or hide the mockup tools. They're hidden by default, including each time a page loads.
+
+- **Breakpoint debugger** (bottom left): the current screen width and which breakpoint range is active.
+- **Page switcher** (right): links to the index (0) and the test nights (1 to 5). The number keys do the same, even while the switcher is hidden.
