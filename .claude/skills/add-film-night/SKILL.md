@@ -89,14 +89,14 @@ Show the owner a short summary of each film, pointing out anything doubtful.
 
 ## 4. Choose the photos and check nothing is missing
 
-1. Make a numbered contact sheet for each film and send it with `SendUserFile` (`display: "render"`):
+1. Make a numbered contact sheet for each film:
 
    ```bash
    /usr/local/bin/node .claude/skills/add-film-night/contact-sheet.js <sheet.html> <photo> <photo> ...
    ```
 
-2. **Ask the owner to pick each film's main image.** Don't pick it for them. With four photos or fewer, give a button for each. With more, offer the four that best fit "Main still" in `CLAUDE.md`, and say that any other number can be typed under "Other". If their choice is unsuitable, say why (for example under 1280px wide, or a head lost in the crop) and ask whether to keep it or choose again. The decision is theirs.
-3. Suggest the rest, following "Rows" and "Layout by number of images" in `CLAUDE.md`, for the owner to approve or change in one go:
+2. **Ask the owner to pick each film's main image**, one film at a time. Don't pick it for them. First open that film's sheet in the browser pane and bring the pane into view, as the owner wants to see the photos large while choosing, not small in the chat. Then end your message with the question. Don't use `AskUserQuestion` here, as it hides the photos. Say which photos best fit "Main still" in `CLAUDE.md`, and that they can type any number. If their choice is unsuitable, say why (for example under 1280px wide, or a head lost in the crop) and ask whether to keep it or choose again. The decision is theirs.
+3. Suggest the rest, showing it on the real page: build a copy of the site in the scratchpad with the night added, and open that in the browser pane. Follow "Rows" and "Layout by number of images" in `CLAUDE.md`. The owner can approve or change it in one go:
    - how many photos to show, up to 8 including the main one. Encourage a mix of odd and even numbers across the night's films, as the owner asked for this. An odd number with an even one keeps the pairs alternating, in either order, unless 5 comes before 4, 6 or 8, or 8 comes before 3, 5 or 7. The same number also works, using A and B.
    - their order, with any spares after the first 7 additional ones
    - the title colour, which must always come from the film's photos. Never ask the owner to supply one. Run this on all of the film's photos:
