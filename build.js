@@ -34,16 +34,26 @@ function arrangeRows(stills, layouts) {
   }));
 }
 
+// Where a film's main still goes: at full width if the layout starts or ends that way,
+// or else in the wide slot of the first row.
+function mainPosition(layouts, count) {
+  if (layouts[0] === 'full') return 0;
+  if (layouts.at(-1) === 'full') return count - 1;
+  return layouts[0] === 'two-three' ? 1 : 0;
+}
+
 // Films use layout A. When several on the same night show the same number of stills,
 // they take turns: A, B, A.
 function arrangeFilms(films) {
   const used = {};
   return films.map(film => {
-    const stills = film.stills.slice(0, MAX_STILLS);
-    const layouts = LAYOUTS[stills.length];
-    const turn = used[stills.length] ?? 0;
-    used[stills.length] = turn + 1;
-    return { ...film, stills, rows: arrangeRows(stills, layouts[turn % layouts.length]) };
+    const stills = film.additionalStills.slice(0, MAX_STILLS - 1);
+    const count = stills.length + 1;
+    const turn = used[count] ?? 0;
+    used[count] = turn + 1;
+    const layouts = LAYOUTS[count][turn % LAYOUTS[count].length];
+    stills.splice(mainPosition(layouts, count), 0, film.mainStill);
+    return { ...film, stills, rows: arrangeRows(stills, layouts) };
   });
 }
 
@@ -88,9 +98,14 @@ function findProblems(nights) {
       for (const { label, people } of film.customCredits ?? []) {
         checkFilm(label && isNames(people) && people.length, 'a custom credit needs a label and a list of people');
       }
-      checkFilm(film.stills?.length, 'there are no stills');
-      for (const { file } of film.stills ?? []) {
+      checkFilm(film.mainStill, 'mainStill is missing');
+      checkFilm(Array.isArray(film.additionalStills), 'additionalStills must be a list, though it can be empty');
+      const files = [film.mainStill ?? [], film.additionalStills ?? []].flat().map(({ file }) => file);
+      for (const file of files) {
         checkFilm(file && existsSync(join(here, 'images', file)), `images/${file} doesn't exist`);
+      }
+      for (const file of new Set(files.filter((file, i) => files.indexOf(file) !== i))) {
+        checkFilm(false, `${file} is listed more than once`);
       }
     }
   });
@@ -117,8 +132,8 @@ const nights = sorted
     name: night.theme ?? night.films[0].title, // A film without a theme has a page of its own.
     shortDate: night.date?.slice(2).split('-').reverse().join('.'),
     filmTitles: listParts(night.films.map(film => film.title)).join(' '),
-    still: night.films[0].stills[0], // For link previews.
-    rows: arrangeRows(night.films.map(film => film.stills[0]), indexLayouts(night.films.length)),
+    still: night.films[0].mainStill, // For link previews.
+    rows: arrangeRows(night.films.map(film => film.mainStill), indexLayouts(night.films.length)),
     films: arrangeFilms(night.films),
   }));
 

@@ -23,8 +23,8 @@
         "customCredits": [
           { "label": "Based on the novel by", "people": ["Ruth Rendell"] }
         ],
-        "stills": [
-          { "file": "live-flesh-9.webp" },
+        "mainStill": { "file": "live-flesh-9.webp" },
+        "additionalStills": [
           { "file": "live-flesh-3.jpg" },
           { "file": "live-flesh-8.jpg" },
           { "file": "live-flesh-2.jpg" },
@@ -47,14 +47,14 @@
           "editors": ["José Salcedo"],
           "composers": ["Alberto Iglesias"]
         },
-        "stills": [
-          { "file": "bad-education-9.jpg" },
+        "mainStill": { "file": "bad-education-9.jpg" },
+        "additionalStills": [
+          { "file": "bad-education-10.jpg" },
           { "file": "bad-education-2.jpg" },
           { "file": "bad-education-11.jpg", "focus": "50% 10%" },
           { "file": "bad-education-4.jpg" },
           { "file": "bad-education-5.jpg", "focus": "100% 50%" },
-          { "file": "bad-education-6.jpg" },
-          { "file": "bad-education-10.jpg" }
+          { "file": "bad-education-6.jpg" }
         ]
       }
     ]
@@ -83,11 +83,11 @@
         "customCredits": [
           { "label": "Based on Le Morte d’Arthur by", "people": ["Thomas Malory"] }
         ],
-        "stills": [
-          { "file": "excalibur-1.jpg", "focus": "50% 0%" },
+        "mainStill": { "file": "excalibur-1.jpg", "focus": "50% 0%" },
+        "additionalStills": [
+          { "file": "excalibur-3.jpg" },
           { "file": "excalibur-4.jpg", "focus": "0% 50%" },
-          { "file": "excalibur-2.jpg", "focus": "50% 0%" },
-          { "file": "excalibur-3.jpg" }
+          { "file": "excalibur-2.jpg", "focus": "50% 0%" }
         ]
       },
       {
@@ -108,8 +108,8 @@
         "customCredits": [
           { "label": "Story by", "people": ["Rick Berman", "Brannon Braga", "Ronald D. Moore"] }
         ],
-        "stills": [
-          { "file": "first-contact-3.jpg" },
+        "mainStill": { "file": "first-contact-3.jpg" },
+        "additionalStills": [
           { "file": "first-contact-4.jpg" },
           { "file": "first-contact-2.jpg" },
           { "file": "first-contact-1.jpg" }
@@ -138,11 +138,11 @@
           "editors": ["Beate Mainka-Jellinghaus"],
           "composers": ["Popol Vuh"]
         },
-        "stills": [
-          { "file": "aguirre-1.jpg" },
+        "mainStill": { "file": "aguirre-1.jpg" },
+        "additionalStills": [
+          { "file": "aguirre-2.jpg" },
           { "file": "aguirre-3.jpg" },
-          { "file": "aguirre-4.jpg", "focus": "50% 60%" },
-          { "file": "aguirre-2.jpg" }
+          { "file": "aguirre-4.jpg", "focus": "50% 60%" }
         ]
       },
       {
@@ -160,8 +160,8 @@
           "editors": ["Beate Mainka-Jellinghaus"],
           "composers": ["Popol Vuh"]
         },
-        "stills": [
-          { "file": "fitzcarraldo-1.jpg" },
+        "mainStill": { "file": "fitzcarraldo-1.jpg" },
+        "additionalStills": [
           { "file": "fitzcarraldo-4.jpg" },
           { "file": "fitzcarraldo-2.jpg", "focus": "100% 50%" },
           { "file": "fitzcarraldo-3.jpg" }
@@ -190,14 +190,14 @@
           "editors": ["William C. Carruth"],
           "composers": ["Johnny Mandel"]
         },
-        "stills": [
-          { "file": "caddyshack-1.jpg" },
+        "mainStill": { "file": "caddyshack-1.jpg" },
+        "additionalStills": [
+          { "file": "caddyshack-7.webp" },
           { "file": "caddyshack-3.jpg" },
           { "file": "caddyshack-2.jpg" },
           { "file": "caddyshack-6.jpg" },
           { "file": "caddyshack-5.webp" },
-          { "file": "caddyshack-4.webp", "focus": "50% 0%" },
-          { "file": "caddyshack-7.webp" }
+          { "file": "caddyshack-4.webp", "focus": "50% 0%" }
         ]
       },
       {
@@ -215,8 +215,8 @@
           "editors": ["Dede Allen"],
           "composers": ["Keith Forsey"]
         },
-        "stills": [
-          { "file": "the-breakfast-club-1.jpg" },
+        "mainStill": { "file": "the-breakfast-club-1.jpg" },
+        "additionalStills": [
           { "file": "the-breakfast-club-2.jpg" },
           { "file": "the-breakfast-club-3.jpg", "focus": "50% 0%" },
           { "file": "the-breakfast-club-10.webp" },
@@ -253,14 +253,14 @@
         "customCredits": [
           { "label": "Based on the novel by", "people": ["Dashiell Hammett"] }
         ],
-        "stills": [
-          { "file": "maltese-falcon-1.webp", "focus": "50% 12%" },
+        "mainStill": { "file": "maltese-falcon-1.webp", "focus": "50% 12%" },
+        "additionalStills": [
+          { "file": "maltese-falcon-7.webp", "focus": "50% 10%" },
           { "file": "maltese-falcon-5.webp" },
           { "file": "maltese-falcon-3.jpg" },
           { "file": "maltese-falcon-2.jpg" },
           { "file": "maltese-falcon-6.webp", "focus": "50% 10%" },
-          { "file": "maltese-falcon-4.webp", "focus": "50% 40%" },
-          { "file": "maltese-falcon-7.webp", "focus": "50% 10%" }
+          { "file": "maltese-falcon-4.webp", "focus": "50% 40%" }
         ]
       },
       {
@@ -277,8 +277,8 @@
           "editors": ["Gene Milford"],
           "composers": ["Leonard Bernstein"]
         },
-        "stills": [
-          { "file": "on-the-waterfront-1.jpg", "focus": "50% 15%" },
+        "mainStill": { "file": "on-the-waterfront-1.jpg", "focus": "50% 15%" },
+        "additionalStills": [
           { "file": "on-the-waterfront-8.jpg" },
           { "file": "on-the-waterfront-9.webp" },
           { "file": "on-the-waterfront-4.jpg", "focus": "50% 5%" },
@@ -315,11 +315,11 @@
         "customCredits": [
           { "label": "Based on the short story by", "people": ["Cornell Woolrich"] }
         ],
-        "stills": [
-          { "file": "rear-window-2.jpg" },
+        "mainStill": { "file": "rear-window-2.jpg" },
+        "additionalStills": [
+          { "file": "rear-window-4.jpg" },
           { "file": "rear-window-1.jpg", "focus": "60% 50%" },
-          { "file": "rear-window-3.jpg", "focus": "50% 10%" },
-          { "file": "rear-window-4.jpg" }
+          { "file": "rear-window-3.jpg", "focus": "50% 10%" }
         ]
       },
       {
@@ -340,8 +340,8 @@
         "customCredits": [
           { "label": "Based on the novel by", "people": ["Jack Trevor Story"] }
         ],
-        "stills": [
-          { "file": "the-trouble-with-harry-4.jpg" },
+        "mainStill": { "file": "the-trouble-with-harry-4.jpg" },
+        "additionalStills": [
           { "file": "the-trouble-with-harry-1.jpg", "focus": "50% 0%" },
           { "file": "the-trouble-with-harry-3.jpg", "focus": "40% 50%" },
           { "file": "the-trouble-with-harry-2.jpg" }
@@ -366,8 +366,8 @@
           "directors": ["Chen Chun-liang", "Chao Chung-hsing"],
           "actors": ["Lin Hsiao-lan"]
         },
-        "stills": [
-          { "file": "child-of-peach-4.jpg" },
+        "mainStill": { "file": "child-of-peach-4.jpg" },
+        "additionalStills": [
           { "file": "child-of-peach-3.jpg", "focus": "70% 50%" },
           { "file": "child-of-peach-1.jpg", "focus": "50% 40%" }
         ]
@@ -387,11 +387,11 @@
           "editors": ["Chris Dickens"],
           "composers": ["Broadcast"]
         },
-        "stills": [
-          { "file": "berberian-sound-studio-1.jpg" },
+        "mainStill": { "file": "berberian-sound-studio-1.jpg" },
+        "additionalStills": [
+          { "file": "berberian-sound-studio-3.jpg" },
           { "file": "berberian-sound-studio-4.jpg" },
-          { "file": "berberian-sound-studio-2.jpg" },
-          { "file": "berberian-sound-studio-3.jpg" }
+          { "file": "berberian-sound-studio-2.jpg" }
         ]
       }
     ]
@@ -417,8 +417,8 @@
           "editors": ["Jeff Gourson"],
           "composers": ["Wendy Carlos"]
         },
-        "stills": [
-          { "file": "tron-1.jpg", "focus": "100% 50%" },
+        "mainStill": { "file": "tron-1.jpg", "focus": "100% 50%" },
+        "additionalStills": [
           { "file": "tron-3.webp" },
           { "file": "tron-2.jpg" },
           { "file": "tron-9.jpg", "focus": "0% 50%" },
@@ -444,8 +444,8 @@
           "editors": ["James Haygood"],
           "composers": ["Daft Punk"]
         },
-        "stills": [
-          { "file": "tron-legacy-1.webp" },
+        "mainStill": { "file": "tron-legacy-1.webp" },
+        "additionalStills": [
           { "file": "tron-legacy-2.jpg" },
           { "file": "tron-legacy-3.jpg" },
           { "file": "tron-legacy-4.jpg" },
@@ -476,11 +476,11 @@
           "editors": ["Dorota Kobiela", "Justyna Wierszynska"],
           "composers": ["Clint Mansell"]
         },
-        "stills": [
-          { "file": "loving-vincent-4.jpg" },
+        "mainStill": { "file": "loving-vincent-4.jpg" },
+        "additionalStills": [
+          { "file": "loving-vincent-1.png", "focus": "50% 40%" },
           { "file": "loving-vincent-2.jpg" },
-          { "file": "loving-vincent-3.jpg", "focus": "50% 15%" },
-          { "file": "loving-vincent-1.png", "focus": "50% 40%" }
+          { "file": "loving-vincent-3.jpg", "focus": "50% 15%" }
         ]
       },
       {
@@ -498,8 +498,8 @@
           "editors": ["Sandra Adair"],
           "composers": ["Glover Gill"]
         },
-        "stills": [
-          { "file": "waking-life-1.jpg" },
+        "mainStill": { "file": "waking-life-1.jpg" },
+        "additionalStills": [
           { "file": "waking-life-2.jpg" },
           { "file": "waking-life-4.jpg", "focus": "100% 50%" },
           { "file": "waking-life-3.jpg", "focus": "50% 0%" }
@@ -531,11 +531,11 @@
         "customCredits": [
           { "label": "Based on the novel by", "people": ["Yasutaka Tsutsui"] }
         ],
-        "stills": [
-          { "file": "paprika-2.jpg" },
+        "mainStill": { "file": "paprika-2.jpg" },
+        "additionalStills": [
+          { "file": "paprika-3.jpg" },
           { "file": "paprika-1.jpg", "focus": "70% 50%" },
-          { "file": "paprika-4.jpg" },
-          { "file": "paprika-3.jpg" }
+          { "file": "paprika-4.jpg" }
         ]
       },
       {
@@ -553,8 +553,8 @@
           "editors": ["Lee Smith"],
           "composers": ["Hans Zimmer"]
         },
-        "stills": [
-          { "file": "inception-2.jpg" },
+        "mainStill": { "file": "inception-2.jpg" },
+        "additionalStills": [
           { "file": "inception-4.jpg", "focus": "0% 50%" },
           { "file": "inception-3.jpg" },
           { "file": "inception-1.jpg" }
@@ -583,11 +583,11 @@
           "editors": ["Carlo Reali"],
           "composers": ["Stelvio Cipriani"]
         },
-        "stills": [
-          { "file": "the-laughing-woman-1.jpg" },
+        "mainStill": { "file": "the-laughing-woman-1.jpg" },
+        "additionalStills": [
+          { "file": "the-laughing-woman-4.jpg" },
           { "file": "the-laughing-woman-2.jpg" },
-          { "file": "the-laughing-woman-3.png", "focus": "50% 100%" },
-          { "file": "the-laughing-woman-4.jpg" }
+          { "file": "the-laughing-woman-3.png", "focus": "50% 100%" }
         ]
       },
       {
@@ -608,8 +608,8 @@
         "customCredits": [
           { "label": "Based on the book by", "people": ["Peter Norden"] }
         ],
-        "stills": [
-          { "file": "salon-kitty-2.jpg" },
+        "mainStill": { "file": "salon-kitty-2.jpg" },
+        "additionalStills": [
           { "file": "salon-kitty-3.jpg" },
           { "file": "salon-kitty-4.jpg", "focus": "100% 50%" },
           { "file": "salon-kitty-1.jpg" }
@@ -638,8 +638,8 @@
           "editors": ["Stuart Baird"],
           "composers": ["Rick Wakeman"]
         },
-        "stills": [
-          { "file": "lisztomania-4.jpg", "focus": "50% 0%" },
+        "mainStill": { "file": "lisztomania-4.jpg", "focus": "50% 0%" },
+        "additionalStills": [
           { "file": "lisztomania-2.jpg" },
           { "file": "lisztomania-3.jpg" }
         ]
@@ -662,11 +662,11 @@
         "customCredits": [
           { "label": "Story by", "people": ["Lech Majewski"] }
         ],
-        "stills": [
-          { "file": "basquiat-1.jpg" },
+        "mainStill": { "file": "basquiat-1.jpg" },
+        "additionalStills": [
+          { "file": "basquiat-3.jpg", "focus": "50% 10%" },
           { "file": "basquiat-2.jpg", "focus": "70% 50%" },
-          { "file": "basquiat-4.jpg", "focus": "50% 25%" },
-          { "file": "basquiat-3.jpg", "focus": "50% 10%" }
+          { "file": "basquiat-4.jpg", "focus": "50% 25%" }
         ]
       }
     ]
@@ -691,11 +691,11 @@
           "editors": ["Shinya Tsukamoto"],
           "composers": ["Chu Ishikawa"]
         },
-        "stills": [
-          { "file": "tetsuo-2.jpg" },
+        "mainStill": { "file": "tetsuo-2.jpg" },
+        "additionalStills": [
+          { "file": "tetsuo-3.jpg", "focus": "50% 10%" },
           { "file": "tetsuo-1.jpg" },
-          { "file": "tetsuo-4.jpg", "focus": "50% 100%" },
-          { "file": "tetsuo-3.jpg", "focus": "50% 10%" }
+          { "file": "tetsuo-4.jpg", "focus": "50% 100%" }
         ]
       },
       {
@@ -716,8 +716,8 @@
         "customCredits": [
           { "label": "Based on the novel by", "people": ["Koji Suzuki"] }
         ],
-        "stills": [
-          { "file": "ring-1.jpg" },
+        "mainStill": { "file": "ring-1.jpg" },
+        "additionalStills": [
           { "file": "ring-2.jpg", "focus": "30% 50%" },
           { "file": "ring-3.jpg", "focus": "50% 70%" }
         ]
@@ -745,11 +745,11 @@
           "editors": ["Alejandro Jodorowsky", "Federico Landeros"],
           "composers": ["Don Cherry", "Ronald Frangipane", "Alejandro Jodorowsky"]
         },
-        "stills": [
-          { "file": "the-holy-mountain-2.jpg" },
+        "mainStill": { "file": "the-holy-mountain-2.jpg" },
+        "additionalStills": [
+          { "file": "the-holy-mountain-3.jpg", "focus": "55% 50%" },
           { "file": "the-holy-mountain-1.jpg" },
-          { "file": "the-holy-mountain-4.jpg" },
-          { "file": "the-holy-mountain-3.jpg", "focus": "55% 50%" }
+          { "file": "the-holy-mountain-4.jpg" }
         ]
       },
       {
@@ -767,8 +767,8 @@
           "editors": ["Federico Landeros"],
           "composers": ["Alejandro Jodorowsky"]
         },
-        "stills": [
-          { "file": "el-topo-2.jpg" },
+        "mainStill": { "file": "el-topo-2.jpg" },
+        "additionalStills": [
           { "file": "el-topo-1.jpg", "focus": "50% 40%" },
           { "file": "el-topo-4.jpg" },
           { "file": "el-topo-3.jpg" }
@@ -797,11 +797,11 @@
           "editors": ["Jacques Witta"],
           "composers": ["Zbigniew Preisner"]
         },
-        "stills": [
-          { "file": "three-colours-blue-1.jpg", "focus": "50% 0%" },
+        "mainStill": { "file": "three-colours-blue-1.jpg", "focus": "50% 0%" },
+        "additionalStills": [
+          { "file": "three-colours-blue-2.jpg" },
           { "file": "three-colours-blue-3.jpg" },
-          { "file": "three-colours-blue-4.jpg" },
-          { "file": "three-colours-blue-2.jpg" }
+          { "file": "three-colours-blue-4.jpg" }
         ]
       },
       {
@@ -819,8 +819,8 @@
           "editors": ["Urszula Lesiak"],
           "composers": ["Zbigniew Preisner"]
         },
-        "stills": [
-          { "file": "three-colours-white-1.jpg" },
+        "mainStill": { "file": "three-colours-white-1.jpg" },
+        "additionalStills": [
           { "file": "three-colours-white-2.jpg" },
           { "file": "three-colours-white-4.jpg" },
           { "file": "three-colours-white-3.jpg", "focus": "50% 45%" }
@@ -849,8 +849,8 @@
           "editors": ["Jonathan Woodford-Robinson", "Yana Gorskaya", "Tom Eagles"],
           "composers": ["Plan 9"]
         },
-        "stills": [
-          { "file": "what-we-do-in-the-shadows-1.jpg", "focus": "50% 60%" },
+        "mainStill": { "file": "what-we-do-in-the-shadows-1.jpg", "focus": "50% 60%" },
+        "additionalStills": [
           { "file": "what-we-do-in-the-shadows-2.jpg" },
           { "file": "what-we-do-in-the-shadows-3.jpg", "focus": "50% 0%" },
           { "file": "what-we-do-in-the-shadows-5.jpg", "focus": "50% 0%" },
@@ -873,14 +873,14 @@
           "editors": ["Chris Wyatt"],
           "composers": ["Dan Jones"]
         },
-        "stills": [
-          { "file": "shadow-of-the-vampire-1.webp", "focus": "50% 90%" },
+        "mainStill": { "file": "shadow-of-the-vampire-1.webp", "focus": "50% 90%" },
+        "additionalStills": [
+          { "file": "shadow-of-the-vampire-7.jpg", "focus": "50% 0%" },
           { "file": "shadow-of-the-vampire-2.webp", "focus": "35% 50%" },
           { "file": "shadow-of-the-vampire-3.jpg", "focus": "50% 60%" },
           { "file": "shadow-of-the-vampire-6.webp" },
           { "file": "shadow-of-the-vampire-5.jpg" },
-          { "file": "shadow-of-the-vampire-4.webp", "focus": "50% 50%" },
-          { "file": "shadow-of-the-vampire-7.jpg", "focus": "50% 0%" }
+          { "file": "shadow-of-the-vampire-4.webp", "focus": "50% 50%" }
         ]
       }
     ]
@@ -909,11 +909,11 @@
         "customCredits": [
           { "label": "Based on the novel by", "people": ["Irvine Welsh"] }
         ],
-        "stills": [
-          { "file": "filth-4.jpg" },
+        "mainStill": { "file": "filth-4.jpg" },
+        "additionalStills": [
+          { "file": "filth-2.jpg", "focus": "50% 0%" },
           { "file": "filth-3.jpg" },
-          { "file": "filth-1.jpg", "focus": "50% 10%" },
-          { "file": "filth-2.jpg", "focus": "50% 0%" }
+          { "file": "filth-1.jpg", "focus": "50% 10%" }
         ]
       },
       {
@@ -934,8 +934,8 @@
         "customCredits": [
           { "label": "Based on the novel by", "people": ["David Mitchell"] }
         ],
-        "stills": [
-          { "file": "cloud-atlas-2.jpg", "focus": "50% 0%" },
+        "mainStill": { "file": "cloud-atlas-2.jpg", "focus": "50% 0%" },
+        "additionalStills": [
           { "file": "cloud-atlas-3.jpg", "focus": "50% 0%" },
           { "file": "cloud-atlas-1.jpg", "focus": "40% 50%" },
           { "file": "cloud-atlas-4.jpg" }
@@ -964,11 +964,11 @@
           "editors": ["Bill Murphy"],
           "composers": ["Philip Brophy"]
         },
-        "stills": [
-          { "file": "body-melt-4.jpg" },
+        "mainStill": { "file": "body-melt-4.jpg" },
+        "additionalStills": [
+          { "file": "body-melt-2.jpg" },
           { "file": "body-melt-1.jpg" },
-          { "file": "body-melt-3.jpg" },
-          { "file": "body-melt-2.jpg" }
+          { "file": "body-melt-3.jpg" }
         ]
       },
       {
@@ -986,8 +986,8 @@
           "editors": ["Dennis Werner"],
           "composers": ["Rick Ulfik"]
         },
-        "stills": [
-          { "file": "street-trash-4.jpg" },
+        "mainStill": { "file": "street-trash-4.jpg" },
+        "additionalStills": [
           { "file": "street-trash-2.jpg" },
           { "file": "street-trash-1.jpg", "focus": "100% 50%" },
           { "file": "street-trash-3.jpg" }
@@ -1016,11 +1016,11 @@
           "editors": ["Ronald Sanders"],
           "composers": ["Howard Shore"]
         },
-        "stills": [
-          { "file": "existenz-4.jpg" },
+        "mainStill": { "file": "existenz-4.jpg" },
+        "additionalStills": [
+          { "file": "existenz-2.jpg" },
           { "file": "existenz-1.jpg" },
-          { "file": "existenz-3.jpg" },
-          { "file": "existenz-2.jpg" }
+          { "file": "existenz-3.jpg" }
         ]
       },
       {
@@ -1038,8 +1038,8 @@
           "editors": ["Ronald Sanders"],
           "composers": ["Howard Shore"]
         },
-        "stills": [
-          { "file": "videodrome-4.jpg" },
+        "mainStill": { "file": "videodrome-4.jpg" },
+        "additionalStills": [
           { "file": "videodrome-2.jpg" },
           { "file": "videodrome-3.jpg" },
           { "file": "videodrome-1.jpg", "focus": "50% 40%" }
@@ -1067,11 +1067,11 @@
           "editors": ["Yoshiyasu Hamamura"],
           "composers": ["Takanobu Saitō"]
         },
-        "stills": [
-          { "file": "tokyo-story-1.jpg", "focus": "50% 10%" },
+        "mainStill": { "file": "tokyo-story-1.jpg", "focus": "50% 10%" },
+        "additionalStills": [
+          { "file": "tokyo-story-3.jpg", "focus": "50% 10%" },
           { "file": "tokyo-story-4.jpg", "focus": "60% 50%" },
-          { "file": "tokyo-story-2.jpg" },
-          { "file": "tokyo-story-3.jpg", "focus": "50% 10%" }
+          { "file": "tokyo-story-2.jpg" }
         ]
       }
     ]
@@ -1096,11 +1096,11 @@
           "editors": ["Akira Kurosawa"],
           "composers": ["Masaru Sato"]
         },
-        "stills": [
-          { "file": "yojimbo-2.jpg" },
+        "mainStill": { "file": "yojimbo-2.jpg" },
+        "additionalStills": [
+          { "file": "yojimbo-1.jpg" },
           { "file": "yojimbo-3.jpg" },
-          { "file": "yojimbo-4.jpg", "focus": "50% 40%" },
-          { "file": "yojimbo-1.jpg" }
+          { "file": "yojimbo-4.jpg", "focus": "50% 40%" }
         ]
       },
       {
@@ -1118,8 +1118,8 @@
           "editors": ["Tome Minami"],
           "composers": ["Shin’ichirō Ikebe"]
         },
-        "stills": [
-          { "file": "dreams-3.png" },
+        "mainStill": { "file": "dreams-3.png" },
+        "additionalStills": [
           { "file": "dreams-4.jpg" },
           { "file": "dreams-2.jpg", "focus": "80% 50%" },
           { "file": "dreams-1.jpg", "focus": "50% 0%" }
@@ -1148,11 +1148,11 @@
           "editors": ["Jonathan Amos"],
           "composers": ["Nick Cave", "Warren Ellis"]
         },
-        "stills": [
-          { "file": "20000-days-on-earth-3.jpg", "focus": "50% 30%" },
+        "mainStill": { "file": "20000-days-on-earth-3.jpg", "focus": "50% 30%" },
+        "additionalStills": [
+          { "file": "20000-days-on-earth-1.jpg", "focus": "90% 50%" },
           { "file": "20000-days-on-earth-4.jpg", "focus": "75% 50%" },
-          { "file": "20000-days-on-earth-2.jpg" },
-          { "file": "20000-days-on-earth-1.jpg", "focus": "90% 50%" }
+          { "file": "20000-days-on-earth-2.jpg" }
         ]
       },
       {
@@ -1169,8 +1169,8 @@
           "editors": ["Jim Scott"],
           "composers": ["Paul Finlay", "Mike Brennan"]
         },
-        "stills": [
-          { "file": "the-great-hip-hop-hoax-3.jpg", "focus": "50% 15%" },
+        "mainStill": { "file": "the-great-hip-hop-hoax-3.jpg", "focus": "50% 15%" },
+        "additionalStills": [
           { "file": "the-great-hip-hop-hoax-1.jpg", "focus": "50% 10%" },
           { "file": "the-great-hip-hop-hoax-2.jpg" },
           { "file": "the-great-hip-hop-hoax-4.jpg" }
@@ -1199,11 +1199,11 @@
           "editors": ["Roderick Jaynes", "Tricia Cooke"],
           "composers": ["Carter Burwell"]
         },
-        "stills": [
-          { "file": "the-big-lebowski-2.jpg", "focus": "50% 0%" },
+        "mainStill": { "file": "the-big-lebowski-2.jpg", "focus": "50% 0%" },
+        "additionalStills": [
+          { "file": "the-big-lebowski-1.jpg" },
           { "file": "the-big-lebowski-3.jpg" },
-          { "file": "the-big-lebowski-4.jpg" },
-          { "file": "the-big-lebowski-1.jpg" }
+          { "file": "the-big-lebowski-4.jpg" }
         ]
       },
       {
@@ -1221,8 +1221,8 @@
           "editors": ["Michael R. Miller"],
           "composers": ["Carter Burwell"]
         },
-        "stills": [
-          { "file": "millers-crossing-1.jpg" },
+        "mainStill": { "file": "millers-crossing-1.jpg" },
+        "additionalStills": [
           { "file": "millers-crossing-4.jpg" },
           { "file": "millers-crossing-2.jpg", "focus": "60% 50%" },
           { "file": "millers-crossing-3.jpg" }
@@ -1251,11 +1251,11 @@
           "editors": ["Gérard Pollicand"],
           "composers": ["Francis Lemarque"]
         },
-        "stills": [
-          { "file": "playtime-2.jpg" },
+        "mainStill": { "file": "playtime-2.jpg" },
+        "additionalStills": [
+          { "file": "playtime-3.png" },
           { "file": "playtime-1.jpg", "focus": "35% 50%" },
-          { "file": "playtime-4.jpg" },
-          { "file": "playtime-3.png" }
+          { "file": "playtime-4.jpg" }
         ]
       },
       {
@@ -1273,8 +1273,8 @@
           "editors": ["Kogonada"],
           "composers": ["Hammock"]
         },
-        "stills": [
-          { "file": "columbus-1.png" },
+        "mainStill": { "file": "columbus-1.png" },
+        "additionalStills": [
           { "file": "columbus-3.jpg" },
           { "file": "columbus-4.jpg" },
           { "file": "columbus-2.jpg" }
@@ -1302,11 +1302,11 @@
           "editors": ["Ulla Ryghe"],
           "composers": ["Lars Johan Werle"]
         },
-        "stills": [
-          { "file": "persona-3.jpg" },
+        "mainStill": { "file": "persona-3.jpg" },
+        "additionalStills": [
+          { "file": "persona-1.png", "focus": "50% 0%" },
           { "file": "persona-2.jpg" },
-          { "file": "persona-4.jpg", "focus": "50% 30%" },
-          { "file": "persona-1.png", "focus": "50% 0%" }
+          { "file": "persona-4.jpg", "focus": "50% 30%" }
         ]
       },
       {
@@ -1323,8 +1323,8 @@
           "cinematographers": ["Ulf Brantås"],
           "editors": ["Michal Leszczylowski", "Fredrik Abrahamsen"]
         },
-        "stills": [
-          { "file": "together-4.jpg" },
+        "mainStill": { "file": "together-4.jpg" },
+        "additionalStills": [
           { "file": "together-1.jpg", "focus": "90% 50%" },
           { "file": "together-3.jpg" }
         ]
@@ -1352,11 +1352,11 @@
           "editors": ["Ryūji Miyajima"],
           "composers": ["Naoki Satō"]
         },
-        "stills": [
-          { "file": "godzilla-minus-one-1.jpg" },
+        "mainStill": { "file": "godzilla-minus-one-1.jpg" },
+        "additionalStills": [
+          { "file": "godzilla-minus-one-4.jpg" },
           { "file": "godzilla-minus-one-2.jpg" },
-          { "file": "godzilla-minus-one-3.jpg" },
-          { "file": "godzilla-minus-one-4.jpg" }
+          { "file": "godzilla-minus-one-3.jpg" }
         ]
       },
       {
@@ -1376,8 +1376,8 @@
         "customCredits": [
           { "label": "Story by", "people": ["Shigeru Kayama"] }
         ],
-        "stills": [
-          { "file": "godzilla-1.jpg", "focus": "50% 0%" },
+        "mainStill": { "file": "godzilla-1.jpg", "focus": "50% 0%" },
+        "additionalStills": [
           { "file": "godzilla-4.jpg", "focus": "50% 60%" }
         ]
       }
@@ -1403,11 +1403,11 @@
           "cinematographers": ["Gordon Willis"],
           "editors": ["Ralph Rosenblum", "Wendy Greene Bricmont"]
         },
-        "stills": [
-          { "file": "annie-hall-1.jpg", "focus": "50% 0%" },
+        "mainStill": { "file": "annie-hall-1.jpg", "focus": "50% 0%" },
+        "additionalStills": [
+          { "file": "annie-hall-2.jpg", "focus": "50% 0%" },
           { "file": "annie-hall-3.png", "focus": "40% 50%" },
-          { "file": "annie-hall-4.jpg" },
-          { "file": "annie-hall-2.jpg", "focus": "50% 0%" }
+          { "file": "annie-hall-4.jpg" }
         ]
       },
       {
@@ -1425,8 +1425,8 @@
           "editors": ["John F. Burnett"],
           "composers": ["Dave Grusin"]
         },
-        "stills": [
-          { "file": "murder-by-death-4.jpg", "focus": "50% 10%" },
+        "mainStill": { "file": "murder-by-death-4.jpg", "focus": "50% 10%" },
+        "additionalStills": [
           { "file": "murder-by-death-1.jpg" },
           { "file": "murder-by-death-2.jpg" },
           { "file": "murder-by-death-3.jpg", "focus": "50% 0%" }
@@ -1458,8 +1458,8 @@
         "customCredits": [
           { "label": "Based on the novel by", "people": ["Marquis de Sade"] }
         ],
-        "stills": [
-          { "file": "salo-1.jpg" },
+        "mainStill": { "file": "salo-1.jpg" },
+        "additionalStills": [
           { "file": "salo-3.jpg" }
         ]
       },
@@ -1478,8 +1478,8 @@
         "customCredits": [
           { "label": "Based on the manga by", "people": ["Toshio Maeda"] }
         ],
-        "stills": [
-          { "file": "urotsukidoji-1.jpg" },
+        "mainStill": { "file": "urotsukidoji-1.jpg" },
+        "additionalStills": [
           { "file": "urotsukidoji-2.jpg" }
         ]
       }
@@ -1508,11 +1508,11 @@
         "customCredits": [
           { "label": "Based on the books by", "people": ["Frederick Treves", "Ashley Montagu"] }
         ],
-        "stills": [
-          { "file": "the-elephant-man-4.jpg", "focus": "50% 100%" },
+        "mainStill": { "file": "the-elephant-man-4.jpg", "focus": "50% 100%" },
+        "additionalStills": [
+          { "file": "the-elephant-man-2.jpg", "focus": "50% 20%" },
           { "file": "the-elephant-man-3.jpg" },
-          { "file": "the-elephant-man-1.jpg", "focus": "50% 0%" },
-          { "file": "the-elephant-man-2.jpg", "focus": "50% 20%" }
+          { "file": "the-elephant-man-1.jpg", "focus": "50% 0%" }
         ]
       },
       {
@@ -1533,8 +1533,8 @@
         "customCredits": [
           { "label": "Based on the series by", "people": ["Mark Frost", "David Lynch"] }
         ],
-        "stills": [
-          { "file": "fire-walk-with-me-1.jpg" },
+        "mainStill": { "file": "fire-walk-with-me-1.jpg" },
+        "additionalStills": [
           { "file": "fire-walk-with-me-4.jpg" },
           { "file": "fire-walk-with-me-3.jpg", "focus": "0% 50%" },
           { "file": "fire-walk-with-me-2.jpg", "focus": "50% 10%" }
@@ -1563,11 +1563,11 @@
           "editors": ["Takeshi Seyama", "Kashiko Kimura"],
           "composers": ["Keiichi Suzuki", "Moonriders"]
         },
-        "stills": [
-          { "file": "tokyo-godfathers-2.jpg" },
+        "mainStill": { "file": "tokyo-godfathers-2.jpg" },
+        "additionalStills": [
+          { "file": "tokyo-godfathers-4.jpg", "focus": "50% 0%" },
           { "file": "tokyo-godfathers-3.jpg" },
-          { "file": "tokyo-godfathers-1.jpg", "focus": "50% 0%" },
-          { "file": "tokyo-godfathers-4.jpg", "focus": "50% 0%" }
+          { "file": "tokyo-godfathers-1.jpg", "focus": "50% 0%" }
         ]
       },
       {
@@ -1585,8 +1585,8 @@
           "editors": ["Jim Page"],
           "composers": ["Dominic Lewis"]
         },
-        "stills": [
-          { "file": "violent-night-4.jpg" },
+        "mainStill": { "file": "violent-night-4.jpg" },
+        "additionalStills": [
           { "file": "violent-night-1.jpg" },
           { "file": "violent-night-2.jpg", "focus": "85% 50%" },
           { "file": "violent-night-3.jpg", "focus": "50% 5%" }
@@ -1618,11 +1618,11 @@
         "customCredits": [
           { "label": "Based on the short story by", "people": ["Ib Melchior"] }
         ],
-        "stills": [
-          { "file": "death-race-2000-4.jpg" },
+        "mainStill": { "file": "death-race-2000-4.jpg" },
+        "additionalStills": [
+          { "file": "death-race-2000-3.jpg" },
           { "file": "death-race-2000-2.jpg", "focus": "100% 50%" },
-          { "file": "death-race-2000-1.jpg" },
-          { "file": "death-race-2000-3.jpg" }
+          { "file": "death-race-2000-1.jpg" }
         ]
       },
       {
@@ -1640,8 +1640,8 @@
           "editors": ["Joe Dante"],
           "composers": ["Peter Ivers"]
         },
-        "stills": [
-          { "file": "grand-theft-auto-1.jpg" },
+        "mainStill": { "file": "grand-theft-auto-1.jpg" },
+        "additionalStills": [
           { "file": "grand-theft-auto-4.jpg", "focus": "50% 25%" },
           { "file": "grand-theft-auto-3.jpg" },
           { "file": "grand-theft-auto-2.jpg", "focus": "50% 0%" }
@@ -1670,11 +1670,11 @@
           "editors": ["Allan Jacobs"],
           "composers": ["Gene Page"]
         },
-        "stills": [
-          { "file": "blacula-2.jpg" },
+        "mainStill": { "file": "blacula-2.jpg" },
+        "additionalStills": [
+          { "file": "blacula-4.jpg" },
           { "file": "blacula-1.jpg", "focus": "50% 0%" },
-          { "file": "blacula-3.jpg", "focus": "50% 15%" },
-          { "file": "blacula-4.jpg" }
+          { "file": "blacula-3.jpg", "focus": "50% 15%" }
         ]
       },
       {
@@ -1695,8 +1695,8 @@
         "customCredits": [
           { "label": "Based on the Uncle Remus stories by", "people": ["Joel Chandler Harris"] }
         ],
-        "stills": [
-          { "file": "coonskin-4.jpg" },
+        "mainStill": { "file": "coonskin-4.jpg" },
+        "additionalStills": [
           { "file": "coonskin-2.jpg" },
           { "file": "coonskin-1.jpg" },
           { "file": "coonskin-3.jpg" }
@@ -1727,11 +1727,11 @@
         "customCredits": [
           { "label": "Based on the novel by", "people": ["Dolores Hitchens"] }
         ],
-        "stills": [
-          { "file": "bande-a-part-1.jpg", "focus": "50% 60%" },
+        "mainStill": { "file": "bande-a-part-1.jpg", "focus": "50% 60%" },
+        "additionalStills": [
+          { "file": "bande-a-part-3.jpg", "focus": "50% 40%" },
           { "file": "bande-a-part-2.jpg", "focus": "30% 50%" },
-          { "file": "bande-a-part-4.jpg", "focus": "50% 60%" },
-          { "file": "bande-a-part-3.jpg", "focus": "50% 40%" }
+          { "file": "bande-a-part-4.jpg", "focus": "50% 60%" }
         ]
       },
       {
@@ -1748,8 +1748,8 @@
           "editors": ["Agnès Guillemot"],
           "composers": ["Paul Misraki"]
         },
-        "stills": [
-          { "file": "alphaville-2.jpg", "focus": "50% 40%" },
+        "mainStill": { "file": "alphaville-2.jpg", "focus": "50% 40%" },
+        "additionalStills": [
           { "file": "alphaville-1.jpg", "focus": "50% 50%" },
           { "file": "alphaville-3.jpg" },
           { "file": "alphaville-4.jpg", "focus": "50% 45%" }
@@ -1781,11 +1781,11 @@
         "customCredits": [
           { "label": "Adapted by", "people": ["L. M. Kit Carson"] }
         ],
-        "stills": [
-          { "file": "paris-texas-4.jpg" },
+        "mainStill": { "file": "paris-texas-4.jpg" },
+        "additionalStills": [
+          { "file": "paris-texas-3.jpg" },
           { "file": "paris-texas-2.jpg" },
-          { "file": "paris-texas-1.jpg" },
-          { "file": "paris-texas-3.jpg" }
+          { "file": "paris-texas-1.jpg" }
         ]
       },
       {
@@ -1802,8 +1802,8 @@
           "cinematographers": ["Franz Lustig"],
           "editors": ["Toni Froschhammer"]
         },
-        "stills": [
-          { "file": "perfect-days-4.jpg" },
+        "mainStill": { "file": "perfect-days-4.jpg" },
+        "additionalStills": [
           { "file": "perfect-days-3.jpg" },
           { "file": "perfect-days-1.jpg" },
           { "file": "perfect-days-2.jpg" }
@@ -1831,11 +1831,11 @@
           "editors": ["Mike Cheslik"],
           "composers": ["Chris Ryan"]
         },
-        "stills": [
-          { "file": "hundreds-of-beavers-2.jpg" },
+        "mainStill": { "file": "hundreds-of-beavers-2.jpg" },
+        "additionalStills": [
+          { "file": "hundreds-of-beavers-1.jpg", "focus": "50% 20%" },
           { "file": "hundreds-of-beavers-3.jpg", "focus": "50% 0%" },
-          { "file": "hundreds-of-beavers-4.jpg" },
-          { "file": "hundreds-of-beavers-1.jpg", "focus": "50% 20%" }
+          { "file": "hundreds-of-beavers-4.jpg" }
         ]
       },
       {
@@ -1854,8 +1854,8 @@
         "customCredits": [
           { "label": "Based on the memoir by", "people": ["William Pittenger"] }
         ],
-        "stills": [
-          { "file": "the-general-1.jpg" },
+        "mainStill": { "file": "the-general-1.jpg" },
+        "additionalStills": [
           { "file": "the-general-4.jpg" },
           { "file": "the-general-2.jpg" },
           { "file": "the-general-3.jpg" }
@@ -1874,11 +1874,11 @@
           "cinematographers": ["Elgin Lessley", "Byron Houck"],
           "editors": ["Buster Keaton"]
         },
-        "stills": [
-          { "file": "sherlock-jr-2.jpg" },
+        "mainStill": { "file": "sherlock-jr-2.jpg" },
+        "additionalStills": [
+          { "file": "sherlock-jr-1.jpg", "focus": "50% 30%" },
           { "file": "sherlock-jr-4.jpg", "focus": "50% 0%" },
-          { "file": "sherlock-jr-3.jpg", "focus": "50% 10%" },
-          { "file": "sherlock-jr-1.jpg", "focus": "50% 30%" }
+          { "file": "sherlock-jr-3.jpg", "focus": "50% 10%" }
         ]
       }
     ]
@@ -1904,11 +1904,11 @@
           "editors": ["Franco Fraticelli"],
           "composers": ["Goblin", "Dario Argento"]
         },
-        "stills": [
-          { "file": "suspiria-1.jpg" },
+        "mainStill": { "file": "suspiria-1.jpg" },
+        "additionalStills": [
+          { "file": "suspiria-3.jpg" },
           { "file": "suspiria-2.jpg", "focus": "65% 50%" },
-          { "file": "suspiria-4.jpg", "focus": "80% 50%" },
-          { "file": "suspiria-3.jpg" }
+          { "file": "suspiria-4.jpg", "focus": "80% 50%" }
         ]
       },
       {
@@ -1926,8 +1926,8 @@
           "editors": ["Franco Fraticelli"],
           "composers": ["Goblin"]
         },
-        "stills": [
-          { "file": "phenomena-1.jpg" },
+        "mainStill": { "file": "phenomena-1.jpg" },
+        "additionalStills": [
           { "file": "phenomena-2.jpg" },
           { "file": "phenomena-3.webp" },
           { "file": "phenomena-4.webp" },
@@ -1961,11 +1961,11 @@
         "customCredits": [
           { "label": "Based on the novel by", "people": ["Arkady Strugatsky", "Boris Strugatsky"] }
         ],
-        "stills": [
-          { "file": "stalker-4.jpg" },
+        "mainStill": { "file": "stalker-4.jpg" },
+        "additionalStills": [
+          { "file": "stalker-1.jpg" },
           { "file": "stalker-3.jpg" },
-          { "file": "stalker-2.jpg" },
-          { "file": "stalker-1.jpg" }
+          { "file": "stalker-2.jpg" }
         ]
       }
     ]
@@ -1994,11 +1994,11 @@
         "customCredits": [
           { "label": "Story by", "people": ["George Lucas"] }
         ],
-        "stills": [
-          { "file": "thx-1138-2.jpg" },
+        "mainStill": { "file": "thx-1138-2.jpg" },
+        "additionalStills": [
+          { "file": "thx-1138-3.jpg" },
           { "file": "thx-1138-4.jpg" },
-          { "file": "thx-1138-1.jpg" },
-          { "file": "thx-1138-3.jpg" }
+          { "file": "thx-1138-1.jpg" }
         ]
       }
     ]
@@ -2027,11 +2027,11 @@
         "customCredits": [
           { "label": "Based on characters by", "people": ["Alex Raymond"] }
         ],
-        "stills": [
-          { "file": "flash-gordon-3.jpg" },
+        "mainStill": { "file": "flash-gordon-3.jpg" },
+        "additionalStills": [
+          { "file": "flash-gordon-4.jpg", "focus": "50% 10%" },
           { "file": "flash-gordon-1.jpg", "focus": "40% 50%" },
-          { "file": "flash-gordon-2.jpg" },
-          { "file": "flash-gordon-4.jpg", "focus": "50% 10%" }
+          { "file": "flash-gordon-2.jpg" }
         ]
       }
     ]
@@ -2060,11 +2060,11 @@
         "customCredits": [
           { "label": "Based on the story by", "people": ["John W. Campbell Jr."] }
         ],
-        "stills": [
-          { "file": "the-thing-4.jpg", "focus": "70% 50%" },
+        "mainStill": { "file": "the-thing-4.jpg", "focus": "70% 50%" },
+        "additionalStills": [
+          { "file": "the-thing-1.jpg" },
           { "file": "the-thing-2.jpg", "focus": "0% 50%" },
-          { "file": "the-thing-3.jpg" },
-          { "file": "the-thing-1.jpg" }
+          { "file": "the-thing-3.jpg" }
         ]
       }
     ]
@@ -2093,11 +2093,11 @@
         "customCredits": [
           { "label": "Based on the novel by", "people": ["Bram Stoker"] }
         ],
-        "stills": [
-          { "file": "the-lair-of-the-white-worm-4.jpg" },
+        "mainStill": { "file": "the-lair-of-the-white-worm-4.jpg" },
+        "additionalStills": [
+          { "file": "the-lair-of-the-white-worm-3.jpg" },
           { "file": "the-lair-of-the-white-worm-1.jpg", "focus": "30% 50%" },
-          { "file": "the-lair-of-the-white-worm-2.jpg" },
-          { "file": "the-lair-of-the-white-worm-3.jpg" }
+          { "file": "the-lair-of-the-white-worm-2.jpg" }
         ]
       }
     ]
@@ -2122,11 +2122,11 @@
           "editors": ["David Lynch"],
           "composers": ["David Lynch", "Peter Ivers"]
         },
-        "stills": [
-          { "file": "eraserhead-2.jpg" },
+        "mainStill": { "file": "eraserhead-2.jpg" },
+        "additionalStills": [
+          { "file": "eraserhead-3.jpg", "focus": "50% 30%" },
           { "file": "eraserhead-1.jpg" },
-          { "file": "eraserhead-4.jpg", "focus": "50% 15%" },
-          { "file": "eraserhead-3.jpg", "focus": "50% 30%" }
+          { "file": "eraserhead-4.jpg", "focus": "50% 15%" }
         ]
       }
     ]
@@ -2152,11 +2152,11 @@
           "editors": ["Michael Cavanaugh", "Ken Rogerson"],
           "composers": ["Dan Wool"]
         },
-        "stills": [
-          { "file": "mad-god-1.jpg" },
+        "mainStill": { "file": "mad-god-1.jpg" },
+        "additionalStills": [
+          { "file": "mad-god-2.jpg" },
           { "file": "mad-god-3.jpg", "focus": "50% 40%" },
-          { "file": "mad-god-4.jpg" },
-          { "file": "mad-god-2.jpg" }
+          { "file": "mad-god-4.jpg" }
         ]
       }
     ]
@@ -2181,11 +2181,11 @@
           "editors": ["Melody London"],
           "composers": ["John Lurie"]
         },
-        "stills": [
-          { "file": "down-by-law-1.jpg", "focus": "50% 40%" },
+        "mainStill": { "file": "down-by-law-1.jpg", "focus": "50% 40%" },
+        "additionalStills": [
+          { "file": "down-by-law-4.jpg" },
           { "file": "down-by-law-2.jpg" },
-          { "file": "down-by-law-3.jpg" },
-          { "file": "down-by-law-4.jpg" }
+          { "file": "down-by-law-3.jpg" }
         ]
       }
     ]
@@ -2214,11 +2214,11 @@
         "customCredits": [
           { "label": "Based on the story by", "people": ["H. P. Lovecraft"] }
         ],
-        "stills": [
-          { "file": "re-animator-1.jpg" },
+        "mainStill": { "file": "re-animator-1.jpg" },
+        "additionalStills": [
+          { "file": "re-animator-3.jpg" },
           { "file": "re-animator-4.jpg", "focus": "30% 50%" },
-          { "file": "re-animator-2.jpg" },
-          { "file": "re-animator-3.jpg" }
+          { "file": "re-animator-2.jpg" }
         ]
       }
     ]
@@ -2244,11 +2244,11 @@
           "editors": ["Steve Sullivan"],
           "composers": ["Chris Sievey"]
         },
-        "stills": [
-          { "file": "being-frank-1.jpg" },
+        "mainStill": { "file": "being-frank-1.jpg" },
+        "additionalStills": [
+          { "file": "being-frank-2.jpg", "focus": "50% 30%" },
           { "file": "being-frank-3.jpg" },
-          { "file": "being-frank-4.jpg", "focus": "50% 0%" },
-          { "file": "being-frank-2.jpg", "focus": "50% 30%" }
+          { "file": "being-frank-4.jpg", "focus": "50% 0%" }
         ]
       }
     ]
@@ -2273,11 +2273,11 @@
           "editors": ["Louise Ford"],
           "composers": ["Mark Korven"]
         },
-        "stills": [
-          { "file": "the-lighthouse-1.jpg", "focus": "50% 0%" },
+        "mainStill": { "file": "the-lighthouse-1.jpg", "focus": "50% 0%" },
+        "additionalStills": [
+          { "file": "the-lighthouse-3.jpg" },
           { "file": "the-lighthouse-4.jpg", "focus": "50% 0%" },
-          { "file": "the-lighthouse-2.jpg", "focus": "50% 20%" },
-          { "file": "the-lighthouse-3.jpg" }
+          { "file": "the-lighthouse-2.jpg", "focus": "50% 20%" }
         ]
       }
     ]
@@ -2303,11 +2303,11 @@
           "editors": ["Mark Jenkin"],
           "composers": ["Mark Jenkin"]
         },
-        "stills": [
-          { "file": "enys-men-1.jpg" },
+        "mainStill": { "file": "enys-men-1.jpg" },
+        "additionalStills": [
+          { "file": "enys-men-2.jpg", "focus": "50% 15%" },
           { "file": "enys-men-4.jpg", "focus": "40% 50%" },
-          { "file": "enys-men-3.jpg" },
-          { "file": "enys-men-2.jpg", "focus": "50% 15%" }
+          { "file": "enys-men-3.jpg" }
         ]
       }
     ]
@@ -2336,11 +2336,11 @@
         "customCredits": [
           { "label": "Story by", "people": ["Rudy Ricci", "John Russo", "Russell Streiner"] }
         ],
-        "stills": [
-          { "file": "the-return-of-the-living-dead-2.jpg" },
+        "mainStill": { "file": "the-return-of-the-living-dead-2.jpg" },
+        "additionalStills": [
+          { "file": "the-return-of-the-living-dead-1.jpg" },
           { "file": "the-return-of-the-living-dead-3.jpg" },
-          { "file": "the-return-of-the-living-dead-4.jpg", "focus": "50% 20%" },
-          { "file": "the-return-of-the-living-dead-1.jpg" }
+          { "file": "the-return-of-the-living-dead-4.jpg", "focus": "50% 20%" }
         ]
       }
     ]
@@ -2369,11 +2369,11 @@
         "customCredits": [
           { "label": "Story by", "people": ["Angela Giussani", "Luciana Giussani", "Dino Maiuri", "Adriano Baracco"] }
         ],
-        "stills": [
-          { "file": "danger-diabolik-4.jpg" },
+        "mainStill": { "file": "danger-diabolik-4.jpg" },
+        "additionalStills": [
+          { "file": "danger-diabolik-2.jpg" },
           { "file": "danger-diabolik-1.jpg" },
-          { "file": "danger-diabolik-3.jpg", "focus": "50% 10%" },
-          { "file": "danger-diabolik-2.jpg" }
+          { "file": "danger-diabolik-3.jpg", "focus": "50% 10%" }
         ]
       }
     ]
@@ -2400,11 +2400,11 @@
         "customCredits": [
           { "label": "Narrated by", "people": ["Criswell"] }
         ],
-        "stills": [
-          { "file": "plan-9-from-outer-space-4.jpg", "focus": "50% 20%" },
+        "mainStill": { "file": "plan-9-from-outer-space-4.jpg", "focus": "50% 20%" },
+        "additionalStills": [
+          { "file": "plan-9-from-outer-space-2.jpg", "focus": "50% 5%" },
           { "file": "plan-9-from-outer-space-3.jpg" },
-          { "file": "plan-9-from-outer-space-1.jpg", "focus": "50% 40%" },
-          { "file": "plan-9-from-outer-space-2.jpg", "focus": "50% 5%" }
+          { "file": "plan-9-from-outer-space-1.jpg", "focus": "50% 40%" }
         ]
       }
     ]
@@ -2433,11 +2433,11 @@
         "customCredits": [
           { "label": "Based on the manga by", "people": ["Hayao Miyazaki"] }
         ],
-        "stills": [
-          { "file": "nausicaa-of-the-valley-of-the-wind-3.jpg" },
+        "mainStill": { "file": "nausicaa-of-the-valley-of-the-wind-3.jpg" },
+        "additionalStills": [
+          { "file": "nausicaa-of-the-valley-of-the-wind-1.jpg" },
           { "file": "nausicaa-of-the-valley-of-the-wind-2.jpg" },
-          { "file": "nausicaa-of-the-valley-of-the-wind-4.jpg" },
-          { "file": "nausicaa-of-the-valley-of-the-wind-1.jpg" }
+          { "file": "nausicaa-of-the-valley-of-the-wind-4.jpg" }
         ]
       }
     ]
@@ -2463,11 +2463,11 @@
           "editors": ["Tristam Cones"],
           "composers": ["Basil Kirchin"]
         },
-        "stills": [
-          { "file": "the-abominable-dr-phibes-4.jpg", "focus": "50% 20%" },
+        "mainStill": { "file": "the-abominable-dr-phibes-4.jpg", "focus": "50% 20%" },
+        "additionalStills": [
+          { "file": "the-abominable-dr-phibes-3.jpg" },
           { "file": "the-abominable-dr-phibes-2.jpg" },
-          { "file": "the-abominable-dr-phibes-1.jpg" },
-          { "file": "the-abominable-dr-phibes-3.jpg" }
+          { "file": "the-abominable-dr-phibes-1.jpg" }
         ]
       }
     ]
@@ -2496,11 +2496,11 @@
         "customCredits": [
           { "label": "Story by", "people": ["Domonic Muir"] }
         ],
-        "stills": [
-          { "file": "critters-4.jpg" },
+        "mainStill": { "file": "critters-4.jpg" },
+        "additionalStills": [
+          { "file": "critters-3.jpg" },
           { "file": "critters-1.jpg" },
-          { "file": "critters-2.jpg" },
-          { "file": "critters-3.jpg" }
+          { "file": "critters-2.jpg" }
         ]
       }
     ]
@@ -2526,11 +2526,11 @@
           "editors": ["Shozin Fukui"],
           "composers": ["Hiroyuki Nagashima"]
         },
-        "stills": [
-          { "file": "pinocchio-964-3.jpg", "focus": "50% 15%" },
+        "mainStill": { "file": "pinocchio-964-3.jpg", "focus": "50% 15%" },
+        "additionalStills": [
+          { "file": "pinocchio-964-2.jpg", "focus": "50% 30%" },
           { "file": "pinocchio-964-1.jpg", "focus": "50% 30%" },
-          { "file": "pinocchio-964-4.jpg", "focus": "50% 0%" },
-          { "file": "pinocchio-964-2.jpg", "focus": "50% 30%" }
+          { "file": "pinocchio-964-4.jpg", "focus": "50% 0%" }
         ]
       }
     ]
@@ -2556,11 +2556,11 @@
           "editors": ["Dave Borthwick"],
           "composers": ["Startled Insects", "John Paul Jones"]
         },
-        "stills": [
-          { "file": "the-secret-adventures-of-tom-thumb-4.jpg" },
+        "mainStill": { "file": "the-secret-adventures-of-tom-thumb-4.jpg" },
+        "additionalStills": [
+          { "file": "the-secret-adventures-of-tom-thumb-3.jpg", "focus": "50% 5%" },
           { "file": "the-secret-adventures-of-tom-thumb-2.jpg" },
-          { "file": "the-secret-adventures-of-tom-thumb-1.jpg" },
-          { "file": "the-secret-adventures-of-tom-thumb-3.jpg", "focus": "50% 5%" }
+          { "file": "the-secret-adventures-of-tom-thumb-1.jpg" }
         ]
       }
     ]

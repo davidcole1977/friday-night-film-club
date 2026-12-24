@@ -40,8 +40,9 @@ After a push, check that the new pages load on the live site, as publishing can 
 
 - Node only, with no packages. In Claude's shell, Node may not be on the path: use `/usr/local/bin/node`.
 - Pages are generated before publishing, not in the browser, so that shared links show the right preview. Test previews on the live site, as they need its full address (`SITE_URL` in `build.js`). They haven't been tested in WhatsApp, and the owner says they aren't a priority. If one looks wrong, suspect a WebP image or the centre crop.
-- Anything that can be worked out isn't stored: short dates, plurals, "Previous theme", the list of film titles, the index images (the first still of each film), the link preview image (the first still of the first film).
+- Anything that can be worked out isn't stored: short dates, plurals, "Previous theme", the list of film titles, the link preview image (the main still of the first film).
 - Standard credits have fixed keys, and the templates supply their wording. Custom credits appear exactly as written, straight after the screenplay.
+- Each film has one `mainStill`, kept apart from its `additionalStills` so there can't be two. The build decides where it goes, as described under Main still.
 - Image layout isn't in the data. It depends on how many stills a film shows, and on whether an earlier film on the same night shows the same number (`LAYOUTS` and `arrangeFilms` in `build.js`).
 - Stills count as decoration, so their `alt` is empty and the data has no descriptions. The owner decided this knowingly.
 - Use the `html` tag in templates: it makes values safe, joins lists and skips empty values.
@@ -113,13 +114,19 @@ The templates already do this; keep it if you change them.
 
 - Use film stills. No posters as a rule; a few publicity shots have been accepted because they look good.
 - The site shows up to 8 per film, and this is a hard limit. The owner found the grid simply too tall with 9 or more. A little cropping is fine.
-- A film can list more than 8 in `nights.json`. The build shows the first 8 and leaves the rest off the site. The owner wants these kept as spares, to reorder or swap in later, so don't remove them.
+- That is the main still and 7 others. A film can list more in `additionalStills`. The build shows the first 7 and leaves the rest off the site. The owner wants these kept as spares, to reorder or swap in later, so don't remove them.
 - Every screen downloads the original file. The owner has chosen not to make smaller versions yet.
 - On the index, only the first night's stills load straight away. The rest load as they are about to be scrolled into view. Night pages load everything at once.
 
+### Main still
+
+- It is the film's image on the index, and the first film's is the link preview image, so choose a strong one. It should suit full width too: at least 1280px wide.
+- On the night page it goes in the first slot if that is full width, or else the last slot if that is. Layouts for 6 and 8 have no full-width slot, so it goes in the 3/5 slot of the first row.
+- The additional stills fill the other slots in order.
+
 ### Rows
 
-The build decides the rows, so only the order of the stills can be chosen. These rules are for choosing that order.
+The build decides the rows and where the main still goes, so only the order of the additional stills can be chosen. These rules are for choosing that order.
 
 - **Full width (16:9):** big, sharp stills and group scenes that need the space. At least 1280px wide. Very wide films lose their sides here (about a fifth on Tron). The owner is happy with that, so don't add a wider slot. Squarer photos lose some of their top or bottom, and the owner is happy with that too: they don't have to go in pairs, where the 3/5 slot crops them even more.
 - **3/5 slot (2:1):** two people or a wider scene. Squarer photos lose a lot of their top and bottom.
@@ -146,12 +153,11 @@ Agreed on 24 December 2026, using `mockups-poster/image-grids.html`, and set in 
 - The aim is variety: a fairly even mix across the site of grids that start or end with a large image, and of first pairs that start narrow (2/5) or wide (3/5).
 - The narrow and wide pairs should keep alternating down the whole page, from one film's grid into the next. This is why 5B starts narrow like 5A, and why 8 needs no B. Don't "correct" them.
 - **Encourage the owner to mix films with odd and even numbers of images on a night.** They asked for this. When stills are being chosen, suggest a number that keeps the pairs alternating. An odd number with an even one does, in either order, unless 5 comes before 4, 6 or 8, or 8 comes before 3, 5 or 7. The same number also works, using A and B.
-- A film's first still also goes on the index, and the first film's is the link preview image, so it must be a strong one even when it lands in a small slot.
 
 ### Adding stills
 
 1. Copy them to `images/` as `film-title-1.jpg`, `film-title-2.jpg` and so on. Convert AVIF to JPEG (`sips` can do this).
-2. List them in `nights.json` in display order, with any spares after the first 8, using the row rules to decide which land in the big slots. A film's first still also appears on the index, and the first film's is the link preview image.
+2. Choose the `mainStill`. List the rest in `additionalStills` in display order, with any spares after the first 7, using the row rules to decide which land in the big slots.
 3. Set `focus` (an `object-position` value) where the default centre crop cuts off a head or something important.
 4. Choose the title colour.
 5. Check phone, tablet and desktop widths. Reordering stills changes their slots, so check the crops again.
