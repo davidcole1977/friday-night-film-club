@@ -13,6 +13,8 @@ Remind the owner of their to-do list, below, briefly, then get on with whatever 
 Take an item off once the owner says it's done. Ask for the details before starting one, as they haven't been settled.
 
 - Sort out the index page header. The strapline might go there.
+- Sort out the footer. The real site has none, as the owner removed it. The mockups still have the old one.
+- Choose the layouts for the image grids, one for each number of images, and decide whether to drop 10. The options are in `mockups-poster/image-grids.html`.
 - Update the images for all the films, once the grids are settled.
 
 ## The brief
