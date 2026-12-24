@@ -144,9 +144,11 @@
         },
         "mainStill": { "file": "aguirre-1.jpg" },
         "additionalStills": [
-          { "file": "aguirre-2.jpg" },
-          { "file": "aguirre-3.jpg" },
-          { "file": "aguirre-4.jpg", "focus": "50% 60%" }
+          { "file": "aguirre-6.jpg" },
+          { "file": "aguirre-8.jpg", "focus": "30% 50%" },
+          { "file": "aguirre-4.jpg", "focus": "50% 60%" },
+          { "file": "aguirre-5.jpg", "focus": "50% 20%" },
+          { "file": "aguirre-7.jpg" }
         ]
       },
       {
