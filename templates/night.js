@@ -53,7 +53,7 @@ ${content}</div>
 export default ({ night, previous, ...page }) => base({
   ...page,
   title: `${night.name} – Friday Night Film Club`,
-  nav: html`<nav class="back col"><a href="${page.root}"><span aria-hidden="true">←</span> All themes/films</a></nav>`,
+  top: html`<nav class="back col"><a href="${page.root}"><span aria-hidden="true">←</span> All themes/films</a></nav>`,
   main: html`${night.theme && html`<div class="theme col">
 <div class="fit-box"><h1 class="fit">${night.theme}</h1></div>
 ${night.date && html`<p class="date"><time datetime="${night.date}">${night.shortDate}</time></p>`}

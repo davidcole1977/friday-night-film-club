@@ -7,6 +7,9 @@ import rows from './rows.js';
 export default ({ nights, ...page }) => base({
   ...page,
   title: 'Friday Night Film Club',
+  top: html`<header class="masthead col">
+<ul class="cast"><li><small>Curator</small>David Cole</li><li><small>Curator</small>Scott Campbell</li><li><small>Frequency</small>Fortnightly</li></ul>
+</header>`,
   main: html`<div class="theme col">
 <div class="fit-box"><h1 class="fit">Friday Night Film Club</h1></div>
 </div>

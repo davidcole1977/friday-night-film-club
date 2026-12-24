@@ -47,8 +47,9 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
 .fit, .date, .night b { text-box: trim-both cap alphabetic; }
 .fit { font-family: Anton, "League Gothic", Impact, sans-serif; font-weight: 400; text-transform: uppercase; white-space: nowrap; line-height: 1.22; display: block; width: max-content; }
 .fit + .fit { margin-top: 16px; } /* between the lines of a title */
-/* The link back to the index. The section space below it is the theme's own. */
-.back { padding-top: var(--edge); }
+/* The top of each page: the header on the index, and the link back to it on the
+   others. The section space below is the theme's own. */
+.masthead, .back { padding-top: var(--edge); }
 .back a { display: block; width: fit-content; position: relative; text-transform: uppercase; font-size: var(--back); line-height: 1; }
 .back a::after { content: ""; position: absolute; inset: -16px; } /* a bigger tap area */
 .over { text-align: center; text-transform: uppercase; font-size: var(--text); }

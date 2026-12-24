@@ -1,7 +1,7 @@
 // The parts every page shares. `root` is the path back to the top of the site.
 import { html } from './html.js';
 
-export default ({ title, description, url, image, root, nav, main, previous }) => html`<!DOCTYPE html>
+export default ({ title, description, url, image, root, top, main, previous }) => html`<!DOCTYPE html>
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
@@ -20,7 +20,7 @@ export default ({ title, description, url, image, root, nav, main, previous }) =
 <link rel="stylesheet" href="${root}style.css">
 </head>
 <body class="sans">
-${nav}
+${top}
 <main>
 ${main}
 </main>
