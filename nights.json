@@ -86,11 +86,10 @@
         "mainStill": { "file": "excalibur-11.jpg", "focus": "50% 0%" },
         "additionalStills": [
           { "file": "excalibur-10.jpg" },
-          { "file": "excalibur-8.jpg", "focus": "50% 0%" },
-          { "file": "excalibur-9.jpg" },
           { "file": "excalibur-7.jpg", "focus": "35% 50%" },
-          { "file": "excalibur-5.jpg", "focus": "0% 50%" },
-          { "file": "excalibur-6.jpg", "focus": "50% 0%" }
+          { "file": "excalibur-9.jpg" },
+          { "file": "excalibur-6.jpg", "focus": "50% 0%" },
+          { "file": "excalibur-5.jpg", "focus": "0% 50%" }
         ]
       },
       {
