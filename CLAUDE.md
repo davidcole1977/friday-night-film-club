@@ -58,13 +58,9 @@ After a push, check that the new pages load on the live site, as publishing can 
 
 ### Adding a night
 
-1. Add it to `nights.json`. `id` becomes its address, so don't change it later.
-2. The date is the film night itself, a Friday. If the owner doesn't know it, as with some of the Tumblr nights, set it to `null` rather than suggesting a rough one. No date is shown, and the night goes after all the dated ones on the index, in the order they appear in `nights.json`. That order also decides where their "Previous theme" links go.
-3. Check film credits, don't guess them. Where sources disagree, go by the on-screen credits. Leave out scores written later for silent films. Ask the owner for the theme, who chose it and who chose each film. Nights not from the Tumblr blog also need stills from the owner.
-   - The club is Scott Campbell and David Cole. "Scott" and "David" mean them.
-   - Ask who chose each theme and film one question at a time, not as a list.
-   - Use "TBC" for a name that isn't known yet. It shows on the site for films, but not for themes.
-4. Add the stills, as described under Images.
+Use the `add-film-night` skill, in `.claude/skills/add-film-night/`. It covers every step from the first question to publishing, and holds everything that only matters when adding a night.
+
+A night's `id` is its address, so never change it once it's published.
 
 ### Unthemed films
 
@@ -155,18 +151,10 @@ Agreed on 24 December 2026, using `mockups-poster/image-grids.html`, and set in 
 - Films use A. When films on the same night have the same number of images, they take turns: A, B, A.
 - The aim is variety: a fairly even mix across the site of grids that start or end with a large image, and of first pairs that start narrow (2/5) or wide (3/5).
 - The narrow and wide pairs should keep alternating down the whole page, from one film's grid into the next. This is why 5B starts narrow like 5A, and why 8 needs no B. Don't "correct" them.
-- **Encourage the owner to mix films with odd and even numbers of images on a night.** They asked for this. When stills are being chosen, suggest a number that keeps the pairs alternating. An odd number with an even one does, in either order, unless 5 comes before 4, 6 or 8, or 8 comes before 3, 5 or 7. The same number also works, using A and B.
 
-### Adding stills
+### Adding or changing stills
 
-1. Copy them to `images/` as `film-title-1.jpg`, `film-title-2.jpg` and so on. Convert AVIF to JPEG (`sips` can do this).
-2. Choose the `mainStill`. List the rest in `additionalStills` in display order, with any spares after the first 7, using the row rules to decide which land in the big slots.
-3. Set `focus` (an `object-position` value) where the default centre crop cuts off a head or something important.
-4. Choose the title colour.
-5. Check phone, tablet and desktop widths. Reordering stills changes their slots, so check the crops again.
-6. Leave out, and mention, any still that seems to come from a different film. It has happened several times.
-7. Check for black bars that are part of the image. Trim the file, as cropping on the page can't always hide them.
-8. Remove unwanted stills before they are first committed. After that they stay in the git history.
+Follow the photo steps in the `add-film-night` skill, for films already on the site too. Reordering stills changes their slots, so check the crops again at phone, tablet and desktop widths.
 
 ### Films with adult imagery
 
