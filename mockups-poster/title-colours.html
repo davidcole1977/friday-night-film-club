@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friday Night Film Club</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;700&family=Anton&family=Six+Caps&display=swap">
+<link rel="stylesheet" href="style.css">
+<style>
+/* The header from the real site. */
+.masthead { padding-top: var(--edge); }
+@media (max-width: 520px) { .masthead .frequency { display: none; } }
+
+/* The index as it now is on the real site. */
+body { padding-bottom: var(--space); }
+a:hover { color: var(--dim); text-decoration: none; }
+.night .stills { margin-bottom: var(--title-gap); }
+.night img { margin-bottom: 0; }
+.night b { max-width: 11em; }
+@media (min-width: 761px) { .night .stills { grid-template-columns: 1fr 1fr; } }
+
+/* Strapline 1c, short and light, for the most contrast with the title. */
+.strapline { margin-top: 24px; }
+.strapline .fit { font-family: inherit; font-weight: 300; line-height: 1.3; }
+.strapline .fit + .fit { margin-top: 16px; }
+@media (max-width: 760px) { .strapline { margin-top: 16px; } .strapline .fit + .fit { margin-top: 8px; } }
+
+/* The title and strapline in every colour. */
+.colours { display: grid; grid-template-columns: minmax(0, 1fr); gap: 96px 64px; padding-top: 64px; }
+@media (min-width: 761px) {
+  .colours { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .colours .fit + .fit { margin-top: 8px; }
+  .strapline { margin-top: 12px; }
+}
+</style>
+</head>
+<body class="sans">
+<main class="col colours"></main>
+<script src="title-colours.js"></script>
+<script>
+document.querySelector('.colours').innerHTML = TITLE_COLOURS.map(colour => `<section>
+<div class="fit-box" style="color:${colour}"><h2 class="fit">Friday Night Film Club</h2></div>
+<p class="strapline">Two eejits watching the films they don’t quite get around to seeing on their own.</p>
+</section>`).join('');
+</script>
+<script src="fit.js"></script>
+<script>
+// How many words go on each line: fewer on small screens, so the type stays big.
+const LINES = [5, 5, 5];
+const LINES_SMALL = [3, 4, 4, 4];
+const straplines = [...document.querySelectorAll('.strapline')];
+const words = straplines[0].textContent.split(' ');
+function breakStrapline() {
+  straplines.forEach(strapline => {
+    let used = 0;
+    strapline.replaceChildren(...(smallScreen.matches ? LINES_SMALL : LINES).flatMap(count => {
+      const line = document.createElement('span');
+      line.className = 'fit';
+      line.textContent = words.slice(used, used += count).join(' ');
+      return [line, ' '];
+    }));
+  });
+  fit();
+  fitStrapline();
+}
+// fit.js measures regular weight only, so measure these lines again in their own weight.
+function fitStrapline() {
+  document.querySelectorAll('.strapline .fit').forEach(line => {
+    const { fontFamily, fontWeight } = getComputedStyle(line);
+    ruler.font = `${fontWeight} 100px ${fontFamily}`;
+    const ink = ruler.measureText(line.textContent.toUpperCase());
+    const scale = line.parentElement.getBoundingClientRect().width / (ink.actualBoundingBoxLeft + ink.actualBoundingBoxRight);
+    line.style.fontSize = `${100 * scale}px`;
+    line.style.marginLeft = `${ink.actualBoundingBoxLeft * scale}px`;
+  });
+}
+addEventListener('resize', fitStrapline);
+document.fonts.ready.then(breakStrapline);
+smallScreen.addEventListener('change', breakStrapline);
+</script>
+<script src="pages.js"></script>
+<script src="breakpoints.js"></script>
+</body>
+</html>
