@@ -35,8 +35,7 @@ function splitTitle(text) {
   return [text];
 }
 
-// The strapline on the index has its own breaks: how many words go on each line, on
-// large screens and small.
+// The strapline on the index has its own breaks: how many words go on each line.
 function splitByCount(text, counts) {
   const words = text.split(/\s+/);
   return counts.split(' ').map(count => words.splice(0, count).join(' '));
@@ -46,8 +45,8 @@ const titles = [...document.querySelectorAll('.fit, [data-lines]')].map(el => ({
 
 function breakLines() {
   titles.forEach(({ el, text }) => {
-    const { lines: counts, linesSmall } = el.dataset;
-    const lines = counts ? splitByCount(text, smallScreen.matches ? linesSmall : counts) : splitTitle(text);
+    const counts = el.dataset.lines;
+    const lines = counts ? splitByCount(text, counts) : splitTitle(text);
     el.removeAttribute('style');
     el.classList.toggle('fit', lines.length === 1);
     if (lines.length === 1) return el.replaceChildren(text);
@@ -68,13 +67,24 @@ breakLines();
 const ruler = document.createElement('canvas').getContext('2d');
 
 function fit() {
-  document.querySelectorAll('.fit').forEach(el => {
+  const lines = [...document.querySelectorAll('.fit')].map(el => {
     const { fontFamily, fontWeight } = getComputedStyle(el);
+    const text = el.textContent.trim().toUpperCase(); // All of these lines are uppercase in the CSS.
     ruler.font = `${fontWeight} 100px ${fontFamily}`;
-    const ink = ruler.measureText(el.textContent.trim().toUpperCase()); // All of these lines are uppercase in the CSS.
-    const scale = el.parentElement.getBoundingClientRect().width / (ink.actualBoundingBoxLeft + ink.actualBoundingBoxRight);
+    const { actualBoundingBoxLeft: left, actualBoundingBoxRight: right } = ruler.measureText(text);
+    const width = el.parentElement.getBoundingClientRect().width;
+    return { el, text, left, ink: left + right, width, scale: width / (left + right) };
+  });
+  // The strapline's lines are all the same size, set by the longest. The others fill
+  // the width with extra space between their letters.
+  const strapline = lines.filter(({ el }) => el.closest('.strapline'));
+  const smallest = Math.min(...strapline.map(line => line.scale));
+  strapline.forEach(line => { line.scale = smallest; });
+
+  lines.forEach(({ el, text, left, ink, width, scale }) => {
     el.style.fontSize = `${100 * scale}px`;
-    el.style.marginLeft = `${ink.actualBoundingBoxLeft * scale}px`;
+    el.style.marginLeft = `${left * scale}px`;
+    el.style.letterSpacing = `${(width - ink * scale) / (text.length - 1)}px`; // 0 for titles
   });
 }
 document.fonts.ready.then(fit);

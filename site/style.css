@@ -50,8 +50,11 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
 /* The index only: the title has a random colour, as title-colour.js sets --title
    nowhere else, and the strapline contrasts with it. The strapline's lines fill the width of the title, and fit.js sets their size. */
 .theme { color: var(--title, var(--fg)); }
-.strapline { margin-top: 24px; color: var(--fg); }
+.strapline { color: var(--fg); }
 .strapline .fit { font-family: inherit; font-weight: 300; line-height: 1.3; }
+/* The gaps above and between its lines are in em, so they keep in proportion as the text scales. */
+.strapline .fit { margin-top: .33em; }
+.strapline .fit + .fit { margin-top: .25em; }
 /* The top of each page: the header on the index, and the link back to it on the
    others. The section space below is the theme's own. */
 .masthead, .back { padding-top: var(--edge); }
@@ -91,7 +94,6 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
   .cast { font-size: 14px; gap: 8px; }
   .masthead { --text: 19px; --label: 12px; }
   .fit + .fit { margin-top: 8px; }
-  .strapline { margin-top: 16px; }
   .over { font-size: 15px; }
   .back a { font-size: 14px; }
   .film .cast { padding-bottom: 16px; }

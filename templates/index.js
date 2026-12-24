@@ -14,7 +14,7 @@ export default ({ nights, ...page }) => base({
 </header>`,
   main: html`<div class="theme col">
 <div class="fit-box"><h1 class="fit">Friday Night Film Club</h1></div>
-<p class="strapline" data-lines="5 5 5" data-lines-small="3 4 4 4">Two eejits watching the films they don’t quite get around to seeing on their own.</p>
+<p class="strapline" data-lines="5 5 5">Two friends watch the films they don’t quite get around to seeing on their own</p>
 </div>
 <ul class="col">
 ${nights.map((night, i) => html`<li class="night">
