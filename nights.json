@@ -1,5 +1,64 @@
 [
   {
+    "id": "david-lynch-revisited",
+    "theme": "David Lynch Revisited",
+    "chosenBy": "David Cole",
+    "date": "2026-12-18",
+    "films": [
+      {
+        "title": "Dune",
+        "year": 1984,
+        "country": "USA",
+        "minutes": 137,
+        "chosenBy": "David Cole",
+        "colour": "#5b8e4c",
+        "credits": {
+          "directors": ["David Lynch"],
+          "actors": ["Kyle MacLachlan", "Francesca Annis", "Kenneth McMillan", "Siân Phillips", "Sting", "Patrick Stewart"],
+          "writers": ["David Lynch"],
+          "cinematographers": ["Freddie Francis"],
+          "editors": ["Antony Gibbs"],
+          "composers": ["Toto"]
+        },
+        "customCredits": [
+          { "label": "Based on the novel by", "people": ["Frank Herbert"] },
+          { "label": "Prophecy Theme by", "people": ["Brian Eno", "Daniel Lanois", "Roger Eno"] }
+        ],
+        "mainStill": { "file": "dune-5.jpg", "focus": "50% 25%" },
+        "additionalStills": [
+          { "file": "dune-1.jpg" },
+          { "file": "dune-3.webp", "focus": "0% 50%" },
+          { "file": "dune-2.jpg", "focus": "40% 50%" },
+          { "file": "dune-4.webp", "focus": "50% 15%" },
+          { "file": "dune-6.jpg", "focus": "30% 50%" }
+        ]
+      },
+      {
+        "title": "Mulholland Drive",
+        "year": 2001,
+        "country": "USA",
+        "minutes": 146,
+        "chosenBy": "Scott Campbell",
+        "colour": "#c44337",
+        "credits": {
+          "directors": ["David Lynch"],
+          "actors": ["Naomi Watts", "Laura Harring", "Justin Theroux", "Ann Miller", "Dan Hedaya", "Robert Forster"],
+          "writers": ["David Lynch"],
+          "cinematographers": ["Peter Deming"],
+          "editors": ["Mary Sweeney"],
+          "composers": ["Angelo Badalamenti"]
+        },
+        "mainStill": { "file": "mulholland-drive-5.jpg" },
+        "additionalStills": [
+          { "file": "mulholland-drive-2.webp", "focus": "0% 50%" },
+          { "file": "mulholland-drive-3.jpg", "focus": "50% 0%" },
+          { "file": "mulholland-drive-1.webp", "focus": "50% 15%" },
+          { "file": "mulholland-drive-4.webp", "focus": "0% 50%" }
+        ]
+      }
+    ]
+  },
+  {
     "id": "almodovar",
     "theme": "Pedro Almodóvar",
     "chosenBy": "Scott Campbell",
