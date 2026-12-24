@@ -41,9 +41,9 @@ body { background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.
 .two-three img:last-child, .three-two img:first-child { aspect-ratio: 2 / 1; }
 .theme, .film, .night, .end .bill { margin-top: var(--space); }
 /* A lighter band behind a film, across the full width of the page. It has the
-   usual space above and below it. Inside, the gap at the top matches the
-   gutters, and the gap at the bottom matches the one below the photos. */
-.band { margin-top: var(--space); padding-block: var(--gutter) var(--title-gap); background: var(--bg-light); }
+   usual space above and below it. Inside, the gaps at
+   the top and bottom match the one below the photos. */
+.band { margin-top: var(--space); padding-block: var(--title-gap); background: var(--bg-light); }
 .band .film { margin-top: 0; }
 /* Trim the built-in space above and below large type, so gaps measure true. */
 .fit, .date, .night b { text-box: trim-both cap alphabetic; }

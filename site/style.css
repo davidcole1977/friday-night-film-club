@@ -13,7 +13,7 @@ ul { list-style: none; }
 .row { gap: var(--gap); }
 .stills img { width: 100%; object-fit: cover; object-position: var(--focus, 50% 50%); }
 
-:root { --gap: 8px; --space: clamp(128px, 22vw, 220px); /* between every section, and below the last */ --edge: 32px; /* page top */ --bg: #0e0c0c; --fg: #ece8de; --dim: #aaa49a; }
+:root { --gap: 8px; --space: clamp(128px, 22vw, 220px); /* between every section, and below the last */ --edge: 32px; /* page top */ --bg: #0e0c0c; --bg-light: #211d1d; /* behind every second film */ --fg: #ece8de; --dim: #aaa49a; }
 /* The gap between photos and the text below them, and between a film title and
    its credits. Set only here, for every film on every page. */
 :root { --title-gap: 48px; }
@@ -38,6 +38,11 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
 .two-three > :first-child, .three-two > :last-child { --shape: 4 / 3; }
 .two-three > :last-child, .three-two > :first-child { --shape: 2 / 1; }
 .theme, .film, .night { margin-top: var(--space); }
+/* A lighter box behind every second film, across the full width of the page. It has
+   the usual space above and below it. Inside, the gaps at the top and bottom match
+   the one below the photos. */
+.band { margin-top: var(--space); padding-block: var(--title-gap); background: var(--bg-light); }
+.band .film { margin-top: 0; }
 /* Trim the built-in space above and below large type, so gaps measure true. */
 .fit, .date, .night b { text-box: trim-both cap alphabetic; }
 .fit { font-family: Anton, "League Gothic", Impact, sans-serif; font-weight: 400; text-transform: uppercase; white-space: nowrap; line-height: 1.22; display: block; width: max-content; }

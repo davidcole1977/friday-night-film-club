@@ -45,6 +45,11 @@ ${credits(film)}
 </article>
 `;
 
+// Every second film sits in a lighter box, to tell it apart from the one before.
+const band = (content, i) => i % 2 ? html`<div class="band">
+${content}</div>
+` : content;
+
 export default ({ night, previous, ...page }) => base({
   ...page,
   title: `${night.name} – Friday Night Film Club`,
@@ -53,6 +58,6 @@ export default ({ night, previous, ...page }) => base({
 <div class="fit-box"><h1 class="fit">${night.theme}</h1></div>
 ${night.date && html`<p class="date"><time datetime="${night.date}">${night.shortDate}</time></p>`}
 </div>
-`}${night.films.map(item => film(item, page.root, night.theme ? 'h2' : 'h1'))}`,
+`}${night.films.map((item, i) => band(film(item, page.root, night.theme ? 'h2' : 'h1'), i))}`,
   previous: previous && html`<nav class="col"><p class="night">Previous ${previous.theme ? 'theme' : 'film'} <b><a href="${page.root}${previous.id}/">${previous.name}</a></b></p></nav>`,
 });
