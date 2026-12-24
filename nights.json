@@ -1094,6 +1094,31 @@
           { "file": "tokyo-story-4.jpg", "focus": "60% 50%" },
           { "file": "tokyo-story-2.jpg" }
         ]
+      },
+      {
+        "title": "Stalker",
+        "year": 1979,
+        "country": "Soviet Union",
+        "minutes": 161,
+        "chosenBy": "David Cole",
+        "colour": "#91a795",
+        "credits": {
+          "directors": ["Andrei Tarkovsky"],
+          "actors": ["Alexander Kaidanovsky", "Anatoly Solonitsyn", "Alisa Freindlich", "Nikolai Grinko"],
+          "writers": ["Arkady Strugatsky", "Boris Strugatsky"],
+          "cinematographers": ["Alexander Knyazhinsky"],
+          "editors": ["Lyudmila Feiginova"],
+          "composers": ["Eduard Artemyev"]
+        },
+        "customCredits": [
+          { "label": "Based on the novel by", "people": ["Arkady Strugatsky", "Boris Strugatsky"] }
+        ],
+        "mainStill": { "file": "stalker-4.jpg" },
+        "additionalStills": [
+          { "file": "stalker-2.jpg" },
+          { "file": "stalker-3.jpg" },
+          { "file": "stalker-1.jpg" }
+        ]
       }
     ]
   },
@@ -1954,39 +1979,6 @@
           { "file": "phenomena-4.webp" },
           { "file": "phenomena-5.jpg" },
           { "file": "phenomena-6.jpg" }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "stalker",
-    "theme": null,
-    "chosenBy": null,
-    "date": null,
-    "films": [
-      {
-        "title": "Stalker",
-        "year": 1979,
-        "country": "Soviet Union",
-        "minutes": 161,
-        "chosenBy": "David Cole",
-        "colour": "#91a795",
-        "credits": {
-          "directors": ["Andrei Tarkovsky"],
-          "actors": ["Alexander Kaidanovsky", "Anatoly Solonitsyn", "Alisa Freindlich", "Nikolai Grinko"],
-          "writers": ["Arkady Strugatsky", "Boris Strugatsky"],
-          "cinematographers": ["Alexander Knyazhinsky"],
-          "editors": ["Lyudmila Feiginova"],
-          "composers": ["Eduard Artemyev"]
-        },
-        "customCredits": [
-          { "label": "Based on the novel by", "people": ["Arkady Strugatsky", "Boris Strugatsky"] }
-        ],
-        "mainStill": { "file": "stalker-4.jpg" },
-        "additionalStills": [
-          { "file": "stalker-1.jpg" },
-          { "file": "stalker-3.jpg" },
-          { "file": "stalker-2.jpg" }
         ]
       }
     ]
