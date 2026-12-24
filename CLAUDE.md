@@ -50,7 +50,7 @@ The owner is going through every film's photos and their order, using the `updat
 - **The Three Colours Trilogy**
   - Three Colours: Blue
   - Three Colours: White
-- **Vampires, but not the one with Gary Oldman, or the one with Brad Pitt, or Hammer Horror, or the Swedish one**
+- **Unconventional vampires**
   - What We Do in the Shadows
   - Shadow of the Vampire
 - **Edinburgh in film**
@@ -179,7 +179,7 @@ The branch `link-film-titles` is kept in case the owner wants to come back to it
 ### Checking changes
 
 - Preview with the `site` server in `.claude/launch.json` (port 4175), and the mockups with `mockups-poster` (port 4174). Rebuild after every edit. The browser caches hard, so force a refresh.
-- The vampires theme is very long and its first film has two directors, so it is a good stress test. Cloud Atlas (Edinburgh in film) has three directors, which tests the film details.
+- BFI Directors’ 100 Greatest Films of All Time is the longest theme, so it is a good stress test for titles. What We Do in the Shadows (Unconventional vampires) has two directors and Cloud Atlas (Edinburgh in film) has three, which tests the film details.
 - 360px is the narrowest width worth checking.
 - Look at the pages as well as measuring them. Measurements alone missed a director's name splitting across two lines.
 
