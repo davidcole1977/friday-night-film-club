@@ -28,6 +28,7 @@ a:hover { color: var(--dim); text-decoration: none; }
 
 /* The title and strapline in every colour. */
 .colours { display: grid; grid-template-columns: minmax(0, 1fr); gap: 96px 64px; padding-top: 64px; }
+.colours.new { padding-top: var(--space); } /* a big gap, to set the new ones apart */
 @media (min-width: 761px) {
   .colours { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .colours .fit + .fit { margin-top: 8px; }
@@ -36,13 +37,18 @@ a:hover { color: var(--dim); text-decoration: none; }
 </style>
 </head>
 <body class="sans">
-<main class="col colours"></main>
+<main class="col">
+<div class="colours"></div>
+<div class="colours new"></div>
+</main>
 <script src="title-colours.js"></script>
 <script>
-document.querySelector('.colours').innerHTML = TITLE_COLOURS.map(colour => `<section style="color:${colour}">
+const examples = colours => colours.map(colour => `<section style="color:${colour}">
 <div class="fit-box"><h2 class="fit">Friday Night Film Club</h2></div>
 <p class="strapline">Two eejits watching the films they don’t quite get around to seeing on their own.</p>
 </section>`).join('');
+document.querySelector('.colours').innerHTML = examples(TITLE_COLOURS);
+document.querySelector('.colours.new').innerHTML = examples(NEW_TITLE_COLOURS);
 </script>
 <script src="fit.js"></script>
 <script>

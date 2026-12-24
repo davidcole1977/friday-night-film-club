@@ -10,3 +10,16 @@ const TITLE_COLOURS = [
   '#ff6a3a', // orange, the poster for Oppenheimer
   '#5b84ff', // blue, Three Colours: Blue, brightened
 ];
+
+// Eight more, added later and shown below the others. They are the colours of film titles on
+// the site, chosen to be as different as possible from the eight above and from each other.
+const NEW_TITLE_COLOURS = [
+  '#53b3f0', // sky blue, Tron
+  '#e5a831', // amber, The Great Hip Hop Hoax
+  '#af62aa', // plum, The Abominable Dr. Phibes
+  '#5cae77', // jade, Caddyshack
+  '#c98b55', // tan, Annie Hall
+  '#679aa6', // slate teal, Rear Window
+  '#f3cfa0', // cream, Three Colours: White
+  '#9fb56a', // olive, Columbus
+];

@@ -11,12 +11,28 @@ const COLOURS = [
   '#72dbdc', // aqua, Tron: Legacy
   '#ff6a3a', // orange, the poster for Oppenheimer
   '#5b84ff', // blue, Three Colours: Blue, brightened
+  '#53b3f0', // sky blue, Tron
+  '#e5a831', // amber, The Great Hip Hop Hoax
+  '#af62aa', // plum, The Abominable Dr. Phibes
+  '#5cae77', // jade, Caddyshack
+  '#c98b55', // tan, Annie Hall
+  '#679aa6', // slate teal, Rear Window
+  '#f3cfa0', // cream, Three Colours: White
+  '#9fb56a', // olive, Columbus
 ];
 
-// Never the same colour twice in a row. If the browser blocks storage, this stops
-// here and the title keeps the usual text colour.
-const last = localStorage.getItem('title-colour');
-const choices = COLOURS.filter(colour => colour !== last);
-const colour = choices[Math.floor(Math.random() * choices.length)];
-localStorage.setItem('title-colour', colour);
+// Each browser shuffles the colours once, then goes through them in that same order for
+// good. The saved list starts with the next colour to show, which then moves to the end.
+// It is shuffled again only if it's missing or the colours above have changed. If the
+// browser blocks storage, this stops here and the title keeps the usual text colour.
+let order = JSON.parse(localStorage.getItem('title-colours')) || [];
+if (order.length !== COLOURS.length || !COLOURS.every(colour => order.includes(colour))) {
+  order = [...COLOURS];
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+}
+const colour = order.shift();
+localStorage.setItem('title-colours', JSON.stringify([...order, colour]));
 document.documentElement.style.setProperty('--title', colour);
