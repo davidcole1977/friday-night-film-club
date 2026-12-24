@@ -87,7 +87,7 @@ Once they are happy:
 2. In "Later" in `CLAUDE.md`, take out any photos that have been replaced or are no longer shown. If the film's photo numbers there are now wrong, correct them.
 3. Commit the film to the branch.
 
-Leave the owner's to-do list alone unless they say an item is done.
+In "Films whose photos still need checking" in `CLAUDE.md`, take the film off if the owner has now been through all its photos, and include that in the film's commit. If they only made a small change, such as fixing a crop, ask whether to take it off. Leave the rest of the owner's to-do list alone unless they say an item is done.
 
 ## 7. Any more films?
 

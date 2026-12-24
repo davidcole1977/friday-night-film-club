@@ -14,8 +14,127 @@ Take an item off once the owner says it's done. Ask for the details before start
 
 - Find a place for the strapline on the index: maybe below the big "Friday Night Film Club" title, or maybe in the footer.
 - Sort out the footer. The real site has none, as the owner removed it. The mockups still have the old one.
-- Update the images for all the films, and their order. Most were ordered for the old image grids.
+- Update the images for the films listed below, and their order. Most were ordered for the old image grids.
 - Create the Film Night Editor UI.
+
+### Films whose photos still need checking
+
+The owner is going through every film's photos and their order, using the `update-film-photos` skill. Take a film off once they are happy with its photos, and take the night off with its last film. At the start of a session, give only the number of films left, not the whole list. Nights are in the same order as on the index.
+
+- **Pedro Almodóvar**
+  - Live Flesh
+  - Bad Education
+- **The most eighties film ever**
+  - Caddyshack
+  - The Breakfast Club
+- **The golden age of Hollywood**
+  - The Maltese Falcon
+  - On the Waterfront
+- **Tron**
+  - Tron
+  - Tron: Legacy
+- **Movies inspired by other movies**
+  - Paprika
+  - Inception
+- **Art house sleaze**
+  - The Laughing Woman
+  - Salon Kitty
+- **Musicians in a prominent acting role**
+  - Lisztomania
+  - Basquiat
+- **J Horror**
+  - Tetsuo: The Iron Man
+  - Ring
+- **Alejandro Jodorowsky**
+  - The Holy Mountain
+  - El Topo
+- **The Three Colours Trilogy**
+  - Three Colours: Blue
+  - Three Colours: White
+- **Vampires, but not the one with Gary Oldman, or the one with Brad Pitt, or Hammer Horror, or the Swedish one**
+  - What We Do in the Shadows
+  - Shadow of the Vampire
+- **Edinburgh in film**
+  - Filth
+  - Cloud Atlas
+- **Melt movies**
+  - Body Melt
+  - Street Trash
+- **David Cronenberg**
+  - eXistenZ
+  - Videodrome
+- **BFI Directors’ 100 Greatest Films of All Time**
+  - Tokyo Story
+- **Akira Kurosawa**
+  - Yojimbo
+  - Dreams
+- **Music documentaries**
+  - 20,000 Days on Earth
+  - The Great Hip Hop Hoax
+- **The Coen Brothers**
+  - The Big Lebowski
+  - Miller’s Crossing
+- **Architecture**
+  - Playtime
+  - Columbus
+- **Swedish cinema**
+  - Persona
+  - Together
+- **Godzilla**
+  - Godzilla Minus One
+  - Godzilla
+- **Films from the year of your birth**
+  - Annie Hall
+  - Murder by Death
+- **Utter debauchery**
+  - Salò, or the 120 Days of Sodom
+  - Urotsukidōji: Legend of the Overfiend
+- **David Lynch**
+  - The Elephant Man
+  - Twin Peaks: Fire Walk with Me
+- **Christmas**
+  - Tokyo Godfathers
+  - Violent Night
+- **Car chases**
+  - Death Race 2000
+  - Grand Theft Auto
+- **Blaxploitation**
+  - Blacula
+  - Coonskin
+- **French new wave**
+  - Bande a part
+  - Alphaville
+- **Wim Wenders**
+  - Paris, Texas
+  - Perfect Days
+- **Silent movies**
+  - Hundreds of Beavers
+  - The General
+  - Sherlock Jr.
+- **Dario Argento**
+  - Suspiria
+  - Phenomena
+- **Unthemed films**
+  - Stalker
+  - THX 1138
+  - Flash Gordon
+  - The Thing
+  - The Lair of the White Worm
+  - Eraserhead
+  - Mad God
+  - Down by Law
+  - Re-Animator
+  - Being Frank: The Chris Sievey Story
+  - The Lighthouse
+  - Enys Men
+  - The Return of the Living Dead
+  - Danger: Diabolik
+  - Plan 9 from Outer Space
+  - Nausicaa of the Valley of the Wind
+  - The Abominable Dr. Phibes
+  - Critters
+  - Pinocchio 964
+  - The Secret Adventures of Tom Thumb
 
 ## The brief
 
