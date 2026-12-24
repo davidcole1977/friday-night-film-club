@@ -368,6 +368,31 @@
     "date": "2026-08-14",
     "films": [
       {
+        "title": "Berberian Sound Studio",
+        "year": 2012,
+        "country": "UK",
+        "minutes": 92,
+        "chosenBy": "David Cole",
+        "colour": "#c9935f",
+        "credits": {
+          "directors": ["Peter Strickland"],
+          "actors": ["Toby Jones", "Cosimo Fusco", "Antonio Mancino", "Fatma Mohamed", "Tonia Sotiropoulou"],
+          "writers": ["Peter Strickland"],
+          "cinematographers": ["Nic Knowland"],
+          "editors": ["Chris Dickens"],
+          "composers": ["Broadcast"]
+        },
+        "mainStill": { "file": "berberian-sound-studio-9.jpg" },
+        "additionalStills": [
+          { "file": "berberian-sound-studio-7.jpg", "focus": "40% 50%" },
+          { "file": "berberian-sound-studio-6.jpg" },
+          { "file": "berberian-sound-studio-11.jpg", "focus": "50% 20%" },
+          { "file": "berberian-sound-studio-8.jpg" },
+          { "file": "berberian-sound-studio-10.webp" },
+          { "file": "berberian-sound-studio-5.jpg" }
+        ]
+      },
+      {
         "title": "Child of Peach",
         "year": 1987,
         "country": "Taiwan",
@@ -384,28 +409,6 @@
           { "file": "child-of-peach-7.jpg", "focus": "50% 80%" },
           { "file": "child-of-peach-5.jpg" },
           { "file": "child-of-peach-3.jpg", "focus": "100% 50%" }
-        ]
-      },
-      {
-        "title": "Berberian Sound Studio",
-        "year": 2012,
-        "country": "UK",
-        "minutes": 92,
-        "chosenBy": "David Cole",
-        "colour": "#c9935f",
-        "credits": {
-          "directors": ["Peter Strickland"],
-          "actors": ["Toby Jones", "Cosimo Fusco", "Antonio Mancino", "Fatma Mohamed", "Tonia Sotiropoulou"],
-          "writers": ["Peter Strickland"],
-          "cinematographers": ["Nic Knowland"],
-          "editors": ["Chris Dickens"],
-          "composers": ["Broadcast"]
-        },
-        "mainStill": { "file": "berberian-sound-studio-1.jpg" },
-        "additionalStills": [
-          { "file": "berberian-sound-studio-3.jpg" },
-          { "file": "berberian-sound-studio-4.jpg" },
-          { "file": "berberian-sound-studio-2.jpg" }
         ]
       }
     ]
