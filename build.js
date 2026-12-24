@@ -11,20 +11,19 @@ const SITE_URL = 'https://davidcole1977.github.io/friday-night-film-club/';
 const here = import.meta.dirname;
 const dist = join(here, 'dist');
 
-// How a film's stills are laid out, by how many there are. Agreed one at a time
-// using mockups-poster/image-grids.html.
+// How a film's stills are laid out, by how many are shown. Most numbers have an A
+// and a B layout, designed in mockups-poster/image-grids.html.
 const LAYOUTS = {
-  1: ['full'],
-  2: ['full', 'full'],
-  3: ['full', 'two-three'],
-  4: ['full', 'two-three', 'full'],
-  5: ['full', 'two-three', 'three-two'],
-  6: ['full', 'two-three', 'three-two', 'full'],
-  7: ['full', 'two-three', 'three-two', 'full', 'full'],
-  8: ['full', 'two-three', 'three-two', 'full', 'two-three'],
-  9: ['full', 'two-three', 'three-two', 'full', 'two-three', 'full'],
-  10: ['full', 'two-three', 'three-two', 'full', 'two-three', 'three-two'],
+  1: [['full']],
+  2: [['full', 'full']],
+  3: [['full', 'two-three'], ['three-two', 'full']],
+  4: [['three-two', 'full', 'full'], ['full', 'full', 'two-three']],
+  5: [['full', 'two-three', 'three-two'], ['two-three', 'three-two', 'full']],
+  6: [['three-two', 'two-three', 'three-two'], ['two-three', 'three-two', 'two-three']],
+  7: [['two-three', 'three-two', 'two-three', 'full'], ['full', 'three-two', 'two-three', 'three-two']],
+  8: [['three-two', 'two-three', 'three-two', 'two-three']],
 };
+// A film can list more stills than this, as spares. They are left off the site.
 const MAX_STILLS = Math.max(...Object.keys(LAYOUTS));
 
 function arrangeRows(stills, layouts) {
@@ -33,6 +32,19 @@ function arrangeRows(stills, layouts) {
     layout,
     stills: stills.slice(next, next += layout === 'full' ? 1 : 2),
   }));
+}
+
+// Films use layout A. When several on the same night show the same number of stills,
+// they take turns: A, B, A.
+function arrangeFilms(films) {
+  const used = {};
+  return films.map(film => {
+    const stills = film.stills.slice(0, MAX_STILLS);
+    const layouts = LAYOUTS[stills.length];
+    const turn = used[stills.length] ?? 0;
+    used[stills.length] = turn + 1;
+    return { ...film, stills, rows: arrangeRows(stills, layouts[turn % layouts.length]) };
+  });
 }
 
 // On the index, a night has one still per film: in pairs, with any odd one out at
@@ -77,7 +89,6 @@ function findProblems(nights) {
         checkFilm(label && isNames(people) && people.length, 'a custom credit needs a label and a list of people');
       }
       checkFilm(film.stills?.length, 'there are no stills');
-      checkFilm(!(film.stills?.length > MAX_STILLS), `there are ${film.stills?.length} stills, but the most is ${MAX_STILLS}`);
       for (const { file } of film.stills ?? []) {
         checkFilm(file && existsSync(join(here, 'images', file)), `images/${file} doesn't exist`);
       }
@@ -108,7 +119,7 @@ const nights = sorted
     filmTitles: listParts(night.films.map(film => film.title)).join(' '),
     still: night.films[0].stills[0], // For link previews.
     rows: arrangeRows(night.films.map(film => film.stills[0]), indexLayouts(night.films.length)),
-    films: night.films.map(film => ({ ...film, rows: arrangeRows(film.stills, LAYOUTS[film.stills.length]) })),
+    films: arrangeFilms(night.films),
   }));
 
 const imageUrl = night => `${SITE_URL}images/${night.still.file}`;

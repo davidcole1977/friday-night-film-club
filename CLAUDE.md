@@ -14,8 +14,7 @@ Take an item off once the owner says it's done. Ask for the details before start
 
 - Sort out the index page header. The strapline might go there.
 - Sort out the footer. The real site has none, as the owner removed it. The mockups still have the old one.
-- Put the new image grids on the site. They are agreed, but only in the mockup so far. See "Layout by number of images".
-- Update the images for all the films.
+- Update the images for all the films, and their order. Most were ordered for the old image grids.
 
 ## The brief
 
@@ -43,7 +42,7 @@ After a push, check that the new pages load on the live site, as publishing can 
 - Pages are generated before publishing, not in the browser, so that shared links show the right preview. Test previews on the live site, as they need its full address (`SITE_URL` in `build.js`). They haven't been tested in WhatsApp, and the owner says they aren't a priority. If one looks wrong, suspect a WebP image or the centre crop.
 - Anything that can be worked out isn't stored: short dates, plurals, "Previous theme", the list of film titles, the index images (the first still of each film), the link preview image (the first still of the first film).
 - Standard credits have fixed keys, and the templates supply their wording. Custom credits appear exactly as written, straight after the screenplay.
-- Image layout isn't in the data. It depends only on how many stills a film has (`LAYOUTS` in `build.js`).
+- Image layout isn't in the data. It depends on how many stills a film shows, and on whether an earlier film on the same night shows the same number (`LAYOUTS` and `arrangeFilms` in `build.js`).
 - Stills count as decoration, so their `alt` is empty and the data has no descriptions. The owner decided this knowingly.
 - Use the `html` tag in templates: it makes values safe, joins lists and skips empty values.
 
@@ -113,8 +112,8 @@ The templates already do this; keep it if you change them.
 ## Images
 
 - Use film stills. No posters as a rule; a few publicity shots have been accepted because they look good.
-- Up to 8 per film. The owner found the grid simply too tall with 9 or more. A little cropping is fine.
-- Three films still have more, from before this limit: The Breakfast Club (10), On the Waterfront (9) and Tron (9). Ask the owner which stills to drop. Then remove 9 and 10 from `LAYOUTS` in `build.js`, which sets the limit the build enforces, and delete this line.
+- The site shows up to 8 per film, and this is a hard limit. The owner found the grid simply too tall with 9 or more. A little cropping is fine.
+- A film can list more than 8 in `nights.json`. The build shows the first 8 and leaves the rest off the site. The owner wants these kept as spares, to reorder or swap in later, so don't remove them.
 - Every screen downloads the original file. The owner has chosen not to make smaller versions yet.
 - On the index, only the first night's stills load straight away. The rest load as they are about to be scrolled into view. Night pages load everything at once.
 
@@ -130,7 +129,7 @@ The build decides the rows, so only the order of the stills can be chosen. These
 
 ### Layout by number of images
 
-Agreed on 24 December 2026, in `mockups-poster/image-grids.html`. **Not on the site yet:** `LAYOUTS` in `build.js` still has the old grids, one per number, which always start with a full-width image. The owner has dropped that rule. Don't change the site until the owner says so.
+Agreed on 24 December 2026, using `mockups-poster/image-grids.html`, and set in `LAYOUTS` in `build.js`. The old rule that every film starts with a full-width image has gone.
 
 | Images | A | B |
 |---|---|---|
@@ -152,7 +151,7 @@ Agreed on 24 December 2026, in `mockups-poster/image-grids.html`. **Not on the s
 ### Adding stills
 
 1. Copy them to `images/` as `film-title-1.jpg`, `film-title-2.jpg` and so on. Convert AVIF to JPEG (`sips` can do this).
-2. List them in `nights.json` in display order, using the row rules to decide which land in the big slots. A film's first still also appears on the index, and the first film's is the link preview image.
+2. List them in `nights.json` in display order, with any spares after the first 8, using the row rules to decide which land in the big slots. A film's first still also appears on the index, and the first film's is the link preview image.
 3. Set `focus` (an `object-position` value) where the default centre crop cuts off a head or something important.
 4. Choose the title colour.
 5. Check phone, tablet and desktop widths. Reordering stills changes their slots, so check the crops again.
