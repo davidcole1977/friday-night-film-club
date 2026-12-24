@@ -16,6 +16,7 @@ Take an item off once the owner says it's done. Ask for the details before start
 - Sort out the footer. The real site has none, as the owner removed it. The mockups still have the old one.
 - Update the images for all the films, and their order. Most were ordered for the old image grids.
 - Create the Film Night Editor UI.
+- Create an "add film night" skill.
 
 ## The brief
 
