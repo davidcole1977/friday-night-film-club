@@ -1,6 +1,6 @@
 ---
 name: add-film-night
-description: Add one or more new film nights (theme, films, credits and photos) to the Friday Night Film Club site, check them and publish them. Use when the owner wants to add, create or publish a film night. Its photo steps also apply when adding or changing stills for a film already on the site.
+description: Add one or more new film nights (theme, films, credits and photos) to the Friday Night Film Club site, check them and publish them. Use when the owner wants to add, create or publish a film night. To change the photos of a film already on the site, use update-film-photos instead.
 argument-hint: "[theme, who chose it, date, films and who chose each]"
 ---
 
