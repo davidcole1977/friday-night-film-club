@@ -162,12 +162,12 @@ Ask "Are there any more film nights to add?", with these buttons:
 
 1. Fetch, and bring the branch up to date if `main` has moved on. Build once more.
 2. Merge into `main` and push, which publishes the site.
-3. Don't wait a fixed time. Start checking the live site straight after the push, every 5 seconds, and carry on as soon as the new page is there. With several nights, check for the last one added, as they are all published together:
+3. Straight after the push, run this with the `id` of every new night, and a timeout of 600 seconds:
 
    ```bash
-   for i in {1..60}; do curl -sfo /dev/null "https://davidcole1977.github.io/friday-night-film-club/<id>/?$RANDOM" && echo "Live" && break; sleep 5; done
+   /usr/local/bin/node .claude/skills/add-film-night/check-live.js <id> <id> ...
    ```
 
-   This gives up after 5 to 6 minutes, so run it with a timeout of 400 seconds, as the default is shorter. Once the page is live, check that every new night's page and all its photos load, and that the index lists it.
-4. If the page hasn't appeared by then, publishing may have failed on GitHub's side. Tell the owner how to re-run it, as described in `CLAUDE.md`. Don't say it's live until you have seen it.
+   It checks every 5 seconds and finishes as soon as the index and the new pages match the build, then checks that their photos load. It also stops as soon as GitHub's publishing run fails, or after about 5 minutes. Don't add any other wait.
+4. If publishing failed, give the owner the link to the failed run and ask them to click "Re-run jobs", then re-run all jobs. Once they say they have, run the check again. Don't say it's live until the check passes.
 5. Send the owner a link to each new night. Offer to delete the branch, locally and on GitHub if it was pushed.
