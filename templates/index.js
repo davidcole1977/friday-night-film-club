@@ -10,7 +10,7 @@ export default ({ nights, ...page }) => base({
   head: html`
 <script src="${page.root}title-colour.js"></script>`,
   top: html`<header class="masthead col">
-<ul class="cast"><li><small>David</small>Cole</li><li><small>Scott</small>Campbell</li><li><small>Every</small>2nd Friday</li></ul>
+<ul class="cast"><li><small>Challenging</small>Cinema</li><li><small>Cult</small>Classics</li><li><small>Art</small>House</li><li><small>Slightly</small>Dodgy</li></ul>
 </header>`,
   main: html`<div class="theme col">
 <div class="fit-box"><h1 class="fit">Friday Night Film Club</h1></div>
