@@ -17,9 +17,9 @@ export default ({ nights, ...page }) => base({
 <p class="strapline" data-lines="5 5 5">Two friends watch the films they don’t quite get around to seeing on their own</p>
 </div>
 <ul class="col">
-${nights.map((night, i) => html`<li class="night">
+${nights.map((night, i) => html`<li class="night"${night.colour && html` style="--c:${night.colour}"`}>
 ${rows(night.rows, page.root, { href: `${night.id}/`, lazy: i > 0 })}
-${night.theme && night.filmTitles} <b><a href="${night.id}/">${night.name}</a></b>
+${night.theme && html`<a href="${night.id}/">${night.filmTitles}</a>`} <b><a href="${night.id}/">${night.name}</a></b>
 </li>
 `)}</ul>`,
 });

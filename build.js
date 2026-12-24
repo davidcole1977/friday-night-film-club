@@ -133,6 +133,7 @@ const nights = sorted
     shortDate: night.date?.slice(2).split('-').reverse().join('.'),
     filmTitles: listParts(night.films.map(film => film.title)).join(' '),
     still: night.films[0].mainStill, // For link previews.
+    colour: night.films.find(film => film.colour)?.colour, // For the title in links to the night, on hover.
     rows: arrangeRows(night.films.map(film => film.mainStill), indexLayouts(night.films.length)),
     films: arrangeFilms(night.films),
   }));

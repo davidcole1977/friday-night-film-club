@@ -59,5 +59,5 @@ export default ({ night, previous, ...page }) => base({
 ${night.date && html`<p class="date"><time datetime="${night.date}">${night.shortDate}</time></p>`}
 </div>
 `}${night.films.map((item, i) => band(film(item, page.root, night.theme ? 'h2' : 'h1'), i))}`,
-  previous: previous && html`<nav class="col"><p class="night">Previous ${previous.theme ? 'theme' : 'film'} <b><a href="${page.root}${previous.id}/">${previous.name}</a></b></p></nav>`,
+  previous: previous && html`<nav class="col"><p class="night"${previous.colour && html` style="--c:${previous.colour}"`}><a href="${page.root}${previous.id}/">Previous ${previous.theme ? 'theme' : 'film'}</a> <b><a href="${page.root}${previous.id}/">${previous.name}</a></b></p></nav>`,
 });

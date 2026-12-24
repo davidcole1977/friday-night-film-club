@@ -84,10 +84,15 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
 .bill i { display: inline-block; font: 400 var(--label)/1 "Helvetica Neue", Helvetica, "Inter Tight", Arial, sans-serif; letter-spacing: .01em; word-spacing: 0; text-align: right; }
 .film .bill i { margin-right: calc(var(--credit-gap) / 2); } /* half the gap between names */
 /* Links to a night: the previous one at the foot of each page, and every one,
-   with a still from each film, on the index. The text and each still are separate
-   links, so the blank space around them can't be clicked. */
+   with a still from each film, on the index. The two lines of text and each still
+   are separate links, so the blank space around them can't be clicked. */
 .night { text-align: center; font-size: var(--text); text-transform: uppercase; }
 .night .stills { margin-bottom: var(--title-gap); }
+/* Hovering any one of a night's links fades its title to the colour of the first film that
+   has one, or to pure white if they are all black and white. Nothing else changes. */
+.night a { transition: color .25s ease-out; }
+.night:has(a:hover) a { color: inherit; }
+.night:has(a:hover) b a { color: var(--c, #fff); }
 .night b { display: block; max-width: 11em; /* in em, so titles break the same way as the type shrinks */ margin: 20px auto 0; font: 400 clamp(32px, 7.5vw, 96px)/.94 Anton, Impact, sans-serif; text-wrap: balance; }
 @media (max-width: 760px) {
   .col { width: calc(100% - 32px); }

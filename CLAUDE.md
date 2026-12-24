@@ -157,6 +157,14 @@ When a branch is merged, delete it.
 
 After a push, check that the new pages load on the live site, as publishing can fail on GitHub's side even when the build works. If so, the owner can re-run it: on the repository's Actions page, open the failed run by clicking its title, then "Re-run jobs". Claude can't, as the `gh` tool isn't installed.
 
+### Parked: hover effects
+
+The branch `link-film-titles` is kept in case the owner wants to come back to it. Don't delete or merge it unless asked.
+
+- On the index, each night is one big link, and hovering it dims the rest of the page to 20%. The title changes colour as it does on the site now.
+- The owner parked it because the page keeps dimming as you scroll, which makes the other films hard to see. Any new version needs to avoid that.
+- The branch also has two mockups of the index, in `mockups-poster/index-hover/`, and its `CLAUDE.md` lists what else was tried.
+
 ### Decisions about the build
 
 - Node only, with no packages. In Claude's shell, Node may not be on the path: use `/usr/local/bin/node`.
@@ -213,8 +221,8 @@ The Tumblr export is in `~/Downloads/e4e0edfb85c4a39141caa810454cd19a4491c9f1a16
 - The index title has a random colour on each load, never the same twice in a row. The strapline is always `--fg`, as the owner preferred the contrast to having it match the title. The eight colours are in `site/title-colour.js`, and the owner chose them for contrast. Purple and blue are brighter than in the films, from when the thin strapline shared the colour. There is no red, as the owner found it too close to the orange. The theme names stay `--fg`.
 - "Bande a part" and "Nausicaa" are spelt without their accents on purpose: in the big title, the accent on the "À" ran into the "Selected by" line. The owner chose this over adding space above accented titles.
 - The index shows no dates, though they still set its order. Night pages do show them.
-- On the index, the theme title and each still link to the night, as separate links. The film names are plain text, and so is "Previous theme" on the night pages, where only the title below it links. The blank space around them must not be clickable.
-- Links dim to `--dim` on hover. No underlines: they cut through large titles that run over two lines.
+- On the index, the film names, the theme title and each still link to the night, as separate links. On the night pages, "Previous theme" and the title below it are separate links too. The blank space around them must not be clickable.
+- Links dim to `--dim` on hover, except the links to a night. Hovering any of those, on the index or at the foot of a night page, fades the big title to the colour of the night's first film, skipping any in black and white, or to pure white if they all are. Nothing else changes: the owner tried several kinds of dimming with it and found them too much. No underlines: they cut through large titles that run over two lines.
 - On the index, a two-film night's stills stack at full width up to 760px, and sit side by side from 761px. A night with three films keeps the same layout at every width: two side by side, then one at full width. The owner didn't like three stacked. The CSS does this for any night with more than two films, but there are none with four or more yet, so check with the owner when one comes up. Night pages keep their pairs at every width.
 
 ### Title colours
