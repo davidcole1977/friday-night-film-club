@@ -13,7 +13,7 @@ ul { list-style: none; }
 .row { gap: var(--gap); }
 .stills img { width: 100%; object-fit: cover; object-position: var(--focus, 50% 50%); }
 
-:root { --gap: 8px; --space: clamp(128px, 22vw, 220px); /* between every section, and below the last */ --edge: 32px; /* page top */ --bg: #0e0c0c; --bg-light: #211d1d; /* behind every second film */ --fg: #ece8de; --dim: #aaa49a; }
+:root { --gap: 8px; --space: clamp(128px, 22vw, 220px); /* between every section, and below the last */ --edge: 32px; /* top of night pages */ --bg: #0e0c0c; --bg-light: #211d1d; /* behind every second film */ --fg: #ece8de; --dim: #aaa49a; }
 /* The gap between photos and the text below them, between a film title and its
    credits, and between the parts at the top of the index. Set only here, for every page. */
 :root { --title-gap: 48px; }
@@ -57,7 +57,8 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
 .masthead + main .theme, .strapline .fit:first-child, .masthead + main .night:first-child { margin-top: var(--title-gap); }
 /* The top of each page: the header on the index, and the link back to it on the
    others. On night pages, the section space below is the theme's own. */
-.masthead, .back { padding-top: var(--edge); }
+.back { padding-top: var(--edge); }
+.masthead { padding-top: var(--title-gap); } /* the same as below it */
 /* The header keeps its larger text for one breakpoint longer than the film details
    do, as its four items are short. */
 .masthead { --text: 24px; --label: 15px; }
