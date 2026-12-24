@@ -1884,6 +1884,60 @@
     ]
   },
   {
+    "id": "dario-argento",
+    "theme": "Dario Argento",
+    "chosenBy": "Scott Campbell",
+    "date": null,
+    "films": [
+      {
+        "title": "Suspiria",
+        "year": 1977,
+        "country": "Italy",
+        "minutes": 99,
+        "chosenBy": "Scott Campbell",
+        "colour": "#e9023c",
+        "credits": {
+          "directors": ["Dario Argento"],
+          "actors": ["Jessica Harper", "Stefania Casini", "Flavio Bucci", "Miguel Bosé", "Barbara Magnolfi", "Susanna Javicoli", "Eva Axén", "Alida Valli", "Joan Bennett"],
+          "writers": ["Dario Argento", "Daria Nicolodi"],
+          "cinematographers": ["Luciano Tovoli"],
+          "editors": ["Franco Fraticelli"],
+          "composers": ["Goblin", "Dario Argento"]
+        },
+        "stills": [
+          { "file": "suspiria-1.jpg" },
+          { "file": "suspiria-2.jpg", "focus": "65% 50%" },
+          { "file": "suspiria-4.jpg", "focus": "80% 50%" },
+          { "file": "suspiria-3.jpg" }
+        ]
+      },
+      {
+        "title": "Phenomena",
+        "year": 1985,
+        "country": "Italy",
+        "minutes": 116,
+        "chosenBy": "David Cole",
+        "colour": "#8ab0c4",
+        "credits": {
+          "directors": ["Dario Argento"],
+          "actors": ["Jennifer Connelly", "Daria Nicolodi", "Dalila Di Lazzaro", "Patrick Bauchau", "Donald Pleasence"],
+          "writers": ["Dario Argento", "Franco Ferrini"],
+          "cinematographers": ["Romano Albani"],
+          "editors": ["Franco Fraticelli"],
+          "composers": ["Goblin"]
+        },
+        "stills": [
+          { "file": "phenomena-1.jpg" },
+          { "file": "phenomena-2.jpg" },
+          { "file": "phenomena-3.webp" },
+          { "file": "phenomena-4.webp" },
+          { "file": "phenomena-5.jpg" },
+          { "file": "phenomena-6.jpg" }
+        ]
+      }
+    ]
+  },
+  {
     "id": "stalker",
     "theme": null,
     "chosenBy": null,
@@ -2414,36 +2468,6 @@
           { "file": "the-abominable-dr-phibes-2.jpg" },
           { "file": "the-abominable-dr-phibes-1.jpg" },
           { "file": "the-abominable-dr-phibes-3.jpg" }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "suspiria",
-    "theme": null,
-    "chosenBy": null,
-    "date": null,
-    "films": [
-      {
-        "title": "Suspiria",
-        "year": 1977,
-        "country": "Italy",
-        "minutes": 99,
-        "chosenBy": "Scott Campbell",
-        "colour": "#e9023c",
-        "credits": {
-          "directors": ["Dario Argento"],
-          "actors": ["Jessica Harper", "Stefania Casini", "Flavio Bucci", "Miguel Bosé", "Barbara Magnolfi", "Susanna Javicoli", "Eva Axén", "Alida Valli", "Joan Bennett"],
-          "writers": ["Dario Argento", "Daria Nicolodi"],
-          "cinematographers": ["Luciano Tovoli"],
-          "editors": ["Franco Fraticelli"],
-          "composers": ["Goblin", "Dario Argento"]
-        },
-        "stills": [
-          { "file": "suspiria-1.jpg" },
-          { "file": "suspiria-2.jpg", "focus": "65% 50%" },
-          { "file": "suspiria-4.jpg", "focus": "80% 50%" },
-          { "file": "suspiria-3.jpg" }
         ]
       }
     ]
