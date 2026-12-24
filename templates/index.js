@@ -14,7 +14,6 @@ export default ({ nights, ...page }) => base({
 ${nights.map((night, i) => html`<li class="night">
 ${rows(night.rows, page.root, { href: `${night.id}/`, lazy: i > 0 })}
 ${night.theme && night.filmTitles} <b><a href="${night.id}/">${night.name}</a></b>
-${night.date && html`<p class="date"><time datetime="${night.date}">${night.shortDate}</time></p>`}
 </li>
 `)}</ul>`,
 });

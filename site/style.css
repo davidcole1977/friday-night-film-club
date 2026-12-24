@@ -71,9 +71,6 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
 .night { text-align: center; font-size: var(--text); text-transform: uppercase; }
 .night .stills { margin-bottom: var(--title-gap); }
 .night b { display: block; max-width: 11em; /* in em, so titles break the same way as the type shrinks */ margin: 20px auto 0; font: 400 clamp(32px, 7.5vw, 96px)/.94 Anton, Impact, sans-serif; text-wrap: balance; }
-/* Dates on the index have fixed sizes. On night pages they scale with the screen. */
-.night .date { font-size: 44px; margin-top: var(--title-gap); }
-@media (min-width: 1200px) { .night .date { font-size: 60px; } }
 @media (max-width: 760px) {
   .col { width: calc(100% - 32px); }
   .cast { font-size: 14px; gap: 8px; }
@@ -83,7 +80,6 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
   .film .cast { padding-bottom: 16px; }
   .film .fit-box { margin-top: 16px; }
   .night b { margin-top: 12px; line-height: 1; }
-  .night .date { font-size: 30px; }
   /* A pair of stills on the index stacks, each at full width. Nights with more
      than two films have several rows, and keep the same layout as on large screens. */
   .night .row:only-child { grid-template-columns: 1fr; }
