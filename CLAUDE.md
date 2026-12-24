@@ -14,8 +14,8 @@ Take an item off once the owner says it's done. Ask for the details before start
 
 - Sort out the index page header. The strapline might go there.
 - Sort out the footer. The real site has none, as the owner removed it. The mockups still have the old one.
-- Choose the layouts for the image grids, one for each number of images, and decide whether to drop 10. The options are in `mockups-poster/image-grids.html`.
-- Update the images for all the films, once the grids are settled.
+- Put the new image grids on the site. They are agreed, but only in the mockup so far. See "Layout by number of images".
+- Update the images for all the films.
 
 ## The brief
 
@@ -113,7 +113,8 @@ The templates already do this; keep it if you change them.
 ## Images
 
 - Use film stills. No posters as a rule; a few publicity shots have been accepted because they look good.
-- Up to 10 per film. A little cropping is fine.
+- Up to 8 per film. The owner found the grid simply too tall with 9 or more. A little cropping is fine.
+- Three films still have more, from before this limit: The Breakfast Club (10), On the Waterfront (9) and Tron (9). Ask the owner which stills to drop. Then remove 9 and 10 from `LAYOUTS` in `build.js`, which sets the limit the build enforces, and delete this line.
 - Every screen downloads the original file. The owner has chosen not to make smaller versions yet.
 - On the index, only the first night's stills load straight away. The rest load as they are about to be scrolled into view. Night pages load everything at once.
 
@@ -129,19 +130,24 @@ The build decides the rows, so only the order of the stills can be chosen. These
 
 ### Layout by number of images
 
-Agreed one number at a time, using `mockups-poster/image-grids.html`, and set in `LAYOUTS` in `build.js`.
+Agreed on 24 December 2026, in `mockups-poster/image-grids.html`. **Not on the site yet:** `LAYOUTS` in `build.js` still has the old grids, one per number, which always start with a full-width image. The owner has dropped that rule. Don't change the site until the owner says so.
 
-- **Always start with a full-width image.** This is a hard rule.
-- **1 image:** full width.
-- **2 images:** both full width, stacked.
-- **3 images:** full width, then 2/5 + 3/5. Chosen over 50-50, and over 1/3 + 2/3, whose square slot crops too much for most stills.
-- **4 images:** full width, 2/5 + 3/5, full width.
-- **5 images:** full width, 2/5 + 3/5, 3/5 + 2/5.
-- **6 images:** full width, 2/5 + 3/5, 3/5 + 2/5, full width.
-- **7 images:** full width, 2/5 + 3/5, 3/5 + 2/5, full width, full width. Chosen over three rows of pairs in a row, and over alternating full width and pairs. End on two contrasting stills, such as a group shot then a close-up.
-- **8 images:** full width, 2/5 + 3/5, 3/5 + 2/5, full width, 2/5 + 3/5.
-- **9 images:** full width, 2/5 + 3/5, 3/5 + 2/5, full width, 2/5 + 3/5, full width. The longest of all, so prefer 8 or 10.
-- **10 images:** full width, 2/5 + 3/5, 3/5 + 2/5, full width, 2/5 + 3/5, 3/5 + 2/5. This is the most a film can have.
+| Images | A | B |
+|---|---|---|
+| 1 | Full | – |
+| 2 | Full, full | – |
+| 3 | Full, 2/5 + 3/5 | 3/5 + 2/5, full |
+| 4 | 3/5 + 2/5, full, full | Full, full, 2/5 + 3/5 |
+| 5 | Full, 2/5 + 3/5, 3/5 + 2/5 | 2/5 + 3/5, 3/5 + 2/5, full |
+| 6 | 3/5 + 2/5, 2/5 + 3/5, 3/5 + 2/5 | 2/5 + 3/5, 3/5 + 2/5, 2/5 + 3/5 |
+| 7 | 2/5 + 3/5, 3/5 + 2/5, 2/5 + 3/5, full | Full, 3/5 + 2/5, 2/5 + 3/5, 3/5 + 2/5 |
+| 8 | 3/5 + 2/5, 2/5 + 3/5, 3/5 + 2/5, 2/5 + 3/5 | – |
+
+- Films use A. When films on the same night have the same number of images, they take turns: A, B, A.
+- The aim is variety: a fairly even mix across the site of grids that start or end with a large image, and of first pairs that start narrow (2/5) or wide (3/5).
+- The narrow and wide pairs should keep alternating down the whole page, from one film's grid into the next. This is why 5B starts narrow like 5A, and why 8 needs no B. Don't "correct" them.
+- **Encourage the owner to mix films with odd and even numbers of images on a night.** They asked for this. When stills are being chosen, suggest a number that keeps the pairs alternating. An odd number with an even one does, in either order, unless 5 comes before 4, 6 or 8, or 8 comes before 3, 5 or 7. The same number also works, using A and B.
+- A film's first still also goes on the index, and the first film's is the link preview image, so it must be a strong one even when it lands in a small slot.
 
 ### Adding stills
 
