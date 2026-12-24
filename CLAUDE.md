@@ -13,7 +13,7 @@ Remind the owner of their to-do list, below, briefly, then get on with whatever 
 Take an item off once the owner says it's done. Ask for the details before starting one, as they haven't been settled.
 
 - Sort out the index page header. The strapline might go there.
-- Check all the photos.
+- Update the images for all the films, once the grids are settled.
 
 ## The brief
 
