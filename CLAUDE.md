@@ -12,7 +12,6 @@ Remind the owner of their to-do list, below, briefly, then get on with whatever 
 
 Take an item off once the owner says it's done. Ask for the details before starting one, as they haven't been settled.
 
-- Find a place for the strapline on the index: maybe below the big "Friday Night Film Club" title, or maybe in the footer.
 - Sort out the footer. The real site has none, as the owner removed it. The mockups still have the old one.
 - Update the images for the films listed below, and their order. Most were ordered for the old image grids.
 - Create the Film Night Editor UI.
