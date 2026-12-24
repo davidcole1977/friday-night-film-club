@@ -267,6 +267,8 @@ The build decides the rows and where the main still goes, so only the order of t
 
 Agreed on 24 December 2026, using `mockups-poster/image-grids.html`, and set in `LAYOUTS` in `build.js`. The old rule that every film starts with a full-width image has gone.
 
+The mockup also has six variations of 6A, A1 to A6, each with two full-width images. They are only ideas, not used on the site, and the owner finds them tall.
+
 | Images | A | B |
 |---|---|---|
 | 1 | Full | – |
