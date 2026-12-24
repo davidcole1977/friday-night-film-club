@@ -55,6 +55,10 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
 /* The top of each page: the header on the index, and the link back to it on the
    others. The section space below is the theme's own. */
 .masthead, .back { padding-top: var(--edge); }
+/* The header keeps its larger text for one breakpoint longer than the film details
+   do, as its three items are short. */
+.masthead { --text: 24px; --label: 15px; }
+.masthead .cast { font-size: var(--text); }
 .back a { display: block; width: fit-content; position: relative; text-transform: uppercase; font-size: var(--back); line-height: 1; }
 .back a::after { content: ""; position: absolute; inset: -16px; } /* a bigger tap area */
 .over { text-align: center; text-transform: uppercase; font-size: var(--text); }
@@ -85,6 +89,7 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
 @media (max-width: 760px) {
   .col { width: calc(100% - 32px); }
   .cast { font-size: 14px; gap: 8px; }
+  .masthead { --text: 19px; --label: 12px; }
   .fit + .fit { margin-top: 8px; }
   .strapline { margin-top: 16px; }
   .over { font-size: 15px; }
@@ -97,8 +102,8 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
   .night .row:only-child { grid-template-columns: 1fr; }
   .bill { font-size: 32px; line-height: 1.32; letter-spacing: .04em; }
 }
-/* Four film details are too tight on phones, so length drops out. So does the
-   frequency in the index header, which leaves just the two curators. */
+/* Four film details are too tight on phones, so length drops out. */
 @media (max-width: 520px) {
-  .film .length, .masthead .frequency { display: none; }
+  .film .length { display: none; }
+  .masthead { --text: 14px; }
 }

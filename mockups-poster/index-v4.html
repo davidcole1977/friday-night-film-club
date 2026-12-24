@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friday Night Film Club</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;700&family=Anton&family=Six+Caps&display=swap">
+<style>
+/* The real site's style.css, copied in because the mockups' own is older. The
+   changes are that all three header items show on phones, and the header's text sizes,
+   at the end. */
+/* Reset and base type */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+img, svg { display: block; }
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--dim); }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+ul { list-style: none; }
+.sans { font-family: "Helvetica Neue", Helvetica, "Inter Tight", Arial, sans-serif; }
+
+.stills { display: grid; gap: var(--gap); }
+.row { gap: var(--gap); }
+.stills img { width: 100%; object-fit: cover; object-position: var(--focus, 50% 50%); }
+
+:root { --gap: 8px; --space: clamp(128px, 22vw, 220px); /* between every section, and below the last */ --edge: 32px; /* page top */ --bg: #0e0c0c; --bg-light: #211d1d; /* behind every second film */ --fg: #ece8de; --dim: #aaa49a; }
+/* The gap between photos and the text below them, and between a film title and
+   its credits. Set only here, for every film on every page. */
+:root { --title-gap: 48px; }
+@media (max-width: 760px) { :root { --title-gap: 32px; } }
+/* Supporting text: --text for film details and the line above a title,
+   --label for the small labels, --back for the link back to the index. On large screens they join a 1.6 scale with
+   the biggest fixed sizes: 15 label, 24 text, 60 date, 96 previous theme. */
+:root { --text: 19px; --label: 12px; --back: 15px; --credit-gap: 16px; /* between names in the credits */ }
+@media (min-width: 1200px) { :root { --text: 24px; --label: 15px; --back: 19px; --credit-gap: 20px; } }
+body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.3; }
+.col { width: min(1240px, 100% - 64px); margin-inline: auto; }
+.cast { display: flex; justify-content: space-between; align-items: center; gap: 10px 20px; text-align: center; text-transform: uppercase; font-weight: 700; font-size: var(--text); line-height: 1; letter-spacing: -.01em; text-wrap: balance; }
+.cast small { display: block; font-size: var(--label); font-weight: 400; margin-bottom: 2px; letter-spacing: .01em; }
+/* Image rows hold one or two images: full, half and half, or a 2/5 and 3/5
+   split. The 4:3 and 2:1 shapes make a 2/5 and 3/5 pair exactly equal in height. */
+.row { display: grid; }
+.half { grid-template-columns: 1fr 1fr; }
+.two-three { grid-template-columns: 2fr 3fr; }
+.three-two { grid-template-columns: 3fr 2fr; }
+.row > * { min-width: 0; }
+.stills img { aspect-ratio: var(--shape, 16 / 9); }
+.two-three > :first-child, .three-two > :last-child { --shape: 4 / 3; }
+.two-three > :last-child, .three-two > :first-child { --shape: 2 / 1; }
+.theme, .film, .night { margin-top: var(--space); }
+/* A lighter box behind every second film, across the full width of the page. It has
+   the usual space above and below it. Inside, the gaps at the top and bottom match
+   the one below the photos. */
+.band { margin-top: var(--space); padding-block: var(--title-gap); background: var(--bg-light); }
+.band .film { margin-top: 0; }
+/* Trim the built-in space above and below large type, so gaps measure true. */
+.fit, .date, .night b { text-box: trim-both cap alphabetic; }
+.fit { font-family: Anton, "League Gothic", Impact, sans-serif; font-weight: 400; text-transform: uppercase; white-space: nowrap; line-height: 1.22; display: block; width: max-content; }
+.fit + .fit { margin-top: 16px; } /* between the lines of a title */
+/* The index only: the title and strapline share a random colour, as title-colour.js
+   sets --title nowhere else. The strapline's lines fill the width of the title, and fit.js sets their size. */
+.theme { color: var(--title, var(--fg)); }
+.strapline { margin-top: 24px; }
+.strapline .fit { font-family: inherit; font-weight: 300; line-height: 1.3; }
+/* The top of each page: the header on the index, and the link back to it on the
+   others. The section space below is the theme's own. */
+.masthead, .back { padding-top: var(--edge); }
+.back a { display: block; width: fit-content; position: relative; text-transform: uppercase; font-size: var(--back); line-height: 1; }
+.back a::after { content: ""; position: absolute; inset: -16px; } /* a bigger tap area */
+.over { text-align: center; text-transform: uppercase; font-size: var(--text); }
+.date { font-weight: 300; font-size: clamp(30px, 4.4vw, 60px); line-height: 1; letter-spacing: -.02em; text-align: center; margin-top: clamp(20px, 4vw, 48px); }
+.cast li span, .cast .length { white-space: nowrap; } /* never split a director's name or the length */
+.cast li span { display: block; } /* several directors go one per line, so the box is only as wide as the longest name */
+.film .cast { padding-bottom: 20px; }
+.film .over { padding-top: var(--title-gap); }
+.film .fit-box { color: var(--c, var(--fg)); margin-top: 24px; }
+.bill { font-family: "Six Caps", "League Gothic", Impact, sans-serif; text-transform: uppercase; text-align: center; font-size: 46px; line-height: 1.32; letter-spacing: .025em; word-spacing: .06em; max-width: 1060px; margin: var(--title-gap) auto 0; color: var(--dim); text-wrap: balance; }
+/* Names have no space between them in the HTML, only a <wbr> so lines can still
+   break there. Half of --credit-gap goes on each side, so lines stay centred. */
+.film .bill span { padding-inline: calc(var(--credit-gap) / 2); -webkit-box-decoration-break: clone; box-decoration-break: clone; /* on every line, if a group wraps */ }
+.film .bill .group span { padding-inline: 0; } /* directors and the film title read as one, with ordinary spaces */
+.bill span { white-space: nowrap; } /* keep names in one piece… */
+.bill .group { white-space: normal; } /* …but let a group wrap if it is too long for one line */
+/* Labels use the same face and size as the ones above each film: the narrow
+   billing face is unreadable when small. Their bottom line sits on the same
+   baseline as the names, which is the browser's default. */
+.bill i { display: inline-block; font: 400 var(--label)/1 "Helvetica Neue", Helvetica, "Inter Tight", Arial, sans-serif; letter-spacing: .01em; word-spacing: 0; text-align: right; }
+.film .bill i { margin-right: calc(var(--credit-gap) / 2); } /* half the gap between names */
+/* Links to a night: the previous one at the foot of each page, and every one,
+   with a still from each film, on the index. The text and each still are separate
+   links, so the blank space around them can't be clicked. */
+.night { text-align: center; font-size: var(--text); text-transform: uppercase; }
+.night .stills { margin-bottom: var(--title-gap); }
+.night b { display: block; max-width: 11em; /* in em, so titles break the same way as the type shrinks */ margin: 20px auto 0; font: 400 clamp(32px, 7.5vw, 96px)/.94 Anton, Impact, sans-serif; text-wrap: balance; }
+@media (max-width: 760px) {
+  .col { width: calc(100% - 32px); }
+  .cast { font-size: 14px; gap: 8px; }
+  .fit + .fit { margin-top: 8px; }
+  .strapline { margin-top: 16px; }
+  .over { font-size: 15px; }
+  .back a { font-size: 14px; }
+  .film .cast { padding-bottom: 16px; }
+  .film .fit-box { margin-top: 16px; }
+  .night b { margin-top: 12px; line-height: 1; }
+  /* A pair of stills on the index stacks, each at full width. Nights with more
+     than two films have several rows, and keep the same layout as on large screens. */
+  .night .row:only-child { grid-template-columns: 1fr; }
+  .bill { font-size: 32px; line-height: 1.32; letter-spacing: .04em; }
+}
+/* Four film details are too tight on phones, so length drops out. */
+@media (max-width: 520px) {
+  .film .length { display: none; }
+}
+/* The index header keeps its larger text for one breakpoint longer than the film
+   details do, as its three items are short. */
+.masthead { --text: 24px; --label: 15px; }
+.masthead .cast { font-size: var(--text); }
+@media (max-width: 760px) { .masthead { --text: 19px; --label: 12px; } }
+@media (max-width: 520px) { .masthead { --text: 14px; } }
+</style>
+<script>
+{
+// Gives the title and strapline on the index a different bright colour each time the page loads.
+// It runs before the page is drawn, so the title doesn't flash from one to another.
+// All but the orange come from films on the site. Two are brightened, as the
+// strapline's thin letters were hard to read in the originals.
+const COLOURS = [
+  '#f0338a', // pink, Bad Education
+  '#55d83e', // green, Star Trek: First Contact
+  '#f9da02', // yellow, Child of Peach
+  '#b56cf5', // purple, The Thing, brightened
+  '#e8b5c6', // pale pink, The Breakfast Club
+  '#72dbdc', // aqua, Tron: Legacy
+  '#ff6a3a', // orange, the poster for Oppenheimer
+  '#5b84ff', // blue, Three Colours: Blue, brightened
+];
+
+// Never the same colour twice in a row. If the browser blocks storage, this stops
+// here and they keep the usual text colour.
+const last = localStorage.getItem('title-colour');
+const choices = COLOURS.filter(colour => colour !== last);
+const colour = choices[Math.floor(Math.random() * choices.length)];
+localStorage.setItem('title-colour', colour);
+document.documentElement.style.setProperty('--title', colour);
+}
+</script>
+</head>
+<body class="sans">
+<header class="masthead col">
+<ul class="cast"><li><small>David</small>Cole</li><li><small>Scott</small>Campbell</li><li><small>Every</small>2nd Friday</li></ul>
+</header>
+<main>
+<div class="theme col">
+<div class="fit-box"><h1 class="fit">Friday Night Film Club</h1></div>
+<p class="strapline" data-lines="5 5 5" data-lines-small="3 4 4 4">Two eejits watching the films they don’t quite get around to seeing on their own.</p>
+</div>
+<ul class="col">
+<li class="night">
+<div class="stills">
+  <div class="row half">
+    <a href="almodovar.html" tabindex="-1" aria-hidden="true"><img src="images/live-flesh-9.webp" alt=""></a>
+    <a href="almodovar.html" tabindex="-1" aria-hidden="true"><img src="images/bad-education-9.jpg" alt=""></a>
+  </div>
+</div>
+Live Flesh &amp; Bad Education <b><a href="almodovar.html">Pedro Almodóvar</a></b>
+</li>
+</ul>
+</main>
+
+<script>
+// How big titles break into lines. Lengths are in characters.
+const MAX_ONE_LINE = 20;  // Longer titles run over two lines or more…
+const LINE_LENGTH = 25;   // …adding a line for roughly every 25 characters,
+const LINE_LENGTH_SMALL = 18; // or every 18 on small screens.
+const smallScreen = matchMedia('(max-width: 760px)'); // Same breakpoint as style.css.
+
+// Every way of dividing the words into this many lines.
+function* divide(words, count) {
+  if (count === 1) return yield [words.join(' ')];
+  for (let i = 1; i <= words.length - count + 1; i++) {
+    for (const rest of divide(words.slice(i), count - 1)) yield [words.slice(0, i).join(' '), ...rest];
+  }
+}
+
+// "Killers, or Pardon": the first word belongs to the phrase on the line above.
+const startsWithLeftover = line => /^\S+[,:;.!?] /.test(line);
+
+// Choose the breaks that give the most even lines without splitting off the last
+// word of a phrase. If even the best is lopsided (one line under half another),
+// use fewer lines: a short word stretched to full width would dwarf the rest.
+function splitTitle(text) {
+  if (text.length <= MAX_ONE_LINE) return [text];
+  const words = text.split(/\s+/);
+  const target = Math.max(2, Math.ceil(text.length / (smallScreen.matches ? LINE_LENGTH_SMALL : LINE_LENGTH)));
+  for (let count = Math.min(target, words.length); count > 1; count--) {
+    let best = null;
+    for (const lines of divide(words, count)) {
+      if (lines.slice(1).some(startsWithLeftover)) continue;
+      const lengths = lines.map(line => line.length);
+      const balance = Math.min(...lengths) / Math.max(...lengths);
+      if (!best || balance > best.balance) best = { lines, balance };
+    }
+    if (best && best.balance >= 0.5) return best.lines;
+  }
+  return [text];
+}
+
+// The strapline on the index has its own breaks: how many words go on each line, on
+// large screens and small.
+function splitByCount(text, counts) {
+  const words = text.split(/\s+/);
+  return counts.split(' ').map(count => words.splice(0, count).join(' '));
+}
+
+const titles = [...document.querySelectorAll('.fit, [data-lines]')].map(el => ({ el, text: el.textContent.trim() }));
+
+function breakLines() {
+  titles.forEach(({ el, text }) => {
+    const { lines: counts, linesSmall } = el.dataset;
+    const lines = counts ? splitByCount(text, smallScreen.matches ? linesSmall : counts) : splitTitle(text);
+    el.removeAttribute('style');
+    el.classList.toggle('fit', lines.length === 1);
+    if (lines.length === 1) return el.replaceChildren(text);
+    el.replaceChildren(...lines.flatMap((line, i) => {
+      const span = document.createElement('span');
+      span.className = 'fit';
+      span.textContent = line;
+      return i ? [' ', span] : [span];
+    }));
+  });
+}
+breakLines();
+
+// Scale each .fit line so its visible letters exactly fill the container.
+// Letters have blank space built into their sides, so measuring the text box
+// would leave big titles slightly inset. Measure the drawn letters instead, and
+// shift each line left to cancel the space before its first letter.
+const ruler = document.createElement('canvas').getContext('2d');
+
+function fit() {
+  document.querySelectorAll('.fit').forEach(el => {
+    const { fontFamily, fontWeight } = getComputedStyle(el);
+    ruler.font = `${fontWeight} 100px ${fontFamily}`;
+    const ink = ruler.measureText(el.textContent.trim().toUpperCase()); // All of these lines are uppercase in the CSS.
+    const scale = el.parentElement.getBoundingClientRect().width / (ink.actualBoundingBoxLeft + ink.actualBoundingBoxRight);
+    el.style.fontSize = `${100 * scale}px`;
+    el.style.marginLeft = `${ink.actualBoundingBoxLeft * scale}px`;
+  });
+}
+document.fonts.ready.then(fit);
+smallScreen.addEventListener('change', () => { breakLines(); fit(); });
+addEventListener('resize', fit);
+</script>
+<script src="pages.js"></script>
+<script src="breakpoints.js"></script>
+</body>
+</html>
