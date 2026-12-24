@@ -110,9 +110,9 @@
         ],
         "stills": [
           { "file": "first-contact-3.jpg" },
+          { "file": "first-contact-4.jpg" },
           { "file": "first-contact-2.jpg" },
-          { "file": "first-contact-1.jpg" },
-          { "file": "first-contact-4.jpg" }
+          { "file": "first-contact-1.jpg" }
         ]
       }
     ]
@@ -162,9 +162,9 @@
         },
         "stills": [
           { "file": "fitzcarraldo-1.jpg" },
+          { "file": "fitzcarraldo-4.jpg" },
           { "file": "fitzcarraldo-2.jpg", "focus": "100% 50%" },
-          { "file": "fitzcarraldo-3.jpg" },
-          { "file": "fitzcarraldo-4.jpg" }
+          { "file": "fitzcarraldo-3.jpg" }
         ]
       }
     ]
@@ -342,9 +342,9 @@
         ],
         "stills": [
           { "file": "the-trouble-with-harry-4.jpg" },
+          { "file": "the-trouble-with-harry-1.jpg", "focus": "50% 0%" },
           { "file": "the-trouble-with-harry-3.jpg", "focus": "40% 50%" },
-          { "file": "the-trouble-with-harry-2.jpg" },
-          { "file": "the-trouble-with-harry-1.jpg", "focus": "50% 0%" }
+          { "file": "the-trouble-with-harry-2.jpg" }
         ]
       }
     ]
@@ -500,9 +500,9 @@
         },
         "stills": [
           { "file": "waking-life-1.jpg" },
+          { "file": "waking-life-2.jpg" },
           { "file": "waking-life-4.jpg", "focus": "100% 50%" },
-          { "file": "waking-life-3.jpg", "focus": "50% 0%" },
-          { "file": "waking-life-2.jpg" }
+          { "file": "waking-life-3.jpg", "focus": "50% 0%" }
         ]
       }
     ]
@@ -555,9 +555,9 @@
         },
         "stills": [
           { "file": "inception-2.jpg" },
+          { "file": "inception-4.jpg", "focus": "0% 50%" },
           { "file": "inception-3.jpg" },
-          { "file": "inception-1.jpg" },
-          { "file": "inception-4.jpg", "focus": "0% 50%" }
+          { "file": "inception-1.jpg" }
         ]
       }
     ]
@@ -610,9 +610,9 @@
         ],
         "stills": [
           { "file": "salon-kitty-2.jpg" },
+          { "file": "salon-kitty-3.jpg" },
           { "file": "salon-kitty-4.jpg", "focus": "100% 50%" },
-          { "file": "salon-kitty-1.jpg" },
-          { "file": "salon-kitty-3.jpg" }
+          { "file": "salon-kitty-1.jpg" }
         ]
       }
     ]
@@ -769,9 +769,9 @@
         },
         "stills": [
           { "file": "el-topo-2.jpg" },
+          { "file": "el-topo-1.jpg", "focus": "50% 40%" },
           { "file": "el-topo-4.jpg" },
-          { "file": "el-topo-3.jpg" },
-          { "file": "el-topo-1.jpg", "focus": "50% 40%" }
+          { "file": "el-topo-3.jpg" }
         ]
       }
     ]
@@ -821,9 +821,9 @@
         },
         "stills": [
           { "file": "three-colours-white-1.jpg" },
+          { "file": "three-colours-white-2.jpg" },
           { "file": "three-colours-white-4.jpg" },
-          { "file": "three-colours-white-3.jpg", "focus": "50% 45%" },
-          { "file": "three-colours-white-2.jpg" }
+          { "file": "three-colours-white-3.jpg", "focus": "50% 45%" }
         ]
       }
     ]
@@ -936,9 +936,9 @@
         ],
         "stills": [
           { "file": "cloud-atlas-2.jpg", "focus": "50% 0%" },
+          { "file": "cloud-atlas-3.jpg", "focus": "50% 0%" },
           { "file": "cloud-atlas-1.jpg", "focus": "40% 50%" },
-          { "file": "cloud-atlas-4.jpg" },
-          { "file": "cloud-atlas-3.jpg", "focus": "50% 0%" }
+          { "file": "cloud-atlas-4.jpg" }
         ]
       }
     ]
@@ -988,9 +988,9 @@
         },
         "stills": [
           { "file": "street-trash-4.jpg" },
+          { "file": "street-trash-2.jpg" },
           { "file": "street-trash-1.jpg", "focus": "100% 50%" },
-          { "file": "street-trash-3.jpg" },
-          { "file": "street-trash-2.jpg" }
+          { "file": "street-trash-3.jpg" }
         ]
       }
     ]
@@ -1040,9 +1040,9 @@
         },
         "stills": [
           { "file": "videodrome-4.jpg" },
+          { "file": "videodrome-2.jpg" },
           { "file": "videodrome-3.jpg" },
-          { "file": "videodrome-1.jpg", "focus": "50% 40%" },
-          { "file": "videodrome-2.jpg" }
+          { "file": "videodrome-1.jpg", "focus": "50% 40%" }
         ]
       }
     ]
@@ -1120,9 +1120,9 @@
         },
         "stills": [
           { "file": "dreams-3.png" },
+          { "file": "dreams-4.jpg" },
           { "file": "dreams-2.jpg", "focus": "80% 50%" },
-          { "file": "dreams-1.jpg", "focus": "50% 0%" },
-          { "file": "dreams-4.jpg" }
+          { "file": "dreams-1.jpg", "focus": "50% 0%" }
         ]
       }
     ]
@@ -1171,9 +1171,9 @@
         },
         "stills": [
           { "file": "the-great-hip-hop-hoax-3.jpg", "focus": "50% 15%" },
+          { "file": "the-great-hip-hop-hoax-1.jpg", "focus": "50% 10%" },
           { "file": "the-great-hip-hop-hoax-2.jpg" },
-          { "file": "the-great-hip-hop-hoax-4.jpg" },
-          { "file": "the-great-hip-hop-hoax-1.jpg", "focus": "50% 10%" }
+          { "file": "the-great-hip-hop-hoax-4.jpg" }
         ]
       }
     ]
@@ -1223,9 +1223,9 @@
         },
         "stills": [
           { "file": "millers-crossing-1.jpg" },
+          { "file": "millers-crossing-4.jpg" },
           { "file": "millers-crossing-2.jpg", "focus": "60% 50%" },
-          { "file": "millers-crossing-3.jpg" },
-          { "file": "millers-crossing-4.jpg" }
+          { "file": "millers-crossing-3.jpg" }
         ]
       }
     ]
@@ -1275,9 +1275,9 @@
         },
         "stills": [
           { "file": "columbus-1.png" },
+          { "file": "columbus-3.jpg" },
           { "file": "columbus-4.jpg" },
-          { "file": "columbus-2.jpg" },
-          { "file": "columbus-3.jpg" }
+          { "file": "columbus-2.jpg" }
         ]
       }
     ]
@@ -1427,9 +1427,9 @@
         },
         "stills": [
           { "file": "murder-by-death-4.jpg", "focus": "50% 10%" },
+          { "file": "murder-by-death-1.jpg" },
           { "file": "murder-by-death-2.jpg" },
-          { "file": "murder-by-death-3.jpg", "focus": "50% 0%" },
-          { "file": "murder-by-death-1.jpg" }
+          { "file": "murder-by-death-3.jpg", "focus": "50% 0%" }
         ]
       }
     ]
@@ -1535,9 +1535,9 @@
         ],
         "stills": [
           { "file": "fire-walk-with-me-1.jpg" },
+          { "file": "fire-walk-with-me-4.jpg" },
           { "file": "fire-walk-with-me-3.jpg", "focus": "0% 50%" },
-          { "file": "fire-walk-with-me-2.jpg", "focus": "50% 10%" },
-          { "file": "fire-walk-with-me-4.jpg" }
+          { "file": "fire-walk-with-me-2.jpg", "focus": "50% 10%" }
         ]
       }
     ]
@@ -1587,9 +1587,9 @@
         },
         "stills": [
           { "file": "violent-night-4.jpg" },
+          { "file": "violent-night-1.jpg" },
           { "file": "violent-night-2.jpg", "focus": "85% 50%" },
-          { "file": "violent-night-3.jpg", "focus": "50% 5%" },
-          { "file": "violent-night-1.jpg" }
+          { "file": "violent-night-3.jpg", "focus": "50% 5%" }
         ]
       }
     ]
@@ -1642,9 +1642,9 @@
         },
         "stills": [
           { "file": "grand-theft-auto-1.jpg" },
+          { "file": "grand-theft-auto-4.jpg", "focus": "50% 25%" },
           { "file": "grand-theft-auto-3.jpg" },
-          { "file": "grand-theft-auto-2.jpg", "focus": "50% 0%" },
-          { "file": "grand-theft-auto-4.jpg", "focus": "50% 25%" }
+          { "file": "grand-theft-auto-2.jpg", "focus": "50% 0%" }
         ]
       }
     ]
@@ -1697,9 +1697,9 @@
         ],
         "stills": [
           { "file": "coonskin-4.jpg" },
+          { "file": "coonskin-2.jpg" },
           { "file": "coonskin-1.jpg" },
-          { "file": "coonskin-3.jpg" },
-          { "file": "coonskin-2.jpg" }
+          { "file": "coonskin-3.jpg" }
         ]
       }
     ]
@@ -1750,9 +1750,9 @@
         },
         "stills": [
           { "file": "alphaville-2.jpg", "focus": "50% 40%" },
+          { "file": "alphaville-1.jpg", "focus": "50% 50%" },
           { "file": "alphaville-3.jpg" },
-          { "file": "alphaville-4.jpg", "focus": "50% 45%" },
-          { "file": "alphaville-1.jpg", "focus": "50% 50%" }
+          { "file": "alphaville-4.jpg", "focus": "50% 45%" }
         ]
       }
     ]
@@ -1804,9 +1804,9 @@
         },
         "stills": [
           { "file": "perfect-days-4.jpg" },
+          { "file": "perfect-days-3.jpg" },
           { "file": "perfect-days-1.jpg" },
-          { "file": "perfect-days-2.jpg" },
-          { "file": "perfect-days-3.jpg" }
+          { "file": "perfect-days-2.jpg" }
         ]
       }
     ]
@@ -1856,9 +1856,9 @@
         ],
         "stills": [
           { "file": "the-general-1.jpg" },
+          { "file": "the-general-4.jpg" },
           { "file": "the-general-2.jpg" },
-          { "file": "the-general-3.jpg" },
-          { "file": "the-general-4.jpg" }
+          { "file": "the-general-3.jpg" }
         ]
       },
       {
