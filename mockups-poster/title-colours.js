@@ -1,4 +1,4 @@
-// The colours for the title on the index, used by title-random.html and title-colours.html.
+// The colours for the title and strapline on the index, shown in title-colours-matching.html.
 // All but the orange come from films on the site. They are in pairs of opposites.
 const TITLE_COLOURS = [
   '#f0338a', // pink, Bad Education
