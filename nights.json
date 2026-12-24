@@ -484,7 +484,7 @@
         "country": "Poland",
         "minutes": 95,
         "chosenBy": "Scott Campbell",
-        "colour": "#dd5b3c",
+        "colour": "#dac367",
         "credits": {
           "directors": ["Dorota Kobiela", "Hugh Welchman"],
           "actors": ["Robert Gulaczyk", "Douglas Booth", "Jerome Flynn", "Saoirse Ronan", "Helen McCrory", "Chris O’Dowd"],
@@ -493,11 +493,14 @@
           "editors": ["Dorota Kobiela", "Justyna Wierszynska"],
           "composers": ["Clint Mansell"]
         },
-        "mainStill": { "file": "loving-vincent-4.jpg" },
+        "mainStill": { "file": "loving-vincent-9.webp", "focus": "50% 25%" },
         "additionalStills": [
-          { "file": "loving-vincent-1.png", "focus": "50% 40%" },
-          { "file": "loving-vincent-2.jpg" },
-          { "file": "loving-vincent-3.jpg", "focus": "50% 15%" }
+          { "file": "loving-vincent-10.jpg" },
+          { "file": "loving-vincent-5.jpg", "focus": "50% 40%" },
+          { "file": "loving-vincent-7.jpg", "focus": "50% 60%" },
+          { "file": "loving-vincent-11.webp" },
+          { "file": "loving-vincent-8.jpg" },
+          { "file": "loving-vincent-6.webp", "focus": "50% 60%" }
         ]
       },
       {
@@ -506,7 +509,7 @@
         "country": "USA",
         "minutes": 101,
         "chosenBy": "David Cole",
-        "colour": "#f0e783",
+        "colour": "#73a5da",
         "credits": {
           "directors": ["Richard Linklater"],
           "actors": ["Wiley Wiggins", "Ethan Hawke", "Julie Delpy", "Kim Krizan", "Timothy “Speed” Levitch"],
@@ -515,11 +518,14 @@
           "editors": ["Sandra Adair"],
           "composers": ["Glover Gill"]
         },
-        "mainStill": { "file": "waking-life-1.jpg" },
+        "mainStill": { "file": "waking-life-7.jpg" },
         "additionalStills": [
-          { "file": "waking-life-2.jpg" },
-          { "file": "waking-life-4.jpg", "focus": "100% 50%" },
-          { "file": "waking-life-3.jpg", "focus": "50% 0%" }
+          { "file": "waking-life-1.jpg", "focus": "50% 30%" },
+          { "file": "waking-life-5.jpg", "focus": "40% 50%" },
+          { "file": "waking-life-6.jpg", "focus": "10% 50%" },
+          { "file": "waking-life-10.jpg", "focus": "50% 0%" },
+          { "file": "waking-life-8.webp", "focus": "50% 30%" },
+          { "file": "waking-life-9.jpg" }
         ]
       }
     ]
