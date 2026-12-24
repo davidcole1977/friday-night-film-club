@@ -155,7 +155,7 @@ Agreed on 24 December 2026, using `mockups-poster/image-grids.html`, and set in 
 
 ### Adding or changing stills
 
-Follow the photo steps in the `add-film-night` skill, for films already on the site too. Reordering stills changes their slots, so check the crops again at phone, tablet and desktop widths.
+For films already on the site, use the `update-film-photos` skill, in `.claude/skills/update-film-photos/`. It relies on the steps and scripts of `add-film-night`, so check both when changing either. Reordering stills changes their slots, so check the crops again at phone, tablet and desktop widths.
 
 ### Films with adult imagery
 
