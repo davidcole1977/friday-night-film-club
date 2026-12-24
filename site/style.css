@@ -47,10 +47,10 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
 .fit, .date, .night b { text-box: trim-both cap alphabetic; }
 .fit { font-family: Anton, "League Gothic", Impact, sans-serif; font-weight: 400; text-transform: uppercase; white-space: nowrap; line-height: 1.22; display: block; width: max-content; }
 .fit + .fit { margin-top: 16px; } /* between the lines of a title */
-/* The index only: the title and strapline share a random colour, as title-colour.js
-   sets --title nowhere else. The strapline's lines fill the width of the title, and fit.js sets their size. */
+/* The index only: the title has a random colour, as title-colour.js sets --title
+   nowhere else, and the strapline contrasts with it. The strapline's lines fill the width of the title, and fit.js sets their size. */
 .theme { color: var(--title, var(--fg)); }
-.strapline { margin-top: 24px; }
+.strapline { margin-top: 24px; color: var(--fg); }
 .strapline .fit { font-family: inherit; font-weight: 300; line-height: 1.3; }
 /* The top of each page: the header on the index, and the link back to it on the
    others. The section space below is the theme's own. */
