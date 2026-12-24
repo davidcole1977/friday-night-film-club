@@ -91,7 +91,8 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
   .night .row:only-child { grid-template-columns: 1fr; }
   .bill { font-size: 32px; line-height: 1.32; letter-spacing: .04em; }
 }
-/* Four film details are too tight on phones, so length drops out. */
+/* Four film details are too tight on phones, so length drops out. So does the
+   frequency in the index header, which leaves just the two curators. */
 @media (max-width: 520px) {
-  .film .length { display: none; }
+  .film .length, .masthead .frequency { display: none; }
 }

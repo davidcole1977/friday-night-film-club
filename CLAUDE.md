@@ -86,7 +86,7 @@ The Tumblr export is in `~/Downloads/e4e0edfb85c4a39141caa810454cd19a4491c9f1a16
   - **Agreed exception:** the large text (theme and film titles, dates, and the titles in links to other nights) has the empty space above and below its letters trimmed with `text-box`, because it is sized differently from the rest. Don't trim anything else.
 - Don't make all the text scale with the screen. Only large type does.
 - Black page, no footer. The owner removed it, so pages end with the same space as between sections.
-- Only the index has a header: the two curators and the frequency, in the same style as the film details (`.cast`), so a change to one changes both. "Fortnightly" was chosen partly because it is short enough for all three to fit on one line at 360px, with no breakpoint. Night pages just have a small "All themes/films" link to the index, top left.
+- Only the index has a header: the two curators and the frequency, in the same style as the film details (`.cast`), so a change to one changes both. On phones the frequency is hidden, as the owner found all three too squashed. Night pages just have a small "All themes/films" link to the index, top left.
 - On night pages, every second film sits in a slightly lighter full-width box, to tell it apart from the one before. The film details must look closely tied to the photo below them, so keep that gap smaller than the padding above them. The owner turned down making the two gaps equal.
 - "Selected by **Name**" goes above each film title, naming the club member who picked the film.
 - Film details are director, year, country and length. List one main country only. On phones, length is hidden, not country.
