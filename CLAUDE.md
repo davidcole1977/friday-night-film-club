@@ -35,6 +35,8 @@ To try out an idea, add a new page to `mockups-poster/`, as with `image-grids.ht
 
 Every push to `main` builds the site on GitHub and publishes `dist/`, so merge and push only when asked. The mockups are no longer published, only previewed locally.
 
+When a branch is merged, delete it.
+
 After a push, check that the new pages load on the live site, as publishing can fail on GitHub's side even when the build works. If so, the owner can re-run it: on the repository's Actions page, open the failed run by clicking its title, then "Re-run jobs". Claude can't, as the `gh` tool isn't installed.
 
 ### Decisions about the build
