@@ -380,8 +380,10 @@
         },
         "mainStill": { "file": "child-of-peach-4.jpg" },
         "additionalStills": [
-          { "file": "child-of-peach-3.jpg", "focus": "70% 50%" },
-          { "file": "child-of-peach-1.jpg", "focus": "50% 40%" }
+          { "file": "child-of-peach-6.jpg", "focus": "40% 50%" },
+          { "file": "child-of-peach-7.jpg", "focus": "50% 80%" },
+          { "file": "child-of-peach-5.jpg" },
+          { "file": "child-of-peach-3.jpg", "focus": "100% 50%" }
         ]
       },
       {
