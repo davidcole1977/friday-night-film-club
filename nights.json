@@ -111,11 +111,12 @@
         "customCredits": [
           { "label": "Story by", "people": ["Rick Berman", "Brannon Braga", "Ronald D. Moore"] }
         ],
-        "mainStill": { "file": "first-contact-3.jpg" },
+        "mainStill": { "file": "first-contact-5.jpg" },
         "additionalStills": [
-          { "file": "first-contact-4.jpg" },
-          { "file": "first-contact-2.jpg" },
-          { "file": "first-contact-1.jpg" }
+          { "file": "first-contact-9.jpg", "focus": "80% 50%" },
+          { "file": "first-contact-7.jpg", "focus": "60% 50%" },
+          { "file": "first-contact-8.jpg", "focus": "50% 20%" },
+          { "file": "first-contact-6.jpg" }
         ]
       }
     ]
