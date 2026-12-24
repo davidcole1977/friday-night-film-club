@@ -339,7 +339,7 @@
         "country": "USA",
         "minutes": 99,
         "chosenBy": "Scott Campbell",
-        "colour": "#e0a54f",
+        "colour": "#cd9537",
         "credits": {
           "directors": ["Alfred Hitchcock"],
           "actors": ["Edmund Gwenn", "John Forsythe", "Shirley MacLaine"],
@@ -351,11 +351,12 @@
         "customCredits": [
           { "label": "Based on the novel by", "people": ["Jack Trevor Story"] }
         ],
-        "mainStill": { "file": "the-trouble-with-harry-4.jpg" },
+        "mainStill": { "file": "the-trouble-with-harry-9.webp" },
         "additionalStills": [
-          { "file": "the-trouble-with-harry-1.jpg", "focus": "50% 0%" },
-          { "file": "the-trouble-with-harry-3.jpg", "focus": "40% 50%" },
-          { "file": "the-trouble-with-harry-2.jpg" }
+          { "file": "the-trouble-with-harry-5.jpg", "focus": "75% 50%" },
+          { "file": "the-trouble-with-harry-7.webp" },
+          { "file": "the-trouble-with-harry-8.jpg" },
+          { "file": "the-trouble-with-harry-6.jpg", "focus": "40% 50%" }
         ]
       }
     ]
