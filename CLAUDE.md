@@ -168,7 +168,7 @@ Agreed on 24 December 2026, using `mockups-poster/image-grids.html`, and set in 
 ### Films with adult imagery
 
 - Claude doesn't open or screenshot their stills, on the night's page or the index. The owner reviews them, and Claude edits by filename and tests the layout with grey blocks in their place.
-- This covers three nights so far: Utter debauchery, Art house sleaze, and Musicians in a prominent acting role. Ask before viewing the stills of any other film likely to need it. The owner has said Claude can view Coonskin's.
+- This covers two nights so far: Utter debauchery and Art house sleaze. Ask before viewing the stills of any other film likely to need it. The owner has said Claude can view Coonskin's.
 - No sexualised images of anyone who is, or looks, under 18, drawn or real.
 
 ## Later
