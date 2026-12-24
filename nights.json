@@ -311,7 +311,7 @@
         "country": "USA",
         "minutes": 112,
         "chosenBy": "David Cole",
-        "colour": "#9cc6a6",
+        "colour": "#679aa6",
         "credits": {
           "directors": ["Alfred Hitchcock"],
           "actors": ["James Stewart", "Grace Kelly", "Wendell Corey", "Thelma Ritter", "Raymond Burr"],
@@ -323,11 +323,14 @@
         "customCredits": [
           { "label": "Based on the short story by", "people": ["Cornell Woolrich"] }
         ],
-        "mainStill": { "file": "rear-window-2.jpg" },
+        "mainStill": { "file": "rear-window-5.webp" },
         "additionalStills": [
-          { "file": "rear-window-4.jpg" },
-          { "file": "rear-window-1.jpg", "focus": "60% 50%" },
-          { "file": "rear-window-3.jpg", "focus": "50% 10%" }
+          { "file": "rear-window-9.jpg", "focus": "65% 50%" },
+          { "file": "rear-window-7.jpg", "focus": "50% 0%" },
+          { "file": "rear-window-10.jpg", "focus": "50% 0%" },
+          { "file": "rear-window-6.jpg" },
+          { "file": "rear-window-11.jpg", "focus": "55% 50%" },
+          { "file": "rear-window-8.webp", "focus": "50% 40%" }
         ]
       },
       {
