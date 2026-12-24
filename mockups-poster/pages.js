@@ -2,8 +2,7 @@
 // Hidden by default. Press B to show or hide it, along with the breakpoint
 // debugger: breakpoints.js handles that key for both.
 // To add a night: create its page and add it to this list, with the key that opens it.
-// V is version 2 of the Almodóvar page, for comparing with version 1.
-const pages = [['0', 'index.html'], ['1', 'almodovar.html'], ['v', 'almodovar-v2.html'], ['2', 'golden-age.html'], ['3', 'eighties.html'], ['4', 'tron.html'], ['5', 'vampires.html']];
+const pages = [['0', 'index.html'], ['1', 'almodovar.html'], ['2', 'golden-age.html'], ['3', 'eighties.html'], ['4', 'tron.html'], ['5', 'vampires.html']];
 const links = {};
 
 const nav = document.createElement('nav');
