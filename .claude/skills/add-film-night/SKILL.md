@@ -89,7 +89,7 @@ Show the owner a short summary of each film, pointing out anything doubtful.
 
 ## 4. Choose the photos and check nothing is missing
 
-1. Make a numbered contact sheet for each film:
+1. Make a numbered contact sheet for each film. It shows the photos in a grid with two columns, as the owner asked, so show photos that way whenever they have to choose:
 
    ```bash
    /usr/local/bin/node .claude/skills/add-film-night/contact-sheet.js <sheet.html> <photo> <photo> ...

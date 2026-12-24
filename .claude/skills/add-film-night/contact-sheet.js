@@ -1,4 +1,4 @@
-// Makes one HTML page of numbered photos, each filling the width, so the owner can choose between them.
+// Makes one HTML page of numbered photos in two columns, so the owner can choose between them.
 // Run it with: node contact-sheet.js <sheet.html> <photo> <photo> ...
 import { execFileSync } from 'node:child_process';
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -26,7 +26,7 @@ rmSync(temp, { recursive: true });
 writeFileSync(sheet, `<!DOCTYPE html>
 <html lang="en-GB"><meta charset="utf-8"><title>Photos to choose from</title>
 <style>
-body { margin: 24px; background: #000; color: #fff; font: 14px system-ui, sans-serif; display: grid; gap: 40px; }
+body { margin: 24px; background: #000; color: #fff; font: 14px system-ui, sans-serif; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 24px; align-items: start; }
 figure { margin: 0; }
 img { width: 100%; display: block; }
 b { font-size: 28px; margin-right: 6px; }
