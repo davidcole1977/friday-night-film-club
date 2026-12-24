@@ -933,9 +933,8 @@
         ],
         "mainStill": { "file": "filth-4.jpg" },
         "additionalStills": [
-          { "file": "filth-2.jpg", "focus": "50% 0%" },
           { "file": "filth-3.jpg" },
-          { "file": "filth-1.jpg", "focus": "50% 10%" }
+          { "file": "filth-2.jpg", "focus": "50% 0%" }
         ]
       },
       {
@@ -958,9 +957,9 @@
         ],
         "mainStill": { "file": "cloud-atlas-2.jpg", "focus": "50% 0%" },
         "additionalStills": [
-          { "file": "cloud-atlas-3.jpg", "focus": "50% 0%" },
+          { "file": "cloud-atlas-4.jpg" },
           { "file": "cloud-atlas-1.jpg", "focus": "40% 50%" },
-          { "file": "cloud-atlas-4.jpg" }
+          { "file": "cloud-atlas-3.jpg", "focus": "50% 0%" }
         ]
       }
     ]
