@@ -83,7 +83,7 @@ The Tumblr export is in `~/Downloads/e4e0edfb85c4a39141caa810454cd19a4491c9f1a16
   - **Agreed exception:** `fit.js` shifts big titles slightly left so the first letter lines up exactly with the edge of the photos. The owner asked for this, so keep it.
   - **Agreed exception:** the large text (theme and film titles, dates, and the titles in links to other nights) has the empty space above and below its letters trimmed with `text-box`, because it is sized differently from the rest. Don't trim anything else.
 - Don't make all the text scale with the screen. Only large type does.
-- Black page, no site header or footer. The owner removed the footer, so pages end with the same space as between sections. Each night just has a small "All themes" link to the index, top left.
+- Black page, no site header or footer. The owner removed the footer, so pages end with the same space as between sections. Each night just has a small "All themes/films" link to the index, top left.
 - On night pages, every second film sits in a slightly lighter full-width box, to tell it apart from the one before. The film details must look closely tied to the photo below them, so keep that gap smaller than the padding above them. The owner turned down making the two gaps equal.
 - "Selected by **Name**" goes above each film title, naming the club member who picked the film.
 - Film details are director, year, country and length. List one main country only. On phones, length is hidden, not country.
