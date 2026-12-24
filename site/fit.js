@@ -35,11 +35,19 @@ function splitTitle(text) {
   return [text];
 }
 
-const titles = [...document.querySelectorAll('.fit')].map(el => ({ el, text: el.textContent.trim() }));
+// The strapline on the index has its own breaks: how many words go on each line, on
+// large screens and small.
+function splitByCount(text, counts) {
+  const words = text.split(/\s+/);
+  return counts.split(' ').map(count => words.splice(0, count).join(' '));
+}
+
+const titles = [...document.querySelectorAll('.fit, [data-lines]')].map(el => ({ el, text: el.textContent.trim() }));
 
 function breakLines() {
   titles.forEach(({ el, text }) => {
-    const lines = splitTitle(text);
+    const { lines: counts, linesSmall } = el.dataset;
+    const lines = counts ? splitByCount(text, smallScreen.matches ? linesSmall : counts) : splitTitle(text);
     el.removeAttribute('style');
     el.classList.toggle('fit', lines.length === 1);
     if (lines.length === 1) return el.replaceChildren(text);
@@ -61,8 +69,9 @@ const ruler = document.createElement('canvas').getContext('2d');
 
 function fit() {
   document.querySelectorAll('.fit').forEach(el => {
-    ruler.font = `100px ${getComputedStyle(el).fontFamily}`;
-    const ink = ruler.measureText(el.textContent.trim().toUpperCase()); // Titles are uppercase in the CSS.
+    const { fontFamily, fontWeight } = getComputedStyle(el);
+    ruler.font = `${fontWeight} 100px ${fontFamily}`;
+    const ink = ruler.measureText(el.textContent.trim().toUpperCase()); // All of these lines are uppercase in the CSS.
     const scale = el.parentElement.getBoundingClientRect().width / (ink.actualBoundingBoxLeft + ink.actualBoundingBoxRight);
     el.style.fontSize = `${100 * scale}px`;
     el.style.marginLeft = `${ink.actualBoundingBoxLeft * scale}px`;

@@ -1,7 +1,7 @@
 // The parts every page shares. `root` is the path back to the top of the site.
 import { html } from './html.js';
 
-export default ({ title, description, url, image, root, top, main, previous }) => html`<!DOCTYPE html>
+export default ({ title, description, url, image, root, head, top, main, previous }) => html`<!DOCTYPE html>
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
@@ -17,7 +17,7 @@ export default ({ title, description, url, image, root, top, main, previous }) =
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;700&family=Anton&family=Six+Caps&display=swap">
-<link rel="stylesheet" href="${root}style.css">
+<link rel="stylesheet" href="${root}style.css">${head}
 </head>
 <body class="sans">
 ${top}

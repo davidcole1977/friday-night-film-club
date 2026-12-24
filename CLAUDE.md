@@ -209,6 +209,8 @@ The Tumblr export is in `~/Downloads/e4e0edfb85c4a39141caa810454cd19a4491c9f1a16
 - Several directors go one per line at every width, so the names always sit flush with the edge of the photos. The details are centred vertically against each other. The owner chose this over aligning them at the top or bottom.
 - No verdicts, ratings or press quotes.
 - `fit.js` sizes every big title to the exact width of the photos and decides where long titles break. Don't set title sizes or line breaks by hand.
+- The strapline under the index title is the one exception: its line breaks are set by hand in `templates/index.js`, as word counts for large and small screens. Change them if the wording changes. It is light so that it contrasts with the title, and big because the owner asked for that.
+- The index title and strapline share a random colour on each load, never the same twice in a row. The eight colours are in `site/title-colour.js`, and the owner chose them for contrast. Purple and blue are brighter than in the films, so that the thin strapline stays readable. There is no red, as the owner found it too close to the orange. The theme names stay `--fg`.
 - "Bande a part" and "Nausicaa" are spelt without their accents on purpose: in the big title, the accent on the "À" ran into the "Selected by" line. The owner chose this over adding space above accented titles.
 - The index shows no dates, though they still set its order. Night pages do show them.
 - On the index, the theme title and each still link to the night, as separate links. The film names are plain text, and so is "Previous theme" on the night pages, where only the title below it links. The blank space around them must not be clickable.
