@@ -157,7 +157,7 @@
         "country": "West Germany",
         "minutes": 157,
         "chosenBy": "David Cole",
-        "colour": "#7fa878",
+        "colour": "#7190be",
         "credits": {
           "directors": ["Werner Herzog"],
           "actors": ["Klaus Kinski", "Claudia Cardinale", "José Lewgoy", "Miguel Ángel Fuentes", "Paul Hittscher"],
@@ -168,9 +168,11 @@
         },
         "mainStill": { "file": "fitzcarraldo-1.jpg" },
         "additionalStills": [
-          { "file": "fitzcarraldo-4.jpg" },
-          { "file": "fitzcarraldo-2.jpg", "focus": "100% 50%" },
-          { "file": "fitzcarraldo-3.jpg" }
+          { "file": "fitzcarraldo-5.jpg", "focus": "38% 50%" },
+          { "file": "fitzcarraldo-8.webp" },
+          { "file": "fitzcarraldo-7.jpg", "focus": "0% 50%" },
+          { "file": "fitzcarraldo-9.webp" },
+          { "file": "fitzcarraldo-6.jpg" }
         ]
       }
     ]
