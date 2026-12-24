@@ -1,4 +1,4 @@
-// Breakpoint debugger: shows the current width and range.
+// Breakpoint debugger: shows the current width, height and range.
 // The ranges come from the page's own media queries, so they stay up to date.
 // Hidden by default. Press B to show or hide it. The browser remembers the choice
 // from page to page.
@@ -18,9 +18,9 @@ const ranges = [...starts].sort((a, b) => a - b);
 const bar = document.createElement('div');
 bar.setAttribute('aria-hidden', 'true');
 bar.style.cssText = 'position:fixed;z-index:9;left:0;bottom:0;display:none;pointer-events:none;white-space:nowrap;font:500 11px/1 "Helvetica Neue",Helvetica,Arial,sans-serif;font-variant-numeric:tabular-nums';
-const width = document.createElement('b');
-width.style.cssText = 'padding:8px;min-width:6ch;text-align:center;background:#ffe14d;color:#111';
-bar.append(width);
+const size = document.createElement('b');
+size.style.cssText = 'padding:8px;min-width:12ch;text-align:center;background:#ffe14d;color:#111';
+bar.append(size);
 const cells = ranges.map((start, i) => {
   const cell = document.createElement('span');
   const next = ranges[i + 1];
@@ -33,7 +33,7 @@ hint.innerHTML = '<code style="font:600 11px/1 ui-monospace,Menlo,monospace;colo
 hint.style.cssText = 'padding:8px;background:#111;color:#bbb';
 bar.append(hint);
 function showBreakpoint() {
-  width.textContent = `${innerWidth}px`;
+  size.textContent = `${innerWidth} × ${innerHeight}px`;
   const active = ranges.findLastIndex(start => matchMedia(`(min-width: ${start}px)`).matches);
   cells.forEach((cell, i) => {
     cell.style.cssText = `padding:8px;background:${i === active ? '#ffe14d' : '#333'};color:${i === active ? '#111' : '#bbb'}`;
