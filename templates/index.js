@@ -5,7 +5,8 @@ import base from './base.js';
 import bigTitle from './big-title.js';
 import rows from './rows.js';
 
-// The strapline's line breaks are set by hand here.
+// The strapline on a first visit. Its line breaks are set by hand. The others are in
+// site/strapline-words.js.
 const STRAPLINE = ['Two friends watch the films', 'they don’t quite get around', 'to seeing on their own'];
 
 export default ({ nights, ...page }) => base({
@@ -21,6 +22,7 @@ export default ({ nights, ...page }) => base({
   main: html`<div class="theme col">
 ${bigTitle('h1', 'Friday Night Film Club')}
 <p class="strapline lines">${STRAPLINE.map(line => html`<span class="fit">${line}</span> `)}</p>
+<script src="${page.root}strapline-words.js"></script>
 <script src="${page.root}strapline.js"></script>
 </div>
 <ul class="col">

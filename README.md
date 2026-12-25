@@ -143,10 +143,11 @@ Some of what the site does isn't obvious from looking at it. All of this is deli
 These are only on the index, and change every time the page loads:
 
 - **The title's colour** goes through 16 colours, nearly all taken from films on the site. They are listed in `site/title-colour.js`.
+- **The strapline under the title** goes through nine versions. The original, "Two friends watch the films…", always comes first and is in `templates/index.js`. The others are in `site/strapline-words.js`.
 - **The four descriptions in the header**, such as "Cult Classics", come from three lists in `site/header-words.js`: serious, ordinary and irreverent. Each browser builds its own sets from them on the first visit, using no description twice, then goes through the sets. Each set has a serious one, an ordinary one, one that is usually irreverent but sometimes ordinary, then an irreverent one.
 - **Willem Dafoe** replaces the last description on every 15th load, because he keeps turning up on film nights.
 
-The colours and descriptions aren't picked at random each time. Each browser shuffles them once, then keeps going through them in that order, so nothing repeats until they have all been shown. The lists aren't the same length, so a few descriptions are left out of each browser's sets. The order is saved in the browser's local storage. Clearing the site's data, or changing the list, starts a new one. If storage is blocked, the title and header stay the same on every load.
+The colours, straplines and descriptions aren't picked at random each time. Each browser shuffles them once, then keeps going through them in that order, so nothing repeats until they have all been shown. The lists aren't the same length, so a few descriptions are left out of each browser's sets. The order is saved in the browser's local storage. Clearing the site's data, or changing the list, starts a new one. If storage is blocked, the title, strapline and header stay the same on every load.
 
 ### Links and hovering
 
