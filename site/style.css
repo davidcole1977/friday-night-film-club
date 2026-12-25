@@ -59,7 +59,7 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
    others. On night pages, the section space below is the theme's own. */
 .masthead, .back { padding-top: var(--title-gap); } /* on the index, the same as below the header */
 /* The header keeps its larger text for one breakpoint longer than the film details
-   do, as its four items are short. */
+   do, as its four items are short. The words change, so check every set in header-words.js fits. */
 .masthead { --text: 24px; --label: 15px; }
 .masthead .cast { font-size: var(--text); }
 .back a { display: block; width: fit-content; position: relative; text-transform: uppercase; font-size: var(--back); line-height: 1; }
@@ -110,8 +110,8 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
   .bill { font-size: 32px; line-height: 1.32; letter-spacing: .04em; }
 }
 /* Four items are too tight on phones, so the length drops out of the film details,
-   and the last pair out of the index's header. */
+   and the last pair out of the index's header, or the third if the last is the wildcard. */
 @media (max-width: 520px) {
-  .film .length, .masthead li:last-child { display: none; }
+  .film .length, .masthead ul:not(.wildcard) li:last-child, .masthead .wildcard li:nth-child(3) { display: none; }
   .masthead { --text: 14px; }
 }

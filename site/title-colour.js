@@ -21,18 +21,5 @@ const COLOURS = [
   '#9fb56a', // olive, Columbus
 ];
 
-// Each browser shuffles the colours once, then goes through them in that same order for
-// good. The saved list starts with the next colour to show, which then moves to the end.
-// It is shuffled again only if it's missing or the colours above have changed. If the
-// browser blocks storage, this stops here and the title keeps the usual text colour.
-let order = JSON.parse(localStorage.getItem('title-colours')) || [];
-if (order.length !== COLOURS.length || !COLOURS.every(colour => order.includes(colour))) {
-  order = [...COLOURS];
-  for (let i = order.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [order[i], order[j]] = [order[j], order[i]];
-  }
-}
-const colour = order.shift();
-localStorage.setItem('title-colours', JSON.stringify([...order, colour]));
-document.documentElement.style.setProperty('--title', colour);
+// If the browser blocks storage, this stops here and the title keeps the usual text colour.
+document.documentElement.style.setProperty('--title', nextInTurn('title-colours', COLOURS));

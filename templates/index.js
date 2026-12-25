@@ -8,9 +8,11 @@ export default ({ nights, ...page }) => base({
   ...page,
   title: 'Friday Night Film Club',
   head: html`
+<script src="${page.root}next-in-turn.js"></script>
 <script src="${page.root}title-colour.js"></script>`,
   top: html`<header class="masthead col">
-<ul class="cast"><li><small>Challenging</small>Cinema</li><li><small>Cult</small>Classics</li><li><small>Art</small>House</li><li><small>Slightly</small>Dodgy</li></ul>
+<ul class="cast"><li><small>Challenging</small>Cinema</li><li><small>Cult</small>Classics</li><li><small>Baffling</small>Nonsense</li><li><small>Slightly</small>Dodgy</li></ul>
+<script src="${page.root}header-words.js"></script>
 </header>`,
   main: html`<div class="theme col">
 <div class="fit-box"><h1 class="fit">Friday Night Film Club</h1></div>
