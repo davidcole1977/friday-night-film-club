@@ -75,7 +75,7 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
    others. On night pages, the section space below is the theme's own. */
 .masthead, .back { padding-top: var(--title-gap); } /* on the index, the same as below the header */
 /* The header keeps its larger text for one breakpoint longer than the film details
-   do, as its four items are short. The words change, so check every set in header-words.js fits. */
+   do, as its four items are short. The words change, so header-words.js limits how long a set can be. */
 .masthead { --text: 24px; --label: 15px; }
 .masthead .cast { font-size: var(--text); }
 .back a { display: block; width: fit-content; position: relative; text-transform: uppercase; font-size: var(--back); line-height: 1; }
