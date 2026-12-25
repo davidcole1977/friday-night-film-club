@@ -2,6 +2,7 @@
 // finished pages to dist/. Run it with: node build.js
 import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { unknownLetters } from './templates/big-title.js';
 import { listParts } from './templates/html.js';
 import indexPage from './templates/index.js';
 import nightPage from './templates/night.js';
@@ -86,10 +87,16 @@ function findProblems(nights) {
       const date = new Date(`${night.date}T00:00:00Z`);
       check(!isNaN(date) && date.toISOString().startsWith(night.date), `"${night.date}" is not a date like 2026-12-11, or null if it isn't known`);
     }
+    const checkLetters = title => {
+      const unknown = unknownLetters(title ?? '');
+      check(!unknown.length, `"${title}" can't be sized, as templates/anton.json has no measurements for ${unknown.join(' ')}`);
+    };
+    checkLetters(night.theme);
     check(night.films?.length, 'there are no films');
     for (const film of night.films ?? []) {
       const checkFilm = (ok, message) => check(ok, `${film.title ?? 'a film'}: ${message}`);
       for (const key of ['title', 'year', 'country', 'minutes', 'chosenBy']) checkFilm(film[key], `${key} is missing`);
+      checkLetters(film.title);
       checkFilm(film.credits?.directors?.length, 'directors are missing');
       for (const [key, people] of Object.entries(film.credits ?? {})) {
         checkFilm(CREDITS.includes(key), `"${key}" is not a standard credit`);

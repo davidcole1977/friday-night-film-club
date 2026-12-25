@@ -2,7 +2,11 @@
 // night's stills load straight away, as the page is very long.
 import { html } from './html.js';
 import base from './base.js';
+import bigTitle from './big-title.js';
 import rows from './rows.js';
+
+// The strapline's line breaks are set by hand here.
+const STRAPLINE = ['Two friends watch the films', 'they don’t quite get around', 'to seeing on their own'];
 
 export default ({ nights, ...page }) => base({
   ...page,
@@ -15,8 +19,9 @@ export default ({ nights, ...page }) => base({
 <script src="${page.root}header-words.js"></script>
 </header>`,
   main: html`<div class="theme col">
-<div class="fit-box"><h1 class="fit">Friday Night Film Club</h1></div>
-<p class="strapline" data-lines="5 5 5">Two friends watch the films they don’t quite get around to seeing on their own</p>
+${bigTitle('h1', 'Friday Night Film Club')}
+<p class="strapline lines">${STRAPLINE.map(line => html`<span class="fit">${line}</span> `)}</p>
+<script src="${page.root}strapline.js"></script>
 </div>
 <ul class="col">
 ${nights.map((night, i) => html`<li class="night"${night.colour && html` style="--c:${night.colour}"`}>

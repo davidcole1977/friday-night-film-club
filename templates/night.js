@@ -2,6 +2,7 @@
 // film title is the page's main heading instead.
 import { html, listParts } from './html.js';
 import base from './base.js';
+import bigTitle from './big-title.js';
 import rows from './rows.js';
 
 const plural = (people, one, many) => people.length > 1 ? many : one;
@@ -40,7 +41,7 @@ const film = (film, root, heading) => html`<article class="film col"${film.colou
 <ul class="cast"><li><small>${plural(film.credits.directors, 'Director', 'Directors')}</small>${directorNames(film.credits.directors)}</li><li><small>Year</small>${film.year}</li><li><small>Country</small>${film.country}</li><li class="length"><small>Length</small>${film.minutes} min</li></ul>
 ${rows(film.rows, root)}
 <p class="over">Selected by <b>${film.chosenBy}</b></p>
-<div class="fit-box"><${heading} class="fit">${film.title}</${heading}></div>
+${bigTitle(heading, film.title)}
 ${credits(film)}
 </article>
 `;
@@ -55,7 +56,7 @@ export default ({ night, previous, ...page }) => base({
   title: `${night.name} – Friday Night Film Club`,
   top: html`<nav class="back col"><a href="${page.root}"><span aria-hidden="true">←</span> All themes/films</a></nav>`,
   main: html`${night.theme && html`<div class="theme col">
-<div class="fit-box"><h1 class="fit">${night.theme}</h1></div>
+${bigTitle('h1', night.theme)}
 ${night.date && html`<p class="date"><time datetime="${night.date}">${night.shortDate}</time></p>`}
 </div>
 `}${night.films.map((item, i) => band(film(item, page.root, night.theme ? 'h2' : 'h1'), i))}`,

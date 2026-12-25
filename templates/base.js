@@ -15,8 +15,9 @@ export default ({ title, description, url, image, root, head, top, main, previou
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${image}">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="${root}fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;700&family=Anton&family=Six+Caps&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;700&family=Six+Caps&display=swap">
 <link rel="stylesheet" href="${root}style.css">${head}
 </head>
 <body class="sans">
@@ -25,7 +26,6 @@ ${top}
 ${main}
 </main>
 ${previous}
-<script src="${root}fit.js"></script>
 <script src="${root}breakpoints.js"></script>
 </body>
 </html>

@@ -1,3 +1,8 @@
+/* The font for big titles. It is hosted here so that it arrives early. Until it does, titles
+   are blank for up to three seconds, and then use another font. */
+@font-face { font-family: Anton; font-display: block; src: url(fonts/anton-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: Anton; font-display: block; src: url(fonts/anton-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
 /* Reset and base type */
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { -webkit-text-size-adjust: 100%; }
@@ -46,9 +51,20 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
 /* Trim the built-in space above and below large type, so gaps measure true. */
 .fit, .date, .night b { text-box: trim-both cap alphabetic; }
 .fit { font-family: Anton, "League Gothic", Impact, sans-serif; font-weight: 400; text-transform: uppercase; white-space: nowrap; line-height: 1.22; display: block; width: max-content; }
+/* Titles are sized as a percentage of the width of their container (cqw). The numbers come
+   from templates/big-title.js, except the strapline's, which come from strapline.js. */
+.fit-box, .strapline { container-type: inline-size; }
+.fit-box .fit { font-size: calc(var(--size) * 1cqw); margin-left: calc(var(--shift) * 1em); }
+/* The height of Anton's capitals, which text-box trims to. Setting it keeps the page still
+   if another font is showing until Anton arrives. */
+@supports (text-box: trim-both cap alphabetic) { .fit-box .fit { height: .859375em; } }
+/* Lines are centred, even when wider than the page, so any change of font or size
+   grows evenly from the middle. */
+.lines { display: grid; grid-template-columns: 100%; justify-items: center; }
+.lines.small { display: none; }
 .fit + .fit { margin-top: 16px; } /* between the lines of a title */
 /* The index only: the title has a random colour, as title-colour.js sets --title
-   nowhere else, and the strapline contrasts with it. The strapline's lines fill the width of the title, and fit.js sets their size. */
+   nowhere else, and the strapline contrasts with it. */
 .theme { color: var(--title, var(--fg)); }
 .strapline { color: var(--fg); }
 .strapline .fit { font-family: inherit; font-weight: 300; line-height: 1.3; }
@@ -99,6 +115,8 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
   .cast { font-size: 14px; gap: 8px; }
   .masthead { --text: 19px; --label: 12px; }
   .fit + .fit { margin-top: 8px; }
+  .lines.large { display: none; }
+  .lines.small { display: grid; }
   .over { font-size: 15px; }
   .back a { font-size: 14px; }
   .film .cast { padding-bottom: 16px; }
