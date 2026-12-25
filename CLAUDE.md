@@ -183,6 +183,9 @@ The branch `link-film-titles` is kept in case the owner wants to come back to it
 - Preview with the `site` server in `.claude/launch.json` (port 4175), and the mockups with `mockups-poster` (port 4174). Rebuild after every edit. The browser caches hard, so force a refresh.
 - BFI Directors’ 100 Greatest Films of All Time is the longest theme, so it is a good stress test for titles. What We Do in the Shadows (Unconventional vampires) has two directors and Cloud Atlas (Edinburgh in film) has three, which tests the film details.
 - 360px is the narrowest width worth checking.
+- The breakpoints debugger is a bar showing the screen size and current breakpoint. Pressing B shows or hides it, and it starts hidden.
+  - **Real site:** `templates/base.js` already adds it to every page.
+  - **Mockups:** to add it to a page, put `<script src="breakpoints.js"></script>` just before `</body>`. To remove it, delete that line. The page switcher is separate and optional: `<script src="pages.js"></script>`, on the line before. B shows and hides both.
 - Look at the pages as well as measuring them. Measurements alone missed a director's name splitting across two lines.
 
 ### Adding a night
