@@ -53,8 +53,8 @@
           { "file": "bad-education-2.jpg" },
           { "file": "bad-education-11.jpg", "focus": "50% 10%" },
           { "file": "bad-education-4.jpg" },
-          { "file": "bad-education-5.jpg", "focus": "100% 50%" },
-          { "file": "bad-education-6.jpg" }
+          { "file": "bad-education-12.jpg" },
+          { "file": "bad-education-13.jpg", "focus": "50% 0%" }
         ]
       }
     ]

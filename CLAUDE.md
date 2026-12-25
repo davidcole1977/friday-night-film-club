@@ -22,9 +22,6 @@ Take an item off once the owner says it's done. Ask for the details before start
 
 The owner is going through every film's photos and their order, using the `update-film-photos` skill. Take a film off once they are happy with its photos, and take the night off with its last film. At the start of a session, give only the number of films left, not the whole list. Nights are in the same order as on the index.
 
-- **Pedro Almodóvar**
-  - Live Flesh
-  - Bad Education
 - **The most eighties film ever**
   - Caddyshack
   - The Breakfast Club
