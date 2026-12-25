@@ -18,7 +18,7 @@ ul { list-style: none; }
 .row { gap: var(--gap); }
 .stills img { width: 100%; object-fit: cover; object-position: var(--focus, 50% 50%); }
 
-:root { --gap: 8px; --space: clamp(128px, 22vw, 220px); /* between every section, and below the last */ --bg: #0e0c0c; --bg-light: #211d1d; /* behind every second film */ --fg: #ece8de; --dim: #aaa49a; }
+:root { --gap: 8px; --space: clamp(128px, 22vw, 220px); /* between every section, and below the last */ --bg: #0e0c0c; --bg-light: #1a1717; /* behind every second film */ --fg: #ece8de; --dim: #aaa49a; }
 /* The gap between photos and the text below them, between a film title and its
    credits, and between the parts at the top of the index. Set only here, for every page. */
 :root { --title-gap: 48px; }
