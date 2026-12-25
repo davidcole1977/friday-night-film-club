@@ -143,7 +143,7 @@ Some of what the site does isn't obvious from looking at it. All of this is deli
 These are only on the index, and change every time the page loads:
 
 - **The title's colour** goes through 16 colours, nearly all taken from films on the site. They are listed in `site/title-colour.js`.
-- **The four descriptions in the header**, such as "Cult Classics", go through eight sets. They are listed in `site/header-words.js`. Each set has two serious ones, then two irreverent ones.
+- **The four descriptions in the header**, such as "Cult Classics", go through ten sets. They are listed in `site/header-words.js`. Each set has two serious ones, then one that can be either serious or irreverent, then an irreverent one.
 - **Willem Dafoe** replaces the last description on every 15th load, because he keeps turning up on film nights.
 
 The colours and descriptions aren't picked at random each time. Each browser shuffles the list once, then keeps going through it in that order, so everything appears before anything repeats. The order is saved in the browser's local storage. Clearing the site's data, or changing the list, starts a new one. If storage is blocked, the title and header stay the same on every load.
@@ -160,7 +160,7 @@ The colours and descriptions aren't picked at random each time. Each browser shu
 - **The main photo isn't always first** on a night's page. The build puts it in a large space, which may be at the end.
 - **Every second film** on a night has a slightly lighter background, to tell it apart from the one before.
 - **Long titles** can break into different lines on phones.
-- **Phones leave some things out:** the film's length, and one of the header's four descriptions. This is usually the last, but it's the third when Willem Dafoe appears.
+- **Phones leave some things out:** the film's length, and one of the header's four descriptions. This is always the third.
 - **On the index, the photos of a two-film night** are stacked on phones and side by side on larger screens.
 
 ### Loading

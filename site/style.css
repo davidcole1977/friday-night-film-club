@@ -128,8 +128,8 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
   .bill { font-size: 32px; line-height: 1.32; letter-spacing: .04em; }
 }
 /* Four items are too tight on phones, so the length drops out of the film details,
-   and the last pair out of the index's header, or the third if the last is the wildcard. */
+   and the third pair out of the index's header. */
 @media (max-width: 520px) {
-  .film .length, .masthead ul:not(.wildcard) li:last-child, .masthead .wildcard li:nth-child(3) { display: none; }
+  .film .length, .masthead li:nth-child(3) { display: none; }
   .masthead { --text: 14px; }
 }
