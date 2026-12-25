@@ -6,7 +6,7 @@ Website for Friday Night Film Club.
 
 https://davidcole1977.github.io/friday-night-film-club/
 
-Every push to `main` builds the site on GitHub and publishes it. If something in the data is wrong, the build fails and the live site stays as it was: the Actions tab on GitHub shows what to fix.
+Every push to `main` builds the site on GitHub and publishes it, unless it only changes `.md` files or the mockups. If something in the data is wrong, the build fails and the live site stays as it was: the Actions tab on GitHub shows what to fix.
 
 ## Building the site
 
