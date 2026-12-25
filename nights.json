@@ -26,10 +26,10 @@
         "mainStill": { "file": "live-flesh-9.webp" },
         "additionalStills": [
           { "file": "live-flesh-3.jpg" },
-          { "file": "live-flesh-8.jpg" },
           { "file": "live-flesh-2.jpg" },
-          { "file": "live-flesh-10.webp" },
-          { "file": "live-flesh-7.jpg" }
+          { "file": "live-flesh-8.jpg" },
+          { "file": "live-flesh-7.jpg" },
+          { "file": "live-flesh-10.webp" }
         ]
       },
       {
@@ -50,10 +50,10 @@
         "mainStill": { "file": "bad-education-9.jpg", "focus": "50% 0%" },
         "additionalStills": [
           { "file": "bad-education-10.jpg" },
-          { "file": "bad-education-11.jpg", "focus": "50% 10%" },
           { "file": "bad-education-4.jpg" },
-          { "file": "bad-education-12.jpg" },
-          { "file": "bad-education-13.jpg", "focus": "50% 0%" }
+          { "file": "bad-education-11.jpg", "focus": "50% 10%" },
+          { "file": "bad-education-13.jpg", "focus": "50% 0%" },
+          { "file": "bad-education-12.jpg" }
         ]
       }
     ]
@@ -85,10 +85,10 @@
         "mainStill": { "file": "excalibur-11.jpg", "focus": "50% 0%" },
         "additionalStills": [
           { "file": "excalibur-10.jpg" },
-          { "file": "excalibur-7.jpg", "focus": "35% 50%" },
           { "file": "excalibur-9.jpg" },
-          { "file": "excalibur-6.jpg", "focus": "50% 0%" },
-          { "file": "excalibur-5.jpg", "focus": "0% 50%" }
+          { "file": "excalibur-7.jpg", "focus": "35% 50%" },
+          { "file": "excalibur-5.jpg", "focus": "0% 50%" },
+          { "file": "excalibur-6.jpg", "focus": "50% 0%" }
         ]
       },
       {
@@ -143,10 +143,10 @@
         "mainStill": { "file": "aguirre-1.jpg" },
         "additionalStills": [
           { "file": "aguirre-6.jpg" },
-          { "file": "aguirre-8.jpg", "focus": "30% 50%" },
           { "file": "aguirre-4.jpg", "focus": "50% 60%" },
-          { "file": "aguirre-5.jpg", "focus": "50% 20%" },
-          { "file": "aguirre-7.jpg" }
+          { "file": "aguirre-8.jpg", "focus": "30% 50%" },
+          { "file": "aguirre-7.jpg" },
+          { "file": "aguirre-5.jpg", "focus": "50% 20%" }
         ]
       },
       {
@@ -167,10 +167,10 @@
         "mainStill": { "file": "fitzcarraldo-1.jpg" },
         "additionalStills": [
           { "file": "fitzcarraldo-5.jpg", "focus": "38% 50%" },
-          { "file": "fitzcarraldo-8.webp" },
           { "file": "fitzcarraldo-7.jpg", "focus": "0% 50%" },
-          { "file": "fitzcarraldo-9.webp" },
-          { "file": "fitzcarraldo-6.jpg" }
+          { "file": "fitzcarraldo-8.webp" },
+          { "file": "fitzcarraldo-6.jpg" },
+          { "file": "fitzcarraldo-9.webp" }
         ]
       }
     ]
@@ -221,15 +221,11 @@
         },
         "mainStill": { "file": "the-breakfast-club-1.jpg" },
         "additionalStills": [
-          { "file": "the-breakfast-club-2.jpg" },
-          { "file": "the-breakfast-club-3.jpg", "focus": "50% 0%" },
-          { "file": "the-breakfast-club-10.webp" },
-          { "file": "the-breakfast-club-6.jpg", "focus": "15% 50%" },
-          { "file": "the-breakfast-club-8.jpg", "focus": "55% 0%" },
           { "file": "the-breakfast-club-5.jpg", "focus": "50% 0%" },
-          { "file": "the-breakfast-club-4.jpg" },
-          { "file": "the-breakfast-club-7.jpg" },
-          { "file": "the-breakfast-club-9.jpg", "focus": "50% 0%" }
+          { "file": "the-breakfast-club-2.jpg", "focus": "50% 0%" },
+          { "file": "the-breakfast-club-11.jpg" },
+          { "file": "the-breakfast-club-6.jpg", "focus": "15% 50%" },
+          { "file": "the-breakfast-club-4.jpg" }
         ]
       }
     ]
@@ -259,12 +255,12 @@
         ],
         "mainStill": { "file": "maltese-falcon-1.webp", "focus": "50% 12%" },
         "additionalStills": [
-          { "file": "maltese-falcon-7.webp", "focus": "50% 10%" },
           { "file": "maltese-falcon-5.webp" },
-          { "file": "maltese-falcon-3.jpg" },
+          { "file": "maltese-falcon-7.webp", "focus": "50% 10%" },
           { "file": "maltese-falcon-2.jpg" },
-          { "file": "maltese-falcon-6.webp", "focus": "50% 10%" },
-          { "file": "maltese-falcon-4.webp", "focus": "50% 40%" }
+          { "file": "maltese-falcon-3.jpg" },
+          { "file": "maltese-falcon-4.webp", "focus": "50% 40%" },
+          { "file": "maltese-falcon-6.webp", "focus": "50% 10%" }
         ]
       },
       {
@@ -284,12 +280,12 @@
         "mainStill": { "file": "on-the-waterfront-1.jpg", "focus": "50% 15%" },
         "additionalStills": [
           { "file": "on-the-waterfront-8.jpg" },
-          { "file": "on-the-waterfront-9.webp" },
           { "file": "on-the-waterfront-4.jpg", "focus": "50% 5%" },
-          { "file": "on-the-waterfront-2.jpg" },
+          { "file": "on-the-waterfront-9.webp" },
           { "file": "on-the-waterfront-3.jpg" },
-          { "file": "on-the-waterfront-6.webp" },
+          { "file": "on-the-waterfront-2.jpg" },
           { "file": "on-the-waterfront-5.jpg", "focus": "50% 30%" },
+          { "file": "on-the-waterfront-6.webp" },
           { "file": "on-the-waterfront-7.webp", "focus": "50% 0%" }
         ]
       }
@@ -321,12 +317,12 @@
         ],
         "mainStill": { "file": "rear-window-5.webp" },
         "additionalStills": [
-          { "file": "rear-window-9.jpg", "focus": "65% 50%" },
           { "file": "rear-window-7.jpg", "focus": "50% 0%" },
-          { "file": "rear-window-10.jpg", "focus": "50% 0%" },
+          { "file": "rear-window-9.jpg", "focus": "65% 50%" },
           { "file": "rear-window-6.jpg" },
-          { "file": "rear-window-11.jpg", "focus": "55% 50%" },
-          { "file": "rear-window-8.webp", "focus": "50% 40%" }
+          { "file": "rear-window-10.jpg", "focus": "50% 0%" },
+          { "file": "rear-window-8.webp", "focus": "50% 40%" },
+          { "file": "rear-window-11.jpg", "focus": "55% 50%" }
         ]
       },
       {
@@ -380,12 +376,12 @@
         },
         "mainStill": { "file": "berberian-sound-studio-9.jpg" },
         "additionalStills": [
-          { "file": "berberian-sound-studio-7.jpg", "focus": "40% 50%" },
           { "file": "berberian-sound-studio-6.jpg" },
-          { "file": "berberian-sound-studio-11.jpg", "focus": "50% 20%" },
+          { "file": "berberian-sound-studio-7.jpg", "focus": "40% 50%" },
           { "file": "berberian-sound-studio-8.jpg" },
-          { "file": "berberian-sound-studio-10.webp" },
-          { "file": "berberian-sound-studio-5.jpg" }
+          { "file": "berberian-sound-studio-11.jpg", "focus": "50% 20%" },
+          { "file": "berberian-sound-studio-5.jpg" },
+          { "file": "berberian-sound-studio-10.webp" }
         ]
       },
       {
@@ -433,12 +429,12 @@
         "mainStill": { "file": "tron-1.jpg", "focus": "100% 50%" },
         "additionalStills": [
           { "file": "tron-3.webp" },
-          { "file": "tron-2.jpg" },
           { "file": "tron-9.jpg", "focus": "0% 50%" },
-          { "file": "tron-5.webp" },
+          { "file": "tron-2.jpg" },
           { "file": "tron-4.webp", "focus": "60% 50%" },
-          { "file": "tron-6.jpg" },
+          { "file": "tron-5.webp" },
           { "file": "tron-8.webp" },
+          { "file": "tron-6.jpg" },
           { "file": "tron-7.jpg", "focus": "50% 50%" }
         ]
       },
@@ -460,10 +456,10 @@
         "mainStill": { "file": "tron-legacy-1.webp" },
         "additionalStills": [
           { "file": "tron-legacy-2.jpg" },
-          { "file": "tron-legacy-3.jpg" },
           { "file": "tron-legacy-4.jpg" },
-          { "file": "tron-legacy-5.jpg", "focus": "50% 10%" },
-          { "file": "tron-legacy-6.webp" }
+          { "file": "tron-legacy-3.jpg" },
+          { "file": "tron-legacy-6.webp" },
+          { "file": "tron-legacy-5.jpg", "focus": "50% 10%" }
         ]
       }
     ]
@@ -491,12 +487,12 @@
         },
         "mainStill": { "file": "loving-vincent-9.webp", "focus": "50% 25%" },
         "additionalStills": [
-          { "file": "loving-vincent-10.jpg" },
           { "file": "loving-vincent-5.jpg", "focus": "50% 40%" },
-          { "file": "loving-vincent-7.jpg", "focus": "50% 60%" },
+          { "file": "loving-vincent-10.jpg" },
           { "file": "loving-vincent-11.webp" },
-          { "file": "loving-vincent-8.jpg" },
-          { "file": "loving-vincent-6.webp", "focus": "50% 60%" }
+          { "file": "loving-vincent-7.jpg", "focus": "50% 60%" },
+          { "file": "loving-vincent-6.webp", "focus": "50% 60%" },
+          { "file": "loving-vincent-8.jpg" }
         ]
       },
       {
@@ -516,12 +512,12 @@
         },
         "mainStill": { "file": "waking-life-7.jpg" },
         "additionalStills": [
-          { "file": "waking-life-1.jpg", "focus": "50% 30%" },
           { "file": "waking-life-5.jpg", "focus": "40% 50%" },
-          { "file": "waking-life-6.jpg", "focus": "10% 50%" },
+          { "file": "waking-life-1.jpg", "focus": "50% 30%" },
           { "file": "waking-life-10.jpg", "focus": "50% 0%" },
-          { "file": "waking-life-8.webp", "focus": "50% 30%" },
-          { "file": "waking-life-9.jpg" }
+          { "file": "waking-life-6.jpg", "focus": "10% 50%" },
+          { "file": "waking-life-9.jpg" },
+          { "file": "waking-life-8.webp", "focus": "50% 30%" }
         ]
       }
     ]
@@ -871,10 +867,10 @@
         "mainStill": { "file": "what-we-do-in-the-shadows-1.jpg", "focus": "50% 60%" },
         "additionalStills": [
           { "file": "what-we-do-in-the-shadows-2.jpg" },
-          { "file": "what-we-do-in-the-shadows-3.jpg", "focus": "50% 0%" },
           { "file": "what-we-do-in-the-shadows-5.jpg", "focus": "50% 0%" },
-          { "file": "what-we-do-in-the-shadows-6.webp", "focus": "35% 50%" },
-          { "file": "what-we-do-in-the-shadows-4.jpg", "focus": "50% 85%" }
+          { "file": "what-we-do-in-the-shadows-3.jpg", "focus": "50% 0%" },
+          { "file": "what-we-do-in-the-shadows-4.jpg", "focus": "50% 85%" },
+          { "file": "what-we-do-in-the-shadows-6.webp", "focus": "35% 50%" }
         ]
       },
       {
@@ -894,12 +890,12 @@
         },
         "mainStill": { "file": "shadow-of-the-vampire-1.webp", "focus": "50% 90%" },
         "additionalStills": [
-          { "file": "shadow-of-the-vampire-7.jpg", "focus": "50% 0%" },
           { "file": "shadow-of-the-vampire-2.webp", "focus": "35% 50%" },
-          { "file": "shadow-of-the-vampire-3.jpg", "focus": "50% 60%" },
+          { "file": "shadow-of-the-vampire-7.jpg", "focus": "50% 0%" },
           { "file": "shadow-of-the-vampire-6.webp" },
-          { "file": "shadow-of-the-vampire-5.jpg" },
-          { "file": "shadow-of-the-vampire-4.webp", "focus": "50% 50%" }
+          { "file": "shadow-of-the-vampire-3.jpg", "focus": "50% 60%" },
+          { "file": "shadow-of-the-vampire-4.webp", "focus": "50% 50%" },
+          { "file": "shadow-of-the-vampire-5.jpg" }
         ]
       }
     ]
@@ -1972,9 +1968,8 @@
         "mainStill": { "file": "phenomena-1.jpg" },
         "additionalStills": [
           { "file": "phenomena-2.jpg" },
-          { "file": "phenomena-3.webp" },
           { "file": "phenomena-4.webp" },
-          { "file": "phenomena-5.jpg" },
+          { "file": "phenomena-3.webp" },
           { "file": "phenomena-6.jpg" }
         ]
       }

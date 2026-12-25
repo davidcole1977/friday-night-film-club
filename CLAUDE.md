@@ -22,8 +22,6 @@ Take an item off once the owner says it's done. Ask for the details before start
 
 The owner is going through every film's photos and their order, using the `update-film-photos` skill. Take a film off once they are happy with its photos, and take the night off with its last film. At the start of a session, give only the number of films left, not the whole list. Nights are in the same order as on the index.
 
-- **The most eighties film ever**
-  - The Breakfast Club
 - **The golden age of Hollywood**
   - The Maltese Falcon
   - On the Waterfront
@@ -271,6 +269,8 @@ The build decides the rows and where the main still goes, so only the order of t
 
 First agreed on 24 December 2026, then reviewed and settled on 25 December, using `mockups-poster/image-grids.html`. They are set in `LAYOUTS` in `build.js`. The old rule that every film starts with a full-width image has gone.
 
+Later on 25 December, the owner swapped A and B for 6, and mirrored the pairs in 7 (both grids) and 8. Together, these keep the pairs alternating from one film into the next on more nights.
+
 - **4:** changed in the review, so that a pair splits up the two full-width images. The main still goes at the top of A and at the bottom of B, so that the two look different.
 - **5:** the owner tried the full-width image in the middle, but found it too symmetrical. The grids in the table felt more balanced to them.
 - **7:** the owner tried the full-width image on the third row in A and the second in B, but went back to the grids in the table after seeing it on the site. In practice, it works better with the large image at the top or bottom.
@@ -284,13 +284,14 @@ Grids of 6 have no full-width image on purpose. The owner tried six versions wit
 | 3 | Full, 2/5 + 3/5 | 3/5 + 2/5, full |
 | 4 | Full, 3/5 + 2/5, full | Full, 2/5 + 3/5, full |
 | 5 | Full, 2/5 + 3/5, 3/5 + 2/5 | 2/5 + 3/5, 3/5 + 2/5, full |
-| 6 | 3/5 + 2/5, 2/5 + 3/5, 3/5 + 2/5 | 2/5 + 3/5, 3/5 + 2/5, 2/5 + 3/5 |
-| 7 | 2/5 + 3/5, 3/5 + 2/5, 2/5 + 3/5, full | Full, 3/5 + 2/5, 2/5 + 3/5, 3/5 + 2/5 |
-| 8 | 3/5 + 2/5, 2/5 + 3/5, 3/5 + 2/5, 2/5 + 3/5 | – |
+| 6 | 2/5 + 3/5, 3/5 + 2/5, 2/5 + 3/5 | 3/5 + 2/5, 2/5 + 3/5, 3/5 + 2/5 |
+| 7 | 3/5 + 2/5, 2/5 + 3/5, 3/5 + 2/5, full | Full, 2/5 + 3/5, 3/5 + 2/5, 2/5 + 3/5 |
+| 8 | 2/5 + 3/5, 3/5 + 2/5, 2/5 + 3/5, 3/5 + 2/5 | – |
 
 - Films use A. When films on the same night have the same number of images, they take turns: A, B, A.
 - The aim is variety: a fairly even mix across the site of grids that start or end with a large image, and of first pairs that start narrow (2/5) or wide (3/5).
-- The narrow and wide pairs should keep alternating down the whole page, from one film's grid into the next. This is why 5B starts narrow like 5A, and why 8 needs no B. Don't "correct" them.
+- The narrow and wide pairs should keep alternating down the whole page, from one film's grid into the next. This is why 5B starts narrow like 5A, and why 8 needs no B. The owner tried mirroring 5B and changed it back. Don't "correct" them.
+- The pairs always alternate when the second film shows one more image than the first, but not always the other way round. Sir Patrick Stewart (6 then 5) is the only night where they don't. The owner has accepted this for now, so leave it unless they bring it up.
 
 ### Adding or changing stills
 

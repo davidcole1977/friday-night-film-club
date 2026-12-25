@@ -20,9 +20,9 @@ const LAYOUTS = {
   3: [['full', 'two-three'], ['three-two', 'full']],
   4: [['full', 'three-two', 'full'], ['full', 'two-three', 'full']],
   5: [['full', 'two-three', 'three-two'], ['two-three', 'three-two', 'full']],
-  6: [['three-two', 'two-three', 'three-two'], ['two-three', 'three-two', 'two-three']],
-  7: [['two-three', 'three-two', 'two-three', 'full'], ['full', 'three-two', 'two-three', 'three-two']],
-  8: [['three-two', 'two-three', 'three-two', 'two-three']],
+  6: [['two-three', 'three-two', 'two-three'], ['three-two', 'two-three', 'three-two']],
+  7: [['three-two', 'two-three', 'three-two', 'full'], ['full', 'two-three', 'three-two', 'two-three']],
+  8: [['two-three', 'three-two', 'two-three', 'three-two']],
 };
 // A film can list more stills than this, as spares. They are left off the site.
 const MAX_STILLS = Math.max(...Object.keys(LAYOUTS));
