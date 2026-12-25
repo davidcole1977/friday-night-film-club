@@ -541,11 +541,12 @@
         "customCredits": [
           { "label": "Based on the novel by", "people": ["Yasutaka Tsutsui"] }
         ],
-        "mainStill": { "file": "paprika-2.jpg" },
+        "mainStill": { "file": "paprika-5.jpg" },
         "additionalStills": [
-          { "file": "paprika-3.jpg" },
-          { "file": "paprika-1.jpg", "focus": "70% 50%" },
-          { "file": "paprika-4.jpg" }
+          { "file": "paprika-7.jpg", "focus": "100% 50%" },
+          { "file": "paprika-3.jpg", "focus": "50% 0%" },
+          { "file": "paprika-6.webp", "focus": "50% 30%" },
+          { "file": "paprika-1.jpg", "focus": "70% 50%" }
         ]
       },
       {
