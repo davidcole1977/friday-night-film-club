@@ -14,7 +14,7 @@ const HEADER_WORDS = [
   'Creative / Visionaries, Classic / Drama, Questionable / Prosthetics, Argh! / My eyes!',
   'Bold / Visions, Indie / Darlings, Mildly / Problematic, Animatronic / Gophers',
   'Classic / Hollywood, Niche / Subgenres, Double / Feature, Arbitrary / Ratings',
-  'Experimental / Cinema, Dutch / Angles, B / Movies, Grim / AF',
+  'Experimental / Cinema, Dutch / Angles, Trashy / B movies, Grim / AF',
 ];
 
 const pairs = nextInTurn('header-words', HEADER_WORDS).split(', ');
