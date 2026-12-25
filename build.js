@@ -18,7 +18,7 @@ const LAYOUTS = {
   1: [['full']],
   2: [['full', 'full']],
   3: [['full', 'two-three'], ['three-two', 'full']],
-  4: [['three-two', 'full', 'full'], ['full', 'full', 'two-three']],
+  4: [['full', 'three-two', 'full'], ['full', 'two-three', 'full']],
   5: [['full', 'two-three', 'three-two'], ['two-three', 'three-two', 'full']],
   6: [['three-two', 'two-three', 'three-two'], ['two-three', 'three-two', 'two-three']],
   7: [['two-three', 'three-two', 'two-three', 'full'], ['full', 'three-two', 'two-three', 'three-two']],
@@ -35,12 +35,13 @@ function arrangeRows(stills, layouts) {
   }));
 }
 
-// Where a film's main still goes: at full width if the layout starts or ends that way,
-// or else in the wide slot of the first row.
-function mainPosition(layouts, count) {
-  if (layouts[0] === 'full') return 0;
-  if (layouts.at(-1) === 'full') return count - 1;
-  return layouts[0] === 'two-three' ? 1 : 0;
+// Where a film's main still goes: at full width if the layout has a full-width row, or
+// else in the wide slot of the first row. If there are two full-width rows, layout A
+// uses the first and B the last, so that the two look different.
+function mainPosition(layouts, isB) {
+  const row = isB ? layouts.lastIndexOf('full') : layouts.indexOf('full');
+  if (row === -1) return layouts[0] === 'two-three' ? 1 : 0;
+  return layouts.slice(0, row).reduce((slots, layout) => slots + (layout === 'full' ? 1 : 2), 0);
 }
 
 // Films use layout A. When several on the same night show the same number of stills,
@@ -52,8 +53,9 @@ function arrangeFilms(films) {
     const count = stills.length + 1;
     const turn = used[count] ?? 0;
     used[count] = turn + 1;
-    const layouts = LAYOUTS[count][turn % LAYOUTS[count].length];
-    stills.splice(mainPosition(layouts, count), 0, film.mainStill);
+    const index = turn % LAYOUTS[count].length;
+    const layouts = LAYOUTS[count][index];
+    stills.splice(mainPosition(layouts, index === 1), 0, film.mainStill);
     return { ...film, stills, rows: arrangeRows(stills, layouts) };
   });
 }

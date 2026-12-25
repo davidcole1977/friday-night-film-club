@@ -4,21 +4,43 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Image grids – Friday Night Film Club</title>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;700&family=Anton&family=Six+Caps&display=swap">
 <link rel="stylesheet" href="style.css">
+<style>
+/* One image grid per cell. In two columns, A is on the left and B on the right. */
+.grids { display: grid; gap: 48px; padding-block: var(--edge); }
+.grids .film { margin-top: 0; }
+.grids .over { padding-top: 16px; } /* closer to its own image grid than to the next */
+.grids .no-b, .grids .no-b + .film { grid-column: 1; } /* leaves the right column empty when there is no B */
+@media (min-width: 1200px) { .grids { grid-template-columns: 1fr 1fr; } }
+</style>
 </head>
 <body class="sans">
-<nav class="back col"><a href="index.html"><span aria-hidden="true">←</span> All themes</a></nav>
-<main>
-<div class="theme col">
-<div class="fit-box"><h1 class="fit">The most eighties film ever</h1></div>
-<p class="date"><time datetime="2026-10-16">16.10.26</time></p>
+<main class="grids col">
+<!-- 1 image -->
+<article id="images-1" class="film no-b">
+<div class="stills">
+  <div class="row full">
+    <img src="images/the-breakfast-club-1.jpg" alt="">
+  </div>
 </div>
+<p class="over"><b>One image</b></p>
+</article>
+
+<!-- 2 images -->
+<article id="images-2" class="film no-b">
+<div class="stills">
+  <div class="row full">
+    <img src="images/the-breakfast-club-1.jpg" alt="">
+  </div>
+  <div class="row full">
+    <img src="images/the-breakfast-club-5.jpg" alt="" style="--focus:50% 0%">
+  </div>
+</div>
+<p class="over"><b>Two images</b></p>
+</article>
 
 <!-- 3 images -->
-<article id="images-3" class="film col" style="--c:#e8b5c6">
-<ul class="cast"><li><small>Director</small>John Hughes</li><li><small>Year</small>1985</li><li><small>Country</small>USA</li><li class="length"><small>Length</small>97 min</li></ul>
+<article id="images-3" class="film">
 <div class="stills">
   <div class="row full">
     <img src="images/the-breakfast-club-1.jpg" alt="">
@@ -28,14 +50,11 @@
     <img src="images/the-breakfast-club-3.jpg" alt="" style="--focus:50% 0%">
   </div>
 </div>
-<p class="over">Selected by <b>David Cole</b></p>
-<div class="fit-box"><h2 class="fit">Three images: A</h2></div>
-<p class="bill"><span class="group"><span><i>A film<br>by</i>John Hughes</span> “The Breakfast Club”</span><wbr><span><i>With</i>Emilio Estevez</span><wbr><span>Paul Gleason</span><wbr><span>Anthony Michael Hall</span><wbr><span>Judd Nelson</span><wbr><span>Molly Ringwald</span><wbr><span>Ally Sheedy</span><wbr><span><i>Screenplay<br>by</i>John Hughes</span><wbr><span><i>Director of<br>photography</i>Thomas Del Ruth</span><wbr><span><i>Edited<br>by</i>Dede Allen</span><wbr><span><i>Music<br>by</i>Keith Forsey</span><wbr><span><i>Directed<br>by</i>John Hughes</span></p>
+<p class="over"><b>Three images: A</b></p>
 </article>
 
 <!-- 3 images, full width at the bottom -->
-<article id="images-3b" class="film col" style="--c:#e8b5c6">
-<ul class="cast"><li><small>Director</small>John Hughes</li><li><small>Year</small>1985</li><li><small>Country</small>USA</li><li class="length"><small>Length</small>97 min</li></ul>
+<article id="images-3b" class="film">
 <div class="stills">
   <div class="row three-two">
     <img src="images/the-breakfast-club-3.jpg" alt="" style="--focus:50% 0%">
@@ -45,38 +64,29 @@
     <img src="images/the-breakfast-club-1.jpg" alt="">
   </div>
 </div>
-<p class="over">Selected by <b>David Cole</b></p>
-<div class="fit-box"><h2 class="fit">Three images: B</h2></div>
-<p class="bill"><span class="group"><span><i>A film<br>by</i>John Hughes</span> “The Breakfast Club”</span><wbr><span><i>With</i>Emilio Estevez</span><wbr><span>Paul Gleason</span><wbr><span>Anthony Michael Hall</span><wbr><span>Judd Nelson</span><wbr><span>Molly Ringwald</span><wbr><span>Ally Sheedy</span><wbr><span><i>Screenplay<br>by</i>John Hughes</span><wbr><span><i>Director of<br>photography</i>Thomas Del Ruth</span><wbr><span><i>Edited<br>by</i>Dede Allen</span><wbr><span><i>Music<br>by</i>Keith Forsey</span><wbr><span><i>Directed<br>by</i>John Hughes</span></p>
+<p class="over"><b>Three images: B</b></p>
 </article>
 
-<!-- 4 images, full width at the bottom -->
-<article id="images-4c" class="film col" style="--c:#e8b5c6">
-<ul class="cast"><li><small>Director</small>John Hughes</li><li><small>Year</small>1985</li><li><small>Country</small>USA</li><li class="length"><small>Length</small>97 min</li></ul>
+<!-- 4 images, pair in the middle, three-two -->
+<article id="images-4c" class="film">
 <div class="stills">
+  <div class="row full">
+    <img src="images/the-breakfast-club-1.jpg" alt="">
+  </div>
   <div class="row three-two">
     <img src="images/the-breakfast-club-3.jpg" alt="" style="--focus:50% 0%">
     <img src="images/the-breakfast-club-2.jpg" alt="">
-  </div>
-  <div class="row full">
-    <img src="images/the-breakfast-club-1.jpg" alt="">
   </div>
   <div class="row full">
     <img src="images/the-breakfast-club-5.jpg" alt="" style="--focus:50% 0%">
   </div>
 </div>
-<p class="over">Selected by <b>David Cole</b></p>
-<div class="fit-box"><h2 class="fit">Four images: A</h2></div>
-<p class="bill"><span class="group"><span><i>A film<br>by</i>John Hughes</span> “The Breakfast Club”</span><wbr><span><i>With</i>Emilio Estevez</span><wbr><span>Paul Gleason</span><wbr><span>Anthony Michael Hall</span><wbr><span>Judd Nelson</span><wbr><span>Molly Ringwald</span><wbr><span>Ally Sheedy</span><wbr><span><i>Screenplay<br>by</i>John Hughes</span><wbr><span><i>Director of<br>photography</i>Thomas Del Ruth</span><wbr><span><i>Edited<br>by</i>Dede Allen</span><wbr><span><i>Music<br>by</i>Keith Forsey</span><wbr><span><i>Directed<br>by</i>John Hughes</span></p>
+<p class="over"><b>Four images: A</b></p>
 </article>
 
-<!-- 4 images, full width at the top -->
-<article id="images-4b" class="film col" style="--c:#e8b5c6">
-<ul class="cast"><li><small>Director</small>John Hughes</li><li><small>Year</small>1985</li><li><small>Country</small>USA</li><li class="length"><small>Length</small>97 min</li></ul>
+<!-- 4 images, pair in the middle, two-three -->
+<article id="images-4b2" class="film">
 <div class="stills">
-  <div class="row full">
-    <img src="images/the-breakfast-club-1.jpg" alt="">
-  </div>
   <div class="row full">
     <img src="images/the-breakfast-club-5.jpg" alt="" style="--focus:50% 0%">
   </div>
@@ -84,15 +94,15 @@
     <img src="images/the-breakfast-club-2.jpg" alt="">
     <img src="images/the-breakfast-club-3.jpg" alt="" style="--focus:50% 0%">
   </div>
+  <div class="row full">
+    <img src="images/the-breakfast-club-1.jpg" alt="">
+  </div>
 </div>
-<p class="over">Selected by <b>David Cole</b></p>
-<div class="fit-box"><h2 class="fit">Four images: B</h2></div>
-<p class="bill"><span class="group"><span><i>A film<br>by</i>John Hughes</span> “The Breakfast Club”</span><wbr><span><i>With</i>Emilio Estevez</span><wbr><span>Paul Gleason</span><wbr><span>Anthony Michael Hall</span><wbr><span>Judd Nelson</span><wbr><span>Molly Ringwald</span><wbr><span>Ally Sheedy</span><wbr><span><i>Screenplay<br>by</i>John Hughes</span><wbr><span><i>Director of<br>photography</i>Thomas Del Ruth</span><wbr><span><i>Edited<br>by</i>Dede Allen</span><wbr><span><i>Music<br>by</i>Keith Forsey</span><wbr><span><i>Directed<br>by</i>John Hughes</span></p>
+<p class="over"><b>Four images: B</b></p>
 </article>
 
 <!-- 5 images -->
-<article id="images-5" class="film col" style="--c:#e8b5c6">
-<ul class="cast"><li><small>Director</small>John Hughes</li><li><small>Year</small>1985</li><li><small>Country</small>USA</li><li class="length"><small>Length</small>97 min</li></ul>
+<article id="images-5" class="film">
 <div class="stills">
   <div class="row full">
     <img src="images/the-breakfast-club-1.jpg" alt="">
@@ -106,14 +116,11 @@
     <img src="images/the-breakfast-club-6.jpg" alt="" style="--focus:15% 50%">
   </div>
 </div>
-<p class="over">Selected by <b>David Cole</b></p>
-<div class="fit-box"><h2 class="fit">Five images: A</h2></div>
-<p class="bill"><span class="group"><span><i>A film<br>by</i>John Hughes</span> “The Breakfast Club”</span><wbr><span><i>With</i>Emilio Estevez</span><wbr><span>Paul Gleason</span><wbr><span>Anthony Michael Hall</span><wbr><span>Judd Nelson</span><wbr><span>Molly Ringwald</span><wbr><span>Ally Sheedy</span><wbr><span><i>Screenplay<br>by</i>John Hughes</span><wbr><span><i>Director of<br>photography</i>Thomas Del Ruth</span><wbr><span><i>Edited<br>by</i>Dede Allen</span><wbr><span><i>Music<br>by</i>Keith Forsey</span><wbr><span><i>Directed<br>by</i>John Hughes</span></p>
+<p class="over"><b>Five images: A</b></p>
 </article>
 
 <!-- 5 images, full width at the bottom -->
-<article id="images-5c" class="film col" style="--c:#e8b5c6">
-<ul class="cast"><li><small>Director</small>John Hughes</li><li><small>Year</small>1985</li><li><small>Country</small>USA</li><li class="length"><small>Length</small>97 min</li></ul>
+<article id="images-5c" class="film">
 <div class="stills">
   <div class="row two-three">
     <img src="images/the-breakfast-club-2.jpg" alt="">
@@ -127,14 +134,11 @@
     <img src="images/the-breakfast-club-1.jpg" alt="">
   </div>
 </div>
-<p class="over">Selected by <b>David Cole</b></p>
-<div class="fit-box"><h2 class="fit">Five images: B</h2></div>
-<p class="bill"><span class="group"><span><i>A film<br>by</i>John Hughes</span> “The Breakfast Club”</span><wbr><span><i>With</i>Emilio Estevez</span><wbr><span>Paul Gleason</span><wbr><span>Anthony Michael Hall</span><wbr><span>Judd Nelson</span><wbr><span>Molly Ringwald</span><wbr><span>Ally Sheedy</span><wbr><span><i>Screenplay<br>by</i>John Hughes</span><wbr><span><i>Director of<br>photography</i>Thomas Del Ruth</span><wbr><span><i>Edited<br>by</i>Dede Allen</span><wbr><span><i>Music<br>by</i>Keith Forsey</span><wbr><span><i>Directed<br>by</i>John Hughes</span></p>
+<p class="over"><b>Five images: B</b></p>
 </article>
 
 <!-- 6 images, no full width, rows flipped -->
-<article id="images-6f" class="film col" style="--c:#e8b5c6">
-<ul class="cast"><li><small>Director</small>John Hughes</li><li><small>Year</small>1985</li><li><small>Country</small>USA</li><li class="length"><small>Length</small>97 min</li></ul>
+<article id="images-6f" class="film">
 <div class="stills">
   <div class="row three-two">
     <img src="images/the-breakfast-club-3.jpg" alt="" style="--focus:50% 0%">
@@ -149,158 +153,11 @@
     <img src="images/the-breakfast-club-4.jpg" alt="">
   </div>
 </div>
-<p class="over">Selected by <b>David Cole</b></p>
-<div class="fit-box"><h2 class="fit">Six images: A</h2></div>
-<p class="bill"><span class="group"><span><i>A film<br>by</i>John Hughes</span> “The Breakfast Club”</span><wbr><span><i>With</i>Emilio Estevez</span><wbr><span>Paul Gleason</span><wbr><span>Anthony Michael Hall</span><wbr><span>Judd Nelson</span><wbr><span>Molly Ringwald</span><wbr><span>Ally Sheedy</span><wbr><span><i>Screenplay<br>by</i>John Hughes</span><wbr><span><i>Director of<br>photography</i>Thomas Del Ruth</span><wbr><span><i>Edited<br>by</i>Dede Allen</span><wbr><span><i>Music<br>by</i>Keith Forsey</span><wbr><span><i>Directed<br>by</i>John Hughes</span></p>
-</article>
-
-<!-- 6 images, full width in rows 1 and 2 -->
-<article id="images-6a1" class="film col" style="--c:#e8b5c6">
-<ul class="cast"><li><small>Director</small>John Hughes</li><li><small>Year</small>1985</li><li><small>Country</small>USA</li><li class="length"><small>Length</small>97 min</li></ul>
-<div class="stills">
-  <div class="row full">
-    <img src="images/the-breakfast-club-1.jpg" alt="">
-  </div>
-  <div class="row full">
-    <img src="images/the-breakfast-club-5.jpg" alt="" style="--focus:50% 0%">
-  </div>
-  <div class="row three-two">
-    <img src="images/the-breakfast-club-3.jpg" alt="" style="--focus:50% 0%">
-    <img src="images/the-breakfast-club-2.jpg" alt="">
-  </div>
-  <div class="row two-three">
-    <img src="images/the-breakfast-club-6.jpg" alt="" style="--focus:15% 50%">
-    <img src="images/the-breakfast-club-9.jpg" alt="" style="--focus:50% 0%">
-  </div>
-</div>
-<p class="over">Selected by <b>David Cole</b></p>
-<div class="fit-box"><h2 class="fit">Six images: A1</h2></div>
-<p class="bill"><span class="group"><span><i>A film<br>by</i>John Hughes</span> “The Breakfast Club”</span><wbr><span><i>With</i>Emilio Estevez</span><wbr><span>Paul Gleason</span><wbr><span>Anthony Michael Hall</span><wbr><span>Judd Nelson</span><wbr><span>Molly Ringwald</span><wbr><span>Ally Sheedy</span><wbr><span><i>Screenplay<br>by</i>John Hughes</span><wbr><span><i>Director of<br>photography</i>Thomas Del Ruth</span><wbr><span><i>Edited<br>by</i>Dede Allen</span><wbr><span><i>Music<br>by</i>Keith Forsey</span><wbr><span><i>Directed<br>by</i>John Hughes</span></p>
-</article>
-
-<!-- 6 images, full width in rows 1 and 3 -->
-<article id="images-6a2" class="film col" style="--c:#e8b5c6">
-<ul class="cast"><li><small>Director</small>John Hughes</li><li><small>Year</small>1985</li><li><small>Country</small>USA</li><li class="length"><small>Length</small>97 min</li></ul>
-<div class="stills">
-  <div class="row full">
-    <img src="images/the-breakfast-club-1.jpg" alt="">
-  </div>
-  <div class="row three-two">
-    <img src="images/the-breakfast-club-3.jpg" alt="" style="--focus:50% 0%">
-    <img src="images/the-breakfast-club-2.jpg" alt="">
-  </div>
-  <div class="row full">
-    <img src="images/the-breakfast-club-5.jpg" alt="" style="--focus:50% 0%">
-  </div>
-  <div class="row two-three">
-    <img src="images/the-breakfast-club-6.jpg" alt="" style="--focus:15% 50%">
-    <img src="images/the-breakfast-club-9.jpg" alt="" style="--focus:50% 0%">
-  </div>
-</div>
-<p class="over">Selected by <b>David Cole</b></p>
-<div class="fit-box"><h2 class="fit">Six images: A2</h2></div>
-<p class="bill"><span class="group"><span><i>A film<br>by</i>John Hughes</span> “The Breakfast Club”</span><wbr><span><i>With</i>Emilio Estevez</span><wbr><span>Paul Gleason</span><wbr><span>Anthony Michael Hall</span><wbr><span>Judd Nelson</span><wbr><span>Molly Ringwald</span><wbr><span>Ally Sheedy</span><wbr><span><i>Screenplay<br>by</i>John Hughes</span><wbr><span><i>Director of<br>photography</i>Thomas Del Ruth</span><wbr><span><i>Edited<br>by</i>Dede Allen</span><wbr><span><i>Music<br>by</i>Keith Forsey</span><wbr><span><i>Directed<br>by</i>John Hughes</span></p>
-</article>
-
-<!-- 6 images, full width in rows 1 and 4 -->
-<article id="images-6a3" class="film col" style="--c:#e8b5c6">
-<ul class="cast"><li><small>Director</small>John Hughes</li><li><small>Year</small>1985</li><li><small>Country</small>USA</li><li class="length"><small>Length</small>97 min</li></ul>
-<div class="stills">
-  <div class="row full">
-    <img src="images/the-breakfast-club-1.jpg" alt="">
-  </div>
-  <div class="row three-two">
-    <img src="images/the-breakfast-club-3.jpg" alt="" style="--focus:50% 0%">
-    <img src="images/the-breakfast-club-2.jpg" alt="">
-  </div>
-  <div class="row two-three">
-    <img src="images/the-breakfast-club-6.jpg" alt="" style="--focus:15% 50%">
-    <img src="images/the-breakfast-club-9.jpg" alt="" style="--focus:50% 0%">
-  </div>
-  <div class="row full">
-    <img src="images/the-breakfast-club-5.jpg" alt="" style="--focus:50% 0%">
-  </div>
-</div>
-<p class="over">Selected by <b>David Cole</b></p>
-<div class="fit-box"><h2 class="fit">Six images: A3</h2></div>
-<p class="bill"><span class="group"><span><i>A film<br>by</i>John Hughes</span> “The Breakfast Club”</span><wbr><span><i>With</i>Emilio Estevez</span><wbr><span>Paul Gleason</span><wbr><span>Anthony Michael Hall</span><wbr><span>Judd Nelson</span><wbr><span>Molly Ringwald</span><wbr><span>Ally Sheedy</span><wbr><span><i>Screenplay<br>by</i>John Hughes</span><wbr><span><i>Director of<br>photography</i>Thomas Del Ruth</span><wbr><span><i>Edited<br>by</i>Dede Allen</span><wbr><span><i>Music<br>by</i>Keith Forsey</span><wbr><span><i>Directed<br>by</i>John Hughes</span></p>
-</article>
-
-<!-- 6 images, full width in rows 2 and 3 -->
-<article id="images-6a4" class="film col" style="--c:#e8b5c6">
-<ul class="cast"><li><small>Director</small>John Hughes</li><li><small>Year</small>1985</li><li><small>Country</small>USA</li><li class="length"><small>Length</small>97 min</li></ul>
-<div class="stills">
-  <div class="row three-two">
-    <img src="images/the-breakfast-club-3.jpg" alt="" style="--focus:50% 0%">
-    <img src="images/the-breakfast-club-2.jpg" alt="">
-  </div>
-  <div class="row full">
-    <img src="images/the-breakfast-club-1.jpg" alt="">
-  </div>
-  <div class="row full">
-    <img src="images/the-breakfast-club-5.jpg" alt="" style="--focus:50% 0%">
-  </div>
-  <div class="row two-three">
-    <img src="images/the-breakfast-club-6.jpg" alt="" style="--focus:15% 50%">
-    <img src="images/the-breakfast-club-9.jpg" alt="" style="--focus:50% 0%">
-  </div>
-</div>
-<p class="over">Selected by <b>David Cole</b></p>
-<div class="fit-box"><h2 class="fit">Six images: A4</h2></div>
-<p class="bill"><span class="group"><span><i>A film<br>by</i>John Hughes</span> “The Breakfast Club”</span><wbr><span><i>With</i>Emilio Estevez</span><wbr><span>Paul Gleason</span><wbr><span>Anthony Michael Hall</span><wbr><span>Judd Nelson</span><wbr><span>Molly Ringwald</span><wbr><span>Ally Sheedy</span><wbr><span><i>Screenplay<br>by</i>John Hughes</span><wbr><span><i>Director of<br>photography</i>Thomas Del Ruth</span><wbr><span><i>Edited<br>by</i>Dede Allen</span><wbr><span><i>Music<br>by</i>Keith Forsey</span><wbr><span><i>Directed<br>by</i>John Hughes</span></p>
-</article>
-
-<!-- 6 images, full width in rows 2 and 4 -->
-<article id="images-6a5" class="film col" style="--c:#e8b5c6">
-<ul class="cast"><li><small>Director</small>John Hughes</li><li><small>Year</small>1985</li><li><small>Country</small>USA</li><li class="length"><small>Length</small>97 min</li></ul>
-<div class="stills">
-  <div class="row three-two">
-    <img src="images/the-breakfast-club-3.jpg" alt="" style="--focus:50% 0%">
-    <img src="images/the-breakfast-club-2.jpg" alt="">
-  </div>
-  <div class="row full">
-    <img src="images/the-breakfast-club-1.jpg" alt="">
-  </div>
-  <div class="row two-three">
-    <img src="images/the-breakfast-club-6.jpg" alt="" style="--focus:15% 50%">
-    <img src="images/the-breakfast-club-9.jpg" alt="" style="--focus:50% 0%">
-  </div>
-  <div class="row full">
-    <img src="images/the-breakfast-club-5.jpg" alt="" style="--focus:50% 0%">
-  </div>
-</div>
-<p class="over">Selected by <b>David Cole</b></p>
-<div class="fit-box"><h2 class="fit">Six images: A5</h2></div>
-<p class="bill"><span class="group"><span><i>A film<br>by</i>John Hughes</span> “The Breakfast Club”</span><wbr><span><i>With</i>Emilio Estevez</span><wbr><span>Paul Gleason</span><wbr><span>Anthony Michael Hall</span><wbr><span>Judd Nelson</span><wbr><span>Molly Ringwald</span><wbr><span>Ally Sheedy</span><wbr><span><i>Screenplay<br>by</i>John Hughes</span><wbr><span><i>Director of<br>photography</i>Thomas Del Ruth</span><wbr><span><i>Edited<br>by</i>Dede Allen</span><wbr><span><i>Music<br>by</i>Keith Forsey</span><wbr><span><i>Directed<br>by</i>John Hughes</span></p>
-</article>
-
-<!-- 6 images, full width in rows 3 and 4 -->
-<article id="images-6a6" class="film col" style="--c:#e8b5c6">
-<ul class="cast"><li><small>Director</small>John Hughes</li><li><small>Year</small>1985</li><li><small>Country</small>USA</li><li class="length"><small>Length</small>97 min</li></ul>
-<div class="stills">
-  <div class="row three-two">
-    <img src="images/the-breakfast-club-3.jpg" alt="" style="--focus:50% 0%">
-    <img src="images/the-breakfast-club-2.jpg" alt="">
-  </div>
-  <div class="row two-three">
-    <img src="images/the-breakfast-club-6.jpg" alt="" style="--focus:15% 50%">
-    <img src="images/the-breakfast-club-9.jpg" alt="" style="--focus:50% 0%">
-  </div>
-  <div class="row full">
-    <img src="images/the-breakfast-club-1.jpg" alt="">
-  </div>
-  <div class="row full">
-    <img src="images/the-breakfast-club-5.jpg" alt="" style="--focus:50% 0%">
-  </div>
-</div>
-<p class="over">Selected by <b>David Cole</b></p>
-<div class="fit-box"><h2 class="fit">Six images: A6</h2></div>
-<p class="bill"><span class="group"><span><i>A film<br>by</i>John Hughes</span> “The Breakfast Club”</span><wbr><span><i>With</i>Emilio Estevez</span><wbr><span>Paul Gleason</span><wbr><span>Anthony Michael Hall</span><wbr><span>Judd Nelson</span><wbr><span>Molly Ringwald</span><wbr><span>Ally Sheedy</span><wbr><span><i>Screenplay<br>by</i>John Hughes</span><wbr><span><i>Director of<br>photography</i>Thomas Del Ruth</span><wbr><span><i>Edited<br>by</i>Dede Allen</span><wbr><span><i>Music<br>by</i>Keith Forsey</span><wbr><span><i>Directed<br>by</i>John Hughes</span></p>
+<p class="over"><b>Six images: A</b></p>
 </article>
 
 <!-- 6 images, no full width -->
-<article id="images-6e" class="film col" style="--c:#e8b5c6">
-<ul class="cast"><li><small>Director</small>John Hughes</li><li><small>Year</small>1985</li><li><small>Country</small>USA</li><li class="length"><small>Length</small>97 min</li></ul>
+<article id="images-6e" class="film">
 <div class="stills">
   <div class="row two-three">
     <img src="images/the-breakfast-club-2.jpg" alt="">
@@ -315,14 +172,11 @@
     <img src="images/the-breakfast-club-10.webp" alt="" style="--focus:50% 0%">
   </div>
 </div>
-<p class="over">Selected by <b>David Cole</b></p>
-<div class="fit-box"><h2 class="fit">Six images: B</h2></div>
-<p class="bill"><span class="group"><span><i>A film<br>by</i>John Hughes</span> “The Breakfast Club”</span><wbr><span><i>With</i>Emilio Estevez</span><wbr><span>Paul Gleason</span><wbr><span>Anthony Michael Hall</span><wbr><span>Judd Nelson</span><wbr><span>Molly Ringwald</span><wbr><span>Ally Sheedy</span><wbr><span><i>Screenplay<br>by</i>John Hughes</span><wbr><span><i>Director of<br>photography</i>Thomas Del Ruth</span><wbr><span><i>Edited<br>by</i>Dede Allen</span><wbr><span><i>Music<br>by</i>Keith Forsey</span><wbr><span><i>Directed<br>by</i>John Hughes</span></p>
+<p class="over"><b>Six images: B</b></p>
 </article>
 
-<!-- 7 images, full width at bottom -->
-<article id="images-7d" class="film col" style="--c:#e8b5c6">
-<ul class="cast"><li><small>Director</small>John Hughes</li><li><small>Year</small>1985</li><li><small>Country</small>USA</li><li class="length"><small>Length</small>97 min</li></ul>
+<!-- 7 images, full width at the bottom -->
+<article id="images-7a" class="film">
 <div class="stills">
   <div class="row two-three">
     <img src="images/the-breakfast-club-2.jpg" alt="">
@@ -340,14 +194,11 @@
     <img src="images/the-breakfast-club-1.jpg" alt="">
   </div>
 </div>
-<p class="over">Selected by <b>David Cole</b></p>
-<div class="fit-box"><h2 class="fit">Seven images: A</h2></div>
-<p class="bill"><span class="group"><span><i>A film<br>by</i>John Hughes</span> “The Breakfast Club”</span><wbr><span><i>With</i>Emilio Estevez</span><wbr><span>Paul Gleason</span><wbr><span>Anthony Michael Hall</span><wbr><span>Judd Nelson</span><wbr><span>Molly Ringwald</span><wbr><span>Ally Sheedy</span><wbr><span><i>Screenplay<br>by</i>John Hughes</span><wbr><span><i>Director of<br>photography</i>Thomas Del Ruth</span><wbr><span><i>Edited<br>by</i>Dede Allen</span><wbr><span><i>Music<br>by</i>Keith Forsey</span><wbr><span><i>Directed<br>by</i>John Hughes</span></p>
+<p class="over"><b>Seven images: A</b></p>
 </article>
 
-<!-- 7 images -->
-<article id="images-7" class="film col" style="--c:#e8b5c6">
-<ul class="cast"><li><small>Director</small>John Hughes</li><li><small>Year</small>1985</li><li><small>Country</small>USA</li><li class="length"><small>Length</small>97 min</li></ul>
+<!-- 7 images, full width at the top -->
+<article id="images-7b" class="film">
 <div class="stills">
   <div class="row full">
     <img src="images/the-breakfast-club-1.jpg" alt="">
@@ -365,14 +216,11 @@
     <img src="images/the-breakfast-club-4.jpg" alt="">
   </div>
 </div>
-<p class="over">Selected by <b>David Cole</b></p>
-<div class="fit-box"><h2 class="fit">Seven images: B</h2></div>
-<p class="bill"><span class="group"><span><i>A film<br>by</i>John Hughes</span> “The Breakfast Club”</span><wbr><span><i>With</i>Emilio Estevez</span><wbr><span>Paul Gleason</span><wbr><span>Anthony Michael Hall</span><wbr><span>Judd Nelson</span><wbr><span>Molly Ringwald</span><wbr><span>Ally Sheedy</span><wbr><span><i>Screenplay<br>by</i>John Hughes</span><wbr><span><i>Director of<br>photography</i>Thomas Del Ruth</span><wbr><span><i>Edited<br>by</i>Dede Allen</span><wbr><span><i>Music<br>by</i>Keith Forsey</span><wbr><span><i>Directed<br>by</i>John Hughes</span></p>
+<p class="over"><b>Seven images: B</b></p>
 </article>
 
 <!-- 8 images -->
-<article id="images-8" class="film col" style="--c:#e8b5c6">
-<ul class="cast"><li><small>Director</small>John Hughes</li><li><small>Year</small>1985</li><li><small>Country</small>USA</li><li class="length"><small>Length</small>97 min</li></ul>
+<article id="images-8" class="film">
 <div class="stills">
   <div class="row three-two">
     <img src="images/the-breakfast-club-3.jpg" alt="" style="--focus:50% 0%">
@@ -391,16 +239,9 @@
     <img src="images/the-breakfast-club-1.jpg" alt="">
   </div>
 </div>
-<p class="over">Selected by <b>David Cole</b></p>
-<div class="fit-box"><h2 class="fit">Eight images</h2></div>
-<p class="bill"><span class="group"><span><i>A film<br>by</i>John Hughes</span> “The Breakfast Club”</span><wbr><span><i>With</i>Emilio Estevez</span><wbr><span>Paul Gleason</span><wbr><span>Anthony Michael Hall</span><wbr><span>Judd Nelson</span><wbr><span>Molly Ringwald</span><wbr><span>Ally Sheedy</span><wbr><span><i>Screenplay<br>by</i>John Hughes</span><wbr><span><i>Director of<br>photography</i>Thomas Del Ruth</span><wbr><span><i>Edited<br>by</i>Dede Allen</span><wbr><span><i>Music<br>by</i>Keith Forsey</span><wbr><span><i>Directed<br>by</i>John Hughes</span></p>
+<p class="over"><b>Eight images</b></p>
 </article>
 </main>
-<footer class="end col"><a class="night" href="tron.html">Previous theme <b>Tron</b></a>
-<p class="bill"><span>Friday Night Film Club</span> <i>presents</i> <span>Two Eejits</span> <i>in</i> <span>Every Second Friday</span></p>
-<ul class="badges"><li><b>2</b><span>Two eejits<br>strongly cautioned</span></li><li><b>FNFC</b><span>Friday Night<br>Film Club</span></li><li><span>Challenging, cult, art house<br>or just slightly crap</span></li></ul></footer>
-<script src="fit.js"></script>
-<script src="pages.js"></script>
 <script src="breakpoints.js"></script>
 </body>
 </html>

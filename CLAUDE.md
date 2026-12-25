@@ -257,7 +257,7 @@ The templates already do this; keep it if you change them.
 ### Main still
 
 - It is the film's image on the index, and the first film's is the link preview image, so choose a strong one. It should suit full width too: at least 1280px wide.
-- On the night page it goes in the first slot if that is full width, or else the last slot if that is. Layouts for 6 and 8 have no full-width slot, so it goes in the 3/5 slot of the first row.
+- On the night page it goes in the full-width slot. If there are two, A uses the first and B the last. Layouts for 6 and 8 have no full-width slot, so it goes in the 3/5 slot of the first row.
 - The additional stills fill the other slots in order.
 
 ### Rows
@@ -272,16 +272,20 @@ The build decides the rows and where the main still goes, so only the order of t
 
 ### Layout by number of images
 
-Agreed on 24 December 2026, using `mockups-poster/image-grids.html`, and set in `LAYOUTS` in `build.js`. The old rule that every film starts with a full-width image has gone.
+First agreed on 24 December 2026, then reviewed and settled on 25 December, using `mockups-poster/image-grids.html`. They are set in `LAYOUTS` in `build.js`. The old rule that every film starts with a full-width image has gone.
 
-The mockup also has six variations of 6A, A1 to A6, each with two full-width images. They are only ideas, not used on the site, and the owner finds them tall.
+- **4:** changed in the review, so that a pair splits up the two full-width images. The main still goes at the top of A and at the bottom of B, so that the two look different.
+- **5:** the owner tried the full-width image in the middle, but found it too symmetrical. The grids in the table felt more balanced to them.
+- **7:** the owner tried the full-width image on the third row in A and the second in B, but went back to the grids in the table after seeing it on the site. In practice, it works better with the large image at the top or bottom.
+
+Grids of 6 have no full-width image on purpose. The owner tried six versions with two of them and found them too tall.
 
 | Images | A | B |
 |---|---|---|
 | 1 | Full | – |
 | 2 | Full, full | – |
 | 3 | Full, 2/5 + 3/5 | 3/5 + 2/5, full |
-| 4 | 3/5 + 2/5, full, full | Full, full, 2/5 + 3/5 |
+| 4 | Full, 3/5 + 2/5, full | Full, 2/5 + 3/5, full |
 | 5 | Full, 2/5 + 3/5, 3/5 + 2/5 | 2/5 + 3/5, 3/5 + 2/5, full |
 | 6 | 3/5 + 2/5, 2/5 + 3/5, 3/5 + 2/5 | 2/5 + 3/5, 3/5 + 2/5, 2/5 + 3/5 |
 | 7 | 2/5 + 3/5, 3/5 + 2/5, 2/5 + 3/5, full | Full, 3/5 + 2/5, 2/5 + 3/5, 3/5 + 2/5 |

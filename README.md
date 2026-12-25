@@ -229,4 +229,4 @@ To view them, run this and open http://localhost:4174:
 python3 -m http.server 4174 --directory mockups-poster
 ```
 
-On any mockup page, press **B** to show or hide the mockup tools: the breakpoint debugger, and a page switcher with links to the index and the test nights. The number keys 0 to 5 also switch pages.
+On any mockup page, press **B** to show or hide the mockup tools: the breakpoint debugger, and a page switcher with links to the index and the test nights. The number keys 0 to 5 also switch pages. The image grids page has only the debugger.
