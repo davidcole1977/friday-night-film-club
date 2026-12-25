@@ -10,7 +10,7 @@ const NEW_STRAPLINES = [
   'Quantum theory dictates it’s / impossible to know if Willem Dafoe / is in a film until you watch it',
   'Five films is sufficient to / constitute a subgenre if enough / people post about it on Reddit',
   'If you can’t stop thinking about / a film the next day, it probably / wasn’t as shit as you thought',
-  'We don’t regret many things, / but choosing the theme Utter / Debauchery is one of them',
+  'We don’t regret many things / in life, but choosing the theme / Utter Debauchery is one of them',
   'It turns out it is possible / to make a captivating film / about cleaning public toilets',
   'We’re also not sure where / George Lucas went wrong / after his directorial debut',
 ];
