@@ -47,10 +47,9 @@
           "editors": ["José Salcedo"],
           "composers": ["Alberto Iglesias"]
         },
-        "mainStill": { "file": "bad-education-9.jpg" },
+        "mainStill": { "file": "bad-education-9.jpg", "focus": "50% 0%" },
         "additionalStills": [
           { "file": "bad-education-10.jpg" },
-          { "file": "bad-education-2.jpg" },
           { "file": "bad-education-11.jpg", "focus": "50% 10%" },
           { "file": "bad-education-4.jpg" },
           { "file": "bad-education-12.jpg" },
