@@ -255,12 +255,12 @@
         ],
         "mainStill": { "file": "maltese-falcon-1.webp", "focus": "50% 12%" },
         "additionalStills": [
+          { "file": "maltese-falcon-8.jpg", "focus": "50% 0%" },
+          { "file": "maltese-falcon-10.webp" },
+          { "file": "maltese-falcon-6.webp", "focus": "50% 10%" },
           { "file": "maltese-falcon-5.webp" },
-          { "file": "maltese-falcon-7.webp", "focus": "50% 10%" },
-          { "file": "maltese-falcon-2.jpg" },
-          { "file": "maltese-falcon-3.jpg" },
-          { "file": "maltese-falcon-4.webp", "focus": "50% 40%" },
-          { "file": "maltese-falcon-6.webp", "focus": "50% 10%" }
+          { "file": "maltese-falcon-11.jpg", "focus": "50% 0%" },
+          { "file": "maltese-falcon-9.jpg" }
         ]
       },
       {
