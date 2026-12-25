@@ -17,7 +17,6 @@ Take an item off once the owner says it's done. Ask for the details before start
 - Create the Film Night Editor UI.
 - Create a page that lists all the themes.
 - Create a page that lists all the films.
-- Sort out the vertical spacing in the homepage strapline.
 
 ### Films whose photos still need checking
 
