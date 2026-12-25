@@ -564,11 +564,14 @@
           "editors": ["Lee Smith"],
           "composers": ["Hans Zimmer"]
         },
-        "mainStill": { "file": "inception-2.jpg" },
+        "mainStill": { "file": "inception-5.jpg" },
         "additionalStills": [
+          { "file": "inception-8.jpg", "focus": "50% 0%" },
+          { "file": "inception-6.webp", "focus": "35% 50%" },
+          { "file": "inception-9.jpg" },
+          { "file": "inception-2.jpg" },
           { "file": "inception-4.jpg", "focus": "0% 50%" },
-          { "file": "inception-3.jpg" },
-          { "file": "inception-1.jpg" }
+          { "file": "inception-7.jpg", "focus": "100% 50%" }
         ]
       }
     ]
