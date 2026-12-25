@@ -198,12 +198,10 @@
         },
         "mainStill": { "file": "caddyshack-1.jpg" },
         "additionalStills": [
+          { "file": "caddyshack-8.jpg", "focus": "100% 50%" },
           { "file": "caddyshack-7.webp" },
-          { "file": "caddyshack-3.jpg" },
-          { "file": "caddyshack-2.jpg" },
-          { "file": "caddyshack-6.jpg" },
-          { "file": "caddyshack-5.webp" },
-          { "file": "caddyshack-4.webp", "focus": "50% 0%" }
+          { "file": "caddyshack-6.jpg", "focus": "50% 0%" },
+          { "file": "caddyshack-5.webp" }
         ]
       },
       {
