@@ -281,12 +281,10 @@
         "additionalStills": [
           { "file": "on-the-waterfront-8.jpg" },
           { "file": "on-the-waterfront-4.jpg", "focus": "50% 5%" },
-          { "file": "on-the-waterfront-9.webp" },
-          { "file": "on-the-waterfront-3.jpg" },
           { "file": "on-the-waterfront-2.jpg" },
-          { "file": "on-the-waterfront-5.jpg", "focus": "50% 30%" },
+          { "file": "on-the-waterfront-9.webp" },
           { "file": "on-the-waterfront-6.webp" },
-          { "file": "on-the-waterfront-7.webp", "focus": "50% 0%" }
+          { "file": "on-the-waterfront-5.jpg", "focus": "50% 30%" }
         ]
       }
     ]
