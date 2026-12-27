@@ -6,7 +6,7 @@
 // and the closer they are in length, the bigger and more even the text.
 const NEW_STRAPLINES = [
   'The first rule of Friday Night / Film Club is nobody else cares / about Friday Night Film Club',
-  'That’s two more people who / never ever need to see / another Pasolini film',
+  'That’s two more people who / never, ever need to see / another film by Pasolini',
   'In any film there’s a non-zero / chance that Willem Dafoe will / turn up to change a light bulb',
   'Five films is sufficient to / constitute a subgenre if enough / people post about it on Reddit',
   'If you can’t stop thinking about / a film the next day, it probably / wasn’t as shit as you thought',
