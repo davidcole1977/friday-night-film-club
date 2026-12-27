@@ -18,8 +18,6 @@ Take an item off once the owner says it's done. Ask for the details before start
 - Create a page that lists all the themes.
 - Create a page that lists all the films.
 - Sort out the vertical spacing in the homepage strapline.
-- Add more header word pair sets.
-- Add the Willem Dafoe word pair Easter egg back in.
 - Optimise the photo arrangement on the homepage.
 
 ### Films whose photos still need checking
