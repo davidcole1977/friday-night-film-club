@@ -15,7 +15,7 @@ const HEADER_WORDS = [
   'Questionable / Prosthetics, Animatronic / Gophers',
   'Classic / Hollywood, Hidden / Gems',
   'Experimental / Cinema, Dutch / Angles',
-  'Bold / Visions, Niche / Sub-genres',
+  'Bold / Visions, Niche / Subgenres',
 ];
 
 // The number of the set to show, counting from 0. It is saved for the next load.
