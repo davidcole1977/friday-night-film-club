@@ -234,7 +234,6 @@ Kept for making more sets. The ones in use are in `site/header-words.js`. The ow
 - Pretentious Guff
 - Arbitrary Ratings
 - Dead Filmmakers
-- Baffling Nonsense
 
 ### Title colours
 

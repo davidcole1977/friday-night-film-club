@@ -6,7 +6,7 @@
 // The slash marks where a pair splits into its small line and its bold one.
 const HEADER_WORDS = [
   'Challenging / Cinema, Obscure / Themes',
-  'Cult / Classics, Provocative / Topics',
+  'Cult / Classics, Niche / Subgenres',
   'World / Cinema, European / Trash',
   'Cinematic / Masterworks, Grainy / Celluloid',
   'Trashy / B movies, Gratuitous / Boobies',
@@ -15,7 +15,7 @@ const HEADER_WORDS = [
   'Questionable / Prosthetics, Animatronic / Gophers',
   'Classic / Hollywood, Hidden / Gems',
   'Experimental / Cinema, Dutch / Angles',
-  'Bold / Visions, Niche / Subgenres',
+  'Bold / Visions, Baffling / Nonsense',
 ];
 
 const headerItems = document.querySelectorAll('.masthead li');
