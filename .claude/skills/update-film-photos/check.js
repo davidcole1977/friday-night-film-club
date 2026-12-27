@@ -5,6 +5,7 @@ import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { isDeepStrictEqual } from 'node:util';
+import { photoSize } from '../add-film-night/photos.js';
 
 const titles = process.argv.slice(2);
 if (!titles.length) {
@@ -95,8 +96,7 @@ for (const night of after.filter(({ films }) => films.some(({ title }) => titles
         wrong.push(`${film.title}: images/${file} doesn't exist`);
         continue;
       }
-      const size = execFileSync('sips', ['-g', 'pixelWidth', '-g', 'pixelHeight', path], { encoding: 'utf8' });
-      const [width, height] = [...size.matchAll(/pixel\w+: (\d+)/g)].map(match => Number(match[1]));
+      const [width, height] = photoSize(path);
       if (!width || !height) wrong.push(`${film.title}: ${file} can't be read as an image`);
       const slot = shown.get(file);
       const isMain = file === film.mainStill.file;

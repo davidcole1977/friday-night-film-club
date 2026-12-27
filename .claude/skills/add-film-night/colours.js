@@ -1,10 +1,10 @@
 // Suggests title colours for a film by reading the pixels of its photos. It prints
 // only colour codes, so it also works for photos that Claude doesn't open.
 // Run it with: node colours.js <photo> <photo> ...
-import { execFileSync } from 'node:child_process';
 import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { convertPhoto } from './photos.js';
 
 const photos = process.argv.slice(2);
 if (!photos.length) {
@@ -20,7 +20,7 @@ const LEAST_SHARE = 0.01; // Of a photo, for the colour to count as being in it.
 // Shrinks a photo and returns its pixels as [red, green, blue].
 function pixels(photo, temp) {
   const small = join(temp, 'small.bmp');
-  execFileSync('sips', ['-s', 'format', 'bmp', '-Z', '120', photo, '--out', small], { stdio: 'pipe' });
+  convertPhoto(photo, small, 'bmp', 120);
   const bmp = readFileSync(small);
   const start = bmp.readUInt32LE(10);
   const width = bmp.readInt32LE(18);

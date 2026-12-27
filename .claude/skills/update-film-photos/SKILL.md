@@ -28,7 +28,7 @@ Don't ask for anything they have clearly given. Say in a line what you understoo
 If the film is covered by "Films with adult imagery" in `CLAUDE.md`, work by filename only: don't open the photos, the contact sheet or the pages that show them. Ask before viewing the photos of any other film likely to need this.
 
 1. List the film's photos: the main one, the additional ones in order, then any files in `images/` that aren't in `nights.json`. Use the start of the film's existing filenames, as it can be shorter than the title, followed by `-[0-9]*`, so that Tron doesn't pick up Tron: Legacy. Name new photos the same way.
-2. Get their sizes with `sips -g pixelWidth -g pixelHeight`, and see whether "Later" in `CLAUDE.md` lists any as too small or watermarked.
+2. Get their sizes with `/usr/local/bin/node .claude/skills/add-film-night/photos.js size <photo> <photo> ...`, and see whether "Later" in `CLAUDE.md` lists any as too small or watermarked.
 3. Look at the photos, and at the film on its night's page as it is now.
 4. Tell the owner briefly how many photos the film shows, how many are unused, and which are worth replacing. If they are only changing the order or main image, skip step 3.
 

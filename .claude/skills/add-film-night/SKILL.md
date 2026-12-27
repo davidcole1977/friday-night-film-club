@@ -55,7 +55,7 @@ Ask only for what is left:
 2. Ask for the photos. The owner can drag them into the chat or say which folder they are in.
    - Dragged photos are only usable if you can find the original file on disk. If you were given just the picture, say so and ask for the folder. Never redraw or screenshot a photo to replace it.
    - If it isn't clear which film a photo is from, ask.
-3. Copy them to a `photos` folder in the scratchpad, named `film-title-1.jpg`, `film-title-2.jpg` and so on. Leave the owner's originals alone. Convert AVIF to JPEG with `sips`. If the film already has photos in `images/`, carry on from the highest number.
+3. Copy them to a `photos` folder in the scratchpad, named `film-title-1.jpg`, `film-title-2.jpg` and so on. Leave the owner's originals alone. Convert AVIF to JPEG with `/usr/local/bin/node .claude/skills/add-film-night/photos.js jpeg <photo> <copy.jpg>`. If the film already has photos in `images/`, carry on from the highest number.
 4. Look at each photo and tell the owner about any that:
    - are small or soft
    - have a watermark
@@ -107,7 +107,7 @@ Show the owner a short summary of each film, pointing out anything doubtful.
 
      It reads the pixels and prints only colour codes, so it is safe for photos you don't open. Pick a distinctive colour that is in several photos if you can, and pass over those marked "may be skin or wood" unless nothing else stands out. It must be clearly different from the other films' colours on the night. If it finds no clear colour, the film is probably black and white, which has no title colour. Check that against Wikipedia.
 
-   **For a film whose photos you don't open**, still work out the order yourself. Never ask the owner for it. Get each photo's size with `sips -g pixelWidth -g pixelHeight`, then fill the slots by size and shape:
+   **For a film whose photos you don't open**, still work out the order yourself. Never ask the owner for it. Get each photo's size with `/usr/local/bin/node .claude/skills/add-film-night/photos.js size <photo> <photo> ...`, then fill the slots by size and shape:
    - full width: the largest, at least 1280px wide and closest to 16:9
    - 3/5 slot: the widest shapes that are left
    - 2/5 slot: the smallest and the squarest

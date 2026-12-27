@@ -1,10 +1,10 @@
 // Checks that a new night is complete before it is added to the site.
 // Run it with: node check.js <night.json> <photos folder> [--confirmed "<key>"]...
 // "Missing" always stops it. "To confirm" stops it until the owner has agreed.
-import { execFileSync } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
+import { photoSize } from './photos.js';
 
 const { values, positionals } = parseArgs({
   allowPositionals: true,
@@ -94,8 +94,7 @@ for (const film of films) {
       need(false, key(`${file} isn't in the photos folder`));
       continue;
     }
-    const size = execFileSync('sips', ['-g', 'pixelWidth', '-g', 'pixelHeight', path], { encoding: 'utf8' });
-    const [width, height] = [...size.matchAll(/pixel\w+: (\d+)/g)].map(match => Number(match[1]));
+    const [width, height] = photoSize(path);
     need(width && height, key(`${file} can't be read as an image`));
     const isMain = still === film.mainStill;
     const isSpare = additional.indexOf(still) >= MAX_ADDITIONAL;
