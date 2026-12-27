@@ -6,7 +6,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { setTimeout as wait } from 'node:timers/promises';
 
-const SITE = 'https://davidcole1977.github.io/friday-night-film-club/';
+const SITE = 'https://fridaynightfilmclub.com/';
 const RUNS = 'https://api.github.com/repos/davidcole1977/friday-night-film-club/actions/runs';
 const SECONDS_BETWEEN = 5;
 const MAX_CHECKS = 60;

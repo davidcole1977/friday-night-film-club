@@ -8,7 +8,7 @@ import indexPage from './templates/index.js';
 import nightPage from './templates/night.js';
 
 // Link previews need full addresses, so the site has to know its own.
-const SITE_URL = 'https://davidcole1977.github.io/friday-night-film-club/';
+const SITE_URL = 'https://fridaynightfilmclub.com/';
 const here = import.meta.dirname;
 const dist = join(here, 'dist');
 
