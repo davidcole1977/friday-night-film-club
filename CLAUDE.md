@@ -20,6 +20,7 @@ Take an item off once the owner says it's done. Ask for the details before start
 - Sort out the vertical spacing in the homepage strapline.
 - Add more header word pair sets.
 - Add the Willem Dafoe word pair Easter egg back in.
+- Optimise the photo arrangement on the homepage.
 
 ### Films whose photos still need checking
 
