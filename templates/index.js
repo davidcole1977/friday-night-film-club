@@ -7,7 +7,7 @@ import rows from './rows.js';
 
 // The strapline on a first visit, also used in link previews and search results. Its line
 // breaks are set by hand. The others are in site/strapline-words.js.
-const STRAPLINE = ['Two friends get together to watch', 'the films they don’t quite get', 'around to seeing on their own'];
+const STRAPLINE = ['Two friends get together to watch', 'the films they don’t quite get', 'round to seeing on their own'];
 
 export default ({ nights, ...page }) => base({
   ...page,
