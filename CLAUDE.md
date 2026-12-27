@@ -144,7 +144,7 @@ The live site is at https://fridaynightfilmclub.com/. It is still hosted on GitH
 
 Every push to `main` builds the site on GitHub and publishes `dist/`, unless it only changes `.md` files or `mockups-poster/`. Merge and push only when asked, whatever has changed. The mockups are no longer published, only previewed locally.
 
-When a branch is merged, delete it.
+When a branch is merged, delete it. If Claude can't delete it on GitHub, don't retry or try another way. Give the owner this link so they can delete it themselves: https://github.com/davidcole1977/friday-night-film-club/branches
 
 After a push, check that the new pages load on the live site, as publishing can fail on GitHub's side even when the build works. If so, the owner can re-run it: on the repository's Actions page, open the failed run by clicking its title, then "Re-run jobs". Claude can't, as the `gh` tool isn't installed.
 
