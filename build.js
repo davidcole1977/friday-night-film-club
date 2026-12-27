@@ -147,6 +147,13 @@ const nights = sorted
     films: arrangeFilms(night.films),
   }));
 
+// For link previews and search results. A film without a theme names its director too.
+function describe({ theme, films }) {
+  const list = listParts(films.map(film => `${film.title} (${film.year})`)).join(' ');
+  const director = theme ? '' : `, by ${listParts(films[0].credits.directors).join(' ')}`;
+  return `This evening’s ${films.length > 1 ? 'films' : 'film'}: ${list}${director}`;
+}
+
 const imageUrl = night => `${SITE_URL}images/${night.still.file}`;
 
 function writePage(folder, page) {
@@ -171,7 +178,7 @@ nights.forEach((night, i) => writePage(night.id, nightPage({
   previous: nights[i + 1],
   root: '../',
   url: `${SITE_URL}${night.id}/`,
-  description: night.filmTitles,
+  description: describe(night),
   image: imageUrl(night),
 })));
 
