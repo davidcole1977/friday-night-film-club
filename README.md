@@ -201,7 +201,7 @@ GitHub builds the site itself, following `.github/workflows/`. It doesn't build 
 | `build.js` | The build: checks the data, sorts the nights, chooses the photo layouts and writes the pages |
 | `templates/` | The HTML. `index.js` is the index, `night.js` is a night's page and `base.js` is what they share |
 | `templates/big-title.js` | Sizes the big titles and breaks them into lines, using the font measurements in `anton.json` |
-| `site/` | The CSS, browser scripts and title font, copied to `dist/` as they are |
+| `site/` | The CSS, browser scripts and fonts, copied to `dist/` as they are |
 | `mockups-poster/` | The original design mockups |
 | `CLAUDE.md` | Design decisions and the reasons for them, the to-do list, and instructions for Claude Code |
 | `.claude/` | The Claude Code skills and preview settings |
@@ -216,7 +216,7 @@ A few things to know:
 - **Breakpoint debugger:** press **B** on any page to show or hide the screen size and the current breakpoint. It's hidden at first, and the browser remembers your choice.
 - **Big titles** are sized in the build, so the page doesn't jump as it loads. Don't set their sizes or line breaks by hand. If the title font changes, `templates/anton.json` needs new measurements.
 - **Templates** are JavaScript functions. Always use the `html` tag, from `templates/html.js`. It makes text from `nights.json` safe to use in a page.
-- **Fonts:** the title font, Anton, is hosted on the site. Inter Tight and Six Caps come from Google Fonts.
+- **Fonts:** all three are hosted on the site, in `site/fonts/`, with their licences. Anton is for big titles, Six Caps for credits, and Inter Tight for everything else on devices without Helvetica.
 - **The site's address** is set in `SITE_URL`, in `build.js`. Update it if the site moves, as previews of shared links depend on it.
 - **There are no automated tests** beyond the build's checks on `nights.json`, so look at the pages. The narrowest width worth checking is 360px. The night `bfi-directors-100` has the longest theme, so it's a good test for titles.
 
