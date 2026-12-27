@@ -18,6 +18,7 @@ Take an item off once the owner says it's done. Ask for the details before start
 - Create a page that lists all the themes.
 - Create a page that lists all the films.
 - Sort out the vertical spacing in the homepage strapline.
+- Add more header word pair sets.
 
 ### Films whose photos still need checking
 
@@ -200,7 +201,7 @@ The Tumblr export is in `~/Downloads/e4e0edfb85c4a39141caa810454cd19a4491c9f1a16
   - **Agreed exception:** the large text (theme and film titles, dates, and the titles in links to other nights) has the empty space above and below its letters trimmed with `text-box`, because it is sized differently from the rest. Don't trim anything else.
 - Don't make all the text scale with the screen. Only large type does.
 - Black page, no footer. The owner removed it, so pages end with the same space as between sections.
-- Only the index has a header: four descriptions of the films, each split over a small line and a bold one to save space. On phones, the third one is hidden, as the owner found four too tight. It shares the style of the film details (`.cast`), except that it keeps its larger text sizes for one breakpoint longer. The owner asked for this on the index only, so don't change the film details to match. Night pages just have a small "All themes/films" link to the index, top left.
+- Only the index has a header: four word pairs about the films and the club, each split over a small line and a bold one to save space. On phones, the third one is hidden, as the owner found four too tight. It shares the style of the film details (`.cast`), except that it keeps its larger text sizes for one breakpoint longer. The owner asked for this on the index only, so don't change the film details to match. Night pages just have a small "All themes/films" link to the index, top left.
 - On night pages, every second film sits in a slightly lighter full-width box, to tell it apart from the one before. The film details must look closely tied to the photo below them, so keep that gap smaller than the padding above them. The owner turned down making the two gaps equal.
 - "Selected by **Name**" goes above each film title, naming the club member who picked the film.
 - Film details are director, year, country and length. List one main country only. On phones, length is hidden, not country.
@@ -213,7 +214,7 @@ The Tumblr export is in `~/Downloads/e4e0edfb85c4a39141caa810454cd19a4491c9f1a16
   - The owner has approved the wording and line breaks of all nine, so don't change them unless asked. They can be seen together in `mockups-poster/straplines.html`.
   - A new one needs three lines of similar length, as the longest sets the text size. Add it to the mockup first, to check the fit. Changing the list starts a new order in every browser, with the original first again.
 - At the top of the index, the header, title, strapline and first still are all `--title-gap` apart, and so are the header and the top of the page. The owner compared this with the large section space above the first still and preferred it tight. Night pages have the same `--title-gap` above their "All themes/films" link, but keep the section space above their theme.
-- The header's descriptions change on each load. Each browser builds its own sets of four at random on the first visit, saves them, then goes through them in the same order for good. The three lists are in `site/header-words.js`: serious or academic (the language of film studies), ordinary or sensible (how everyday people talk about films) and irreverent. The places are serious, ordinary, either, irreverent. The third prefers irreverent, and only takes an ordinary one when those run out. No description is used twice, so the sets stop when the lists can't fill another: 9 sets for now, which leaves out 4 serious ones in each browser. Pairs with similar words, such as Trashy B movies and European Trash, are kept out of the same set, and so are too many long words, which would almost touch just above the breakpoints. Phones hide the third one, so they always show one of each. On every 15th load in each browser, the last one is Willem Dafoe instead, as he keeps turning up on film nights.
+- The header shows one set of word pairs, written in `templates/index.js`: Challenging Cinema, Obscure Themes, Double Feature and Every 2nd Friday. Phones hide the third. The owner replaced the random sets with this, as a deliberately curated set reads better. More sets are wanted later, so don't bring back random ones.
   - The owner removed Grim AF, so don't bring it back.
 - The index title changes colour on each load. Each browser gets its own random order, then keeps repeating it, so all the colours appear before any comes round again. The strapline is always `--fg`, as the owner preferred the contrast to having it match the title. The 16 colours are in `site/title-colour.js`. The owner chose the first eight for contrast, and added the other eight later for variety, so some of those are softer. Purple and blue are brighter than in the films, from when the thin strapline shared the colour. There is no red, as the owner found it too close to the orange. The theme names stay `--fg`.
 - "Bande a part" and "Nausicaa" are spelt without their accents on purpose: in the big title, the accent on the "À" ran into the "Selected by" line. The owner chose this over adding space above accented titles.
@@ -221,6 +222,15 @@ The Tumblr export is in `~/Downloads/e4e0edfb85c4a39141caa810454cd19a4491c9f1a16
 - On the index, the film names, the theme title and each still link to the night, as separate links. On the night pages, "Previous theme" and the title below it are separate links too. The blank space around them must not be clickable.
 - Links dim to `--dim` on hover, except the links to a night. Hovering any of those, on the index or at the foot of a night page, fades the big title to the colour of the night's first film, skipping any in black and white, or to pure white if they all are. Nothing else changes: the owner tried several kinds of dimming with it and found them too much. No underlines: they cut through large titles that run over two lines.
 - On the index, a two-film night's stills stack at full width up to 760px, and sit side by side from 761px. A night with three films keeps the same layout at every width: two side by side, then one at full width. The owner didn't like three stacked. The CSS does this for any night with more than two films, but there are none with four or more yet, so check with the owner when one comes up. Night pages keep their pairs at every width.
+
+### Header word pairs
+
+Kept for making more sets. These were the lists behind the old random sets, in three kinds. Each pair is written as small line then bold line, split at the first space except where shown with a slash.
+
+- **Serious or academic** (the language of film studies): Auteur Theory, Kuleshov Effect, Dutch Angles, Grainy Celluloid, Experimental Cinema, World Cinema, Challenging Cinema, Provocative Topics, Cinematic Masterworks, Creative Visionaries, Bold Visions, Niche Subgenres, High Concept.
+- **Ordinary or sensible** (how everyday people talk about films): Cult Classics, Classic Hollywood, Classic Drama, Art House, Hidden Gems, Indie Darlings, Black / And white, Double Feature, Trashy / B movies, Thought Provoking, Deeply Unsettling, Obscure Themes.
+- **Irreverent:** Slightly Dodgy, Gratuitous Boobies, Weird-Ass Shit, European Trash, Klaus Kinski, Pretentious Guff, Argh! / My eyes!, Animatronic Gophers, Arbitrary Ratings, Baffling Nonsense, Dead Filmmakers, Possibly Polish, Wanky Crap, Questionable Prosthetics, Mildly Problematic.
+- **Others:** Willem Dafoe (who used to appear on every 15th load, as he keeps turning up on film nights), Every 2nd / Friday.
 
 ### Title colours
 

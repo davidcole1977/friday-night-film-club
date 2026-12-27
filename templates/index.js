@@ -16,8 +16,7 @@ export default ({ nights, ...page }) => base({
 <script src="${page.root}next-in-turn.js"></script>
 <script src="${page.root}title-colour.js"></script>`,
   top: html`<header class="masthead col">
-<ul class="cast"><li><small>Challenging</small>Cinema</li><li><small>Cult</small>Classics</li><li><small>Baffling</small>Nonsense</li><li><small>Slightly</small>Dodgy</li></ul>
-<script src="${page.root}header-words.js"></script>
+<ul class="cast"><li><small>Challenging</small>Cinema</li><li><small>Obscure</small>Themes</li><li><small>Double</small>Feature</li><li><small>Every 2nd</small>Friday</li></ul>
 </header>`,
   main: html`<div class="theme col">
 ${bigTitle('h1', 'Friday Night Film Club')}
