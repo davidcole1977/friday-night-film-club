@@ -164,7 +164,6 @@ writePage('', indexPage({
   nights,
   root: './',
   url: SITE_URL,
-  description: 'The films watched at Friday Night Film Club.',
   image: imageUrl(nights[0]),
 }));
 nights.forEach((night, i) => writePage(night.id, nightPage({

@@ -5,13 +5,14 @@ import base from './base.js';
 import bigTitle from './big-title.js';
 import rows from './rows.js';
 
-// The strapline on a first visit. Its line breaks are set by hand. The others are in
-// site/strapline-words.js.
+// The strapline on a first visit, also used in link previews and search results. Its line
+// breaks are set by hand. The others are in site/strapline-words.js.
 const STRAPLINE = ['Two friends get together to watch', 'the films they don’t quite get', 'around to seeing on their own'];
 
 export default ({ nights, ...page }) => base({
   ...page,
   title: 'Friday Night Film Club',
+  description: `${STRAPLINE.join(' ')}.`,
   head: html`
 <script src="${page.root}next-in-turn.js"></script>
 <script src="${page.root}title-colour.js"></script>`,
