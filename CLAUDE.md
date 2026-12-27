@@ -226,14 +226,16 @@ The Tumblr export is in `~/Downloads/e4e0edfb85c4a39141caa810454cd19a4491c9f1a16
 - Links dim to `--dim` on hover, except the links to a night. Hovering any of those, on the index or at the foot of a night page, fades the big title to the colour of the night's first film, skipping any in black and white, or to pure white if they all are. Nothing else changes: the owner tried several kinds of dimming with it and found them too much. No underlines: they cut through large titles that run over two lines.
 - On the index, a two-film night's stills stack at full width up to 760px, and sit side by side from 761px. A night with three films keeps the same layout at every width: two side by side, then one at full width. The owner didn't like three stacked. The CSS does this for any night with more than two films, but there are none with four or more yet, so check with the owner when one comes up. Night pages keep their pairs at every width.
 
-### Header word pairs
+### Spare header word pairs
 
-Kept for making more sets. Many are now in use, so check `site/header-words.js`. These were the lists behind the old random sets, in three kinds. Each pair is written as small line then bold line, split at the first space except where shown with a slash.
+Kept for making more sets. The ones in use are in `site/header-words.js`. The owner chose these and dropped the rest.
 
-- **Serious or academic** (the language of film studies): Auteur Theory, Kuleshov Effect, Dutch Angles, Grainy Celluloid, Experimental Cinema, World Cinema, Challenging Cinema, Provocative Topics, Cinematic Masterworks, Creative Visionaries, Bold Visions, Niche Subgenres, High Concept.
-- **Ordinary or sensible** (how everyday people talk about films): Cult Classics, Classic Hollywood, Classic Drama, Art House, Hidden Gems, Indie Darlings, Black / And white, Trashy / B movies, Thought Provoking, Obscure Themes.
-- **Irreverent:** Slightly Dodgy, Gratuitous Boobies, Weird-Ass Shit, European Trash, Klaus Kinski, Pretentious Guff, Argh! / My eyes!, Animatronic Gophers, Arbitrary Ratings, Baffling Nonsense, Dead Filmmakers, Possibly Polish, Wanky Crap, Questionable Prosthetics, Mildly Problematic, Deeply Unsettling.
-- **Others:** Willem Dafoe (who used to appear on every 15th load, as he keeps turning up on film nights), Every 2nd / Friday, Double Feature.
+- Auteur Theory
+- Classic Drama
+- Pretentious Guff
+- Arbitrary Ratings
+- Dead Filmmakers
+- Baffling Nonsense
 
 ### Title colours
 
