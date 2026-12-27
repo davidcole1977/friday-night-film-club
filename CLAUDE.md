@@ -229,8 +229,8 @@ The Tumblr export is in `~/Downloads/e4e0edfb85c4a39141caa810454cd19a4491c9f1a16
 Kept for making more sets. These were the lists behind the old random sets, in three kinds. Each pair is written as small line then bold line, split at the first space except where shown with a slash.
 
 - **Serious or academic** (the language of film studies): Auteur Theory, Kuleshov Effect, Dutch Angles, Grainy Celluloid, Experimental Cinema, World Cinema, Challenging Cinema, Provocative Topics, Cinematic Masterworks, Creative Visionaries, Bold Visions, Niche Subgenres, High Concept.
-- **Ordinary or sensible** (how everyday people talk about films): Cult Classics, Classic Hollywood, Classic Drama, Art House, Hidden Gems, Indie Darlings, Black / And white, Trashy / B movies, Thought Provoking, Deeply Unsettling, Obscure Themes.
-- **Irreverent:** Slightly Dodgy, Gratuitous Boobies, Weird-Ass Shit, European Trash, Klaus Kinski, Pretentious Guff, Argh! / My eyes!, Animatronic Gophers, Arbitrary Ratings, Baffling Nonsense, Dead Filmmakers, Possibly Polish, Wanky Crap, Questionable Prosthetics, Mildly Problematic.
+- **Ordinary or sensible** (how everyday people talk about films): Cult Classics, Classic Hollywood, Classic Drama, Art House, Hidden Gems, Indie Darlings, Black / And white, Trashy / B movies, Thought Provoking, Obscure Themes.
+- **Irreverent:** Slightly Dodgy, Gratuitous Boobies, Weird-Ass Shit, European Trash, Klaus Kinski, Pretentious Guff, Argh! / My eyes!, Animatronic Gophers, Arbitrary Ratings, Baffling Nonsense, Dead Filmmakers, Possibly Polish, Wanky Crap, Questionable Prosthetics, Mildly Problematic, Deeply Unsettling.
 - **Others:** Willem Dafoe (who used to appear on every 15th load, as he keeps turning up on film nights), Every 2nd / Friday, Double Feature.
 
 ### Title colours
