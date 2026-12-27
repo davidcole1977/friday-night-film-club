@@ -1928,6 +1928,30 @@
     "date": null,
     "films": [
       {
+        "title": "Deep Red",
+        "year": 1975,
+        "country": "Italy",
+        "minutes": 126,
+        "chosenBy": "Scott Campbell",
+        "colour": "#e090a0",
+        "credits": {
+          "directors": ["Dario Argento"],
+          "actors": ["David Hemmings", "Daria Nicolodi", "Gabriele Lavia", "Macha Méril", "Eros Pagni", "Giuliana Calandra", "Glauco Mauri", "Clara Calamai"],
+          "writers": ["Dario Argento", "Bernardino Zapponi"],
+          "cinematographers": ["Luigi Kuveiller"],
+          "editors": ["Franco Fraticelli"],
+          "composers": ["Giorgio Gaslini", "Goblin"]
+        },
+        "mainStill": { "file": "deep-red-6.webp", "focus": "50% 25%" },
+        "additionalStills": [
+          { "file": "deep-red-5.webp", "focus": "70% 50%" },
+          { "file": "deep-red-1.jpg" },
+          { "file": "deep-red-4.png", "focus": "5% 50%" },
+          { "file": "deep-red-2.jpg", "focus": "85% 50%" },
+          { "file": "deep-red-3.jpg" }
+        ]
+      },
+      {
         "title": "Suspiria",
         "year": 1977,
         "country": "Italy",
