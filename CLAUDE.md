@@ -141,6 +141,8 @@ The original mockups are in `mockups-poster/`. **Leave them untouched**: they ar
 
 To try out an idea, add a new page to `mockups-poster/`, as with `image-grids.html` and `index-v2.html`. Show only the design, with no added labels.
 
+The live site is at https://fridaynightfilmclub.com/. It is still hosted on GitHub Pages, and the old address, https://davidcole1977.github.io/friday-night-film-club/, redirects there.
+
 Every push to `main` builds the site on GitHub and publishes `dist/`, unless it only changes `.md` files or `mockups-poster/`. Merge and push only when asked, whatever has changed. The mockups are no longer published, only previewed locally.
 
 When a branch is merged, delete it.

@@ -2,7 +2,7 @@
 
 The website of a regular film night: what was watched, when, and who chose it.
 
-**Live site:** https://davidcole1977.github.io/friday-night-film-club/
+**Live site:** https://fridaynightfilmclub.com/
 
 It is a static site with no database, admin screen or packages to install. One script, `build.js`, turns `nights.json`, the photos and some templates into finished pages, and GitHub Pages hosts them.
 
@@ -180,6 +180,8 @@ The colours and straplines aren't picked at random each time. Each browser shuff
 2. Make your changes, then build and check them.
 3. Commit them, merge the branch into `main` and push.
 4. Watch the build on the repository's [Actions page](https://github.com/davidcole1977/friday-night-film-club/actions), then check the live site.
+
+The site is hosted on GitHub Pages, with fridaynightfilmclub.com as its custom domain. The old address, https://davidcole1977.github.io/friday-night-film-club/, redirects there.
 
 GitHub builds the site itself, following `.github/workflows/`. It doesn't build if the push only changes `.md` files or the mockups.
 
