@@ -1633,6 +1633,40 @@
     ]
   },
   {
+    "id": "michael-caine",
+    "theme": "Michael Caine",
+    "chosenBy": "David Cole",
+    "date": null,
+    "films": [
+      {
+        "title": "The Ipcress File",
+        "year": 1965,
+        "country": "UK",
+        "minutes": 109,
+        "chosenBy": "David Cole",
+        "colour": "#da4621",
+        "credits": {
+          "directors": ["Sidney J. Furie"],
+          "actors": ["Michael Caine", "Nigel Green", "Guy Doleman", "Sue Lloyd", "Gordon Jackson", "Aubrey Richards"],
+          "writers": ["Bill Canaway", "James Doran"],
+          "cinematographers": ["Otto Heller"],
+          "editors": ["Peter Hunt"],
+          "composers": ["John Barry"]
+        },
+        "customCredits": [
+          { "label": "Based on the novel by", "people": ["Len Deighton"] }
+        ],
+        "mainStill": { "file": "the-ipcress-file-3.jpg" },
+        "additionalStills": [
+          { "file": "the-ipcress-file-4.jpg" },
+          { "file": "the-ipcress-file-5.jpg" },
+          { "file": "the-ipcress-file-1.webp", "focus": "50% 0%" },
+          { "file": "the-ipcress-file-2.jpg" }
+        ]
+      }
+    ]
+  },
+  {
     "id": "car-chases",
     "theme": "Car chases",
     "chosenBy": "Scott Campbell",
