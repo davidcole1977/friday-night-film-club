@@ -310,9 +310,3 @@ For films already on the site, use the `update-film-photos` skill, in `.claude/s
 - Claude doesn't open or screenshot their stills, on the night's page or the index. The owner reviews them, and Claude edits by filename and tests the layout with grey blocks in their place.
 - This covers two nights so far: Utter debauchery and Art house sleaze. Ask before viewing the stills of any other film likely to need it. The owner has said Claude can view Coonskin's.
 - No sexualised images of anyone who is, or looks, under 18, drawn or real.
-
-## Later
-
-- Replace the stills that are too small for their slots. The worst are in Filth, Godzilla Minus One, Together, El Topo, Body Melt, Grand Theft Auto, Bande a part (2), Alphaville (3 and 4), Paris, Texas (2), The Great Hip Hop Hoax (2), Child of Peach (3 and 7), Suspiria (3) and Stalker (all). Among the unthemed films, they are The Abominable Dr. Phibes (all), Danger: Diabolik (2), Plan 9 from Outer Space (2), Nausicaa (1), Pinocchio 964 (2), The Secret Adventures of Tom Thumb (3) and Re-Animator (3). The numbers are the ones in the filenames.
-- Replace `fire-walk-with-me-3.jpg` and `nausicaa-of-the-valley-of-the-wind-1.jpg`, which have Blu-ray.com watermarks. The page crops nearly all of the first one out, but the second shows faintly.
-- Find a home for the links All the Films and About the Eejits. There is no footer to put them in.

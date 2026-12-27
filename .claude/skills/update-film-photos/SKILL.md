@@ -28,7 +28,7 @@ Don't ask for anything they have clearly given. Say in a line what you understoo
 If the film is covered by "Films with adult imagery" in `CLAUDE.md`, work by filename only: don't open the photos, the contact sheet or the pages that show them. Ask before viewing the photos of any other film likely to need this.
 
 1. List the film's photos: the main one, the additional ones in order, then any files in `images/` that aren't in `nights.json`. Use the start of the film's existing filenames, as it can be shorter than the title, followed by `-[0-9]*`, so that Tron doesn't pick up Tron: Legacy. Name new photos the same way.
-2. Get their sizes with `/usr/local/bin/node .claude/skills/add-film-night/photos.js size <photo> <photo> ...`, and see whether "Later" in `CLAUDE.md` lists any as too small or watermarked.
+2. Get their sizes with `/usr/local/bin/node .claude/skills/add-film-night/photos.js size <photo> <photo> ...`.
 3. Look at the photos, and at the film on its night's page as it is now.
 4. Tell the owner briefly how many photos the film shows, how many are unused, and which are worth replacing. If they are only changing the order or main image, skip step 3.
 
@@ -84,8 +84,7 @@ Fix any problems, then show the owner the film on its night's page in the browse
 Once they are happy:
 
 1. Remove from `images/` any new photos that ended up unused, unless they are listed as spares, as anything committed stays in the git history. Build and run the check again if anything changed.
-2. In "Later" in `CLAUDE.md`, take out any photos that have been replaced or are no longer shown. If the film's photo numbers there are now wrong, correct them.
-3. Commit the film to the branch.
+2. Commit the film to the branch.
 
 In "Films whose photos still need checking" in `CLAUDE.md`, take the film off if the owner has now been through all its photos, and include that in the film's commit. If they only made a small change, such as fixing a crop, ask whether to take it off. Leave the rest of the owner's to-do list alone unless they say an item is done.
 
