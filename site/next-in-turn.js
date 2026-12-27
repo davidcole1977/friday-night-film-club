@@ -1,4 +1,4 @@
-// Returns a shuffled copy of a list. The header words use this too.
+// Returns a shuffled copy of a list.
 function shuffle(items) {
   const order = [...items];
   for (let i = order.length - 1; i > 0; i--) {
