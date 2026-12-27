@@ -70,7 +70,7 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
 .lines { display: grid; grid-template-columns: 100%; justify-items: center; }
 .lines.small { display: none; }
 .fit + .fit { margin-top: 16px; } /* between the lines of a title */
-/* The index only: the title has a random colour, as title-colour.js sets --title
+/* The index only: the title's colour changes on each load, as title-colour.js sets --title
    nowhere else, and the strapline contrasts with it. */
 .theme { color: var(--title, var(--fg)); }
 .strapline { color: var(--fg); }

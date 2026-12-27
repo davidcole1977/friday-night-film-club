@@ -18,12 +18,8 @@ const HEADER_WORDS = [
   'Bold / Visions, Niche / Subgenres',
 ];
 
-// The number of the set to show, counting from 0. It is saved for the next load.
-const setNumber = (Number(localStorage.getItem('header-set')) || 0) % HEADER_WORDS.length;
-localStorage.setItem('header-set', setNumber + 1);
-
 const headerItems = document.querySelectorAll('.masthead li');
-HEADER_WORDS[setNumber].split(', ').forEach((pair, i) => {
+nextInTurn('header-set', HEADER_WORDS).split(', ').forEach((pair, i) => {
   const [small, bold] = pair.split(' / ');
   headerItems[i].querySelector('small').textContent = small;
   headerItems[i].lastChild.textContent = bold;
