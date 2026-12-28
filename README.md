@@ -143,7 +143,7 @@ Some of what the site does isn't obvious from looking at it. All of this is deli
 These are only on the index, and change every time the page loads:
 
 - **The title's colour** goes through 16 colours, nearly all taken from films on the site. They are listed in `site/title-colour.js`, in an order that keeps similar colours apart.
-- **The strapline under the title** goes through ten versions. The original, "Two friends get together to watch the films…", always comes first and is in `templates/index.js`. The others are in `site/strapline-words.js`.
+- **The strapline under the title** goes through nine versions. The original, "Two friends get together to watch the films…", always comes first and is in `templates/index.js`. The others are in `site/strapline-words.js`.
 - **The first two word pairs in the header** go through 11 sets. They are listed in `site/header-words.js`. The first set is also in `templates/index.js`, with the last two pairs, which never change.
 
 Everyone sees each list in the order it's written, starting with the first item, then from the start again. Nothing is random. The browser's local storage keeps your place in each list, so clearing the site's data starts them all again. If storage is blocked, the title, strapline and header stay the same on every load.

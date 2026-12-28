@@ -13,7 +13,6 @@ const NEW_STRAPLINES = [
   'We don’t regret many things / in life, but choosing the theme / Utter Debauchery is one of them',
   'If a filmmaker is competent enough, / it’s possible to make incredible art / based on cleaning public toilets',
   'If Buster Keaton made great movies / with hand-cranked cameras and no / sound, what’s Michael Bay’s excuse?',
-  'The cast and crew dying because / the location had to be just right / – that’s dedication to your art',
 ];
 
 const straplineLines = [...document.querySelectorAll('.strapline .fit')];
