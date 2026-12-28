@@ -1952,28 +1952,6 @@
         ]
       },
       {
-        "title": "Suspiria",
-        "year": 1977,
-        "country": "Italy",
-        "minutes": 99,
-        "chosenBy": "Scott Campbell",
-        "colour": "#e9023c",
-        "credits": {
-          "directors": ["Dario Argento"],
-          "actors": ["Jessica Harper", "Stefania Casini", "Flavio Bucci", "Miguel Bosé", "Barbara Magnolfi", "Susanna Javicoli", "Eva Axén", "Alida Valli", "Joan Bennett"],
-          "writers": ["Dario Argento", "Daria Nicolodi"],
-          "cinematographers": ["Luciano Tovoli"],
-          "editors": ["Franco Fraticelli"],
-          "composers": ["Goblin", "Dario Argento"]
-        },
-        "mainStill": { "file": "suspiria-1.jpg" },
-        "additionalStills": [
-          { "file": "suspiria-3.jpg" },
-          { "file": "suspiria-2.jpg", "focus": "65% 50%" },
-          { "file": "suspiria-4.jpg", "focus": "80% 50%" }
-        ]
-      },
-      {
         "title": "Phenomena",
         "year": 1985,
         "country": "Italy",
@@ -1994,6 +1972,36 @@
           { "file": "phenomena-4.webp" },
           { "file": "phenomena-3.webp" },
           { "file": "phenomena-6.jpg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suspiria",
+    "theme": null,
+    "chosenBy": null,
+    "date": null,
+    "films": [
+      {
+        "title": "Suspiria",
+        "year": 1977,
+        "country": "Italy",
+        "minutes": 99,
+        "chosenBy": "Scott Campbell",
+        "colour": "#e9023c",
+        "credits": {
+          "directors": ["Dario Argento"],
+          "actors": ["Jessica Harper", "Stefania Casini", "Flavio Bucci", "Miguel Bosé", "Barbara Magnolfi", "Susanna Javicoli", "Eva Axén", "Alida Valli", "Joan Bennett"],
+          "writers": ["Dario Argento", "Daria Nicolodi"],
+          "cinematographers": ["Luciano Tovoli"],
+          "editors": ["Franco Fraticelli"],
+          "composers": ["Goblin", "Dario Argento"]
+        },
+        "mainStill": { "file": "suspiria-1.jpg" },
+        "additionalStills": [
+          { "file": "suspiria-3.jpg" },
+          { "file": "suspiria-2.jpg", "focus": "65% 50%" },
+          { "file": "suspiria-4.jpg", "focus": "80% 50%" }
         ]
       }
     ]
