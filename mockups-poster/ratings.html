@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ratings</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;700&family=Anton&family=Six+Caps&display=swap">
+<style>
+/* A copy of the real site's CSS (site/style.css), as the mockups' own is out of date. */
+/* Reset and base type */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+img, svg { display: block; }
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--dim); }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+ul { list-style: none; }
+.sans { font-family: "Helvetica Neue", Helvetica, "Inter Tight", Arial, sans-serif; }
+
+.stills { display: grid; gap: var(--gap); }
+.row { gap: var(--gap); }
+.stills img { width: 100%; object-fit: cover; object-position: var(--focus, 50% 50%); }
+
+:root { --gap: 8px; --space: clamp(128px, 22vw, 220px); /* between every section, and below the last */ --bg: #0e0c0c; --bg-light: #1a1717; /* behind every second film */ --fg: #ece8de; --dim: #aaa49a; }
+/* The gap between photos and the text below them, between a film title and its
+   credits, and between the parts at the top of the index. Set only here, for every page. */
+:root { --title-gap: 48px; }
+@media (max-width: 760px) { :root { --title-gap: 32px; } }
+/* Supporting text: --text for film details and the line above a title,
+   --label for the small labels, --back for the link back to the index. On large screens they join a 1.6 scale with
+   the biggest fixed sizes: 15 label, 24 text, 60 date, 96 previous theme. */
+:root { --text: 19px; --label: 12px; --back: 15px; --credit-gap: 16px; /* between names in the credits */ }
+@media (min-width: 1200px) { :root { --text: 24px; --label: 15px; --back: 19px; --credit-gap: 20px; } }
+body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); font-size: 16px; line-height: 1.3; }
+.col { width: min(1240px, 100% - 64px); margin-inline: auto; }
+.cast { display: flex; justify-content: space-between; align-items: center; gap: 10px 20px; text-align: center; text-transform: uppercase; font-weight: 700; font-size: var(--text); line-height: 1; letter-spacing: -.01em; text-wrap: balance; }
+.cast small { display: block; font-size: var(--label); font-weight: 400; margin-bottom: 2px; letter-spacing: .01em; }
+/* Image rows hold one or two images: full, half and half, or a 2/5 and 3/5
+   split. The 4:3 and 2:1 shapes make a 2/5 and 3/5 pair exactly equal in height. */
+.row { display: grid; }
+.half { grid-template-columns: 1fr 1fr; }
+.two-three { grid-template-columns: 2fr 3fr; }
+.three-two { grid-template-columns: 3fr 2fr; }
+.row > * { min-width: 0; }
+.stills img { aspect-ratio: var(--shape, 16 / 9); }
+.two-three > :first-child, .three-two > :last-child { --shape: 4 / 3; }
+.two-three > :last-child, .three-two > :first-child { --shape: 2 / 1; }
+.theme, .film, .night { margin-top: var(--space); }
+/* A lighter box behind every second film, across the full width of the page. It has
+   the usual space above and below it. Inside, the gaps at the top and bottom match
+   the one below the photos. */
+.band { margin-top: var(--space); padding-block: var(--title-gap); background: var(--bg-light); }
+.band .film { margin-top: 0; }
+/* Trim the built-in space above and below large type, so gaps measure true. */
+.fit, .date, .night b { text-box: trim-both cap alphabetic; }
+.fit { font-family: Anton, "League Gothic", Impact, sans-serif; font-weight: 400; text-transform: uppercase; white-space: nowrap; line-height: 1.22; display: block; width: max-content; }
+/* Titles are sized as a percentage of the width of their container (cqw). The numbers come
+   from templates/big-title.js, except the strapline's, which come from strapline.js. */
+.fit-box, .strapline { container-type: inline-size; }
+.fit-box .fit { font-size: calc(var(--size) * 1cqw); margin-left: calc(var(--shift) * 1em); }
+/* The height of Anton's capitals, which text-box trims to. Setting it keeps the page still
+   if another font is showing until Anton arrives. */
+@supports (text-box: trim-both cap alphabetic) { .fit-box .fit { height: .859375em; } }
+/* Lines are centred, even when wider than the page, so any change of font or size
+   grows evenly from the middle. */
+.lines { display: grid; grid-template-columns: 100%; justify-items: center; }
+.lines.small { display: none; }
+.fit + .fit { margin-top: 16px; } /* between the lines of a title */
+/* The index only: the title's colour changes on each load, as title-colour.js sets --title
+   nowhere else, and the strapline contrasts with it. */
+.theme { color: var(--title, var(--fg)); }
+.strapline { color: var(--fg); }
+.strapline .fit { font-family: inherit; font-weight: 300; line-height: 1.3; }
+.strapline .fit + .fit { margin-top: .35em; } /* in em, so the gaps keep in proportion as the text scales */
+/* The index's header, title, strapline and first night sit close together, all with the same gap. */
+.masthead + main .theme, .strapline .fit:first-child, .masthead + main .night:first-child { margin-top: var(--title-gap); }
+/* The top of each page: the header on the index, and the link back to it on the
+   others. On night pages, the section space below is the theme's own. */
+.masthead, .back { padding-top: var(--title-gap); } /* on the index, the same as below the header */
+/* The header keeps its larger text for one breakpoint longer than the film details
+   do, as its four items are short. */
+.masthead { --text: 24px; --label: 15px; }
+.masthead .cast { font-size: var(--text); }
+.back a { display: block; width: fit-content; position: relative; text-transform: uppercase; font-size: var(--back); line-height: 1; }
+.back a::after { content: ""; position: absolute; inset: -16px; } /* a bigger tap area */
+.over { text-align: center; text-transform: uppercase; font-size: var(--text); }
+.date { font-weight: 300; font-size: clamp(30px, 4.4vw, 60px); line-height: 1; letter-spacing: -.02em; text-align: center; margin-top: clamp(20px, 4vw, 48px); }
+.cast li span, .cast .length { white-space: nowrap; } /* never split a director's name or the length */
+.cast li span { display: block; } /* several directors go one per line, so the box is only as wide as the longest name */
+.film .cast { padding-bottom: 20px; }
+.film .over { padding-top: var(--title-gap); }
+.film .fit-box { color: var(--c, var(--fg)); margin-top: 24px; }
+.bill { font-family: "Six Caps", "League Gothic", Impact, sans-serif; text-transform: uppercase; text-align: center; font-size: 46px; line-height: 1.32; letter-spacing: .025em; word-spacing: .06em; max-width: 1240px; margin: var(--title-gap) auto 0; color: var(--dim); text-wrap: balance; }
+/* Names have no space between them in the HTML, only a <wbr> so lines can still
+   break there. Half of --credit-gap goes on each side, so lines stay centred. */
+.film .bill span { padding-inline: calc(var(--credit-gap) / 2); -webkit-box-decoration-break: clone; box-decoration-break: clone; /* on every line, if a group wraps */ }
+.film .bill .group span { padding-inline: 0; } /* directors and the film title read as one, with ordinary spaces */
+.bill span { white-space: nowrap; } /* keep names in one piece… */
+.bill .group { white-space: normal; } /* …but let a group wrap if it is too long for one line */
+/* Labels use the same face and size as the ones above each film: the narrow
+   billing face is unreadable when small. Their bottom line sits on the same
+   baseline as the names, which is the browser's default. */
+.bill i { display: inline-block; font: 400 var(--label)/1 "Helvetica Neue", Helvetica, "Inter Tight", Arial, sans-serif; letter-spacing: .01em; word-spacing: 0; text-align: right; }
+.film .bill i { margin-right: calc(var(--credit-gap) / 2); } /* half the gap between names */
+/* Links to a night: the previous one at the foot of each page, and every one,
+   with a still from each film, on the index. The two lines of text and each still
+   are separate links, so the blank space around them can't be clicked. */
+.night { text-align: center; font-size: var(--text); text-transform: uppercase; }
+.night .stills { margin-bottom: var(--title-gap); }
+/* Hovering any one of a night's links fades its title to the colour of the first film that
+   has one, or to pure white if they are all black and white. Nothing else changes. */
+.night a { transition: color .25s ease-out; }
+.night:has(a:hover) a { color: inherit; }
+.night:has(a:hover) b a { color: var(--c, #fff); }
+.night b { display: block; max-width: 11em; /* in em, so titles break the same way as the type shrinks */ margin: 20px auto 0; font: 400 clamp(32px, 7.5vw, 96px)/.94 Anton, Impact, sans-serif; text-wrap: balance; }
+@media (max-width: 760px) {
+  .col { width: calc(100% - 32px); }
+  .cast { font-size: 14px; gap: 8px; }
+  .masthead { --text: 19px; --label: 12px; }
+  .fit + .fit { margin-top: 8px; }
+  .lines.large { display: none; }
+  .lines.small { display: grid; }
+  .over { font-size: 15px; }
+  .back a { font-size: 14px; }
+  .film .cast { padding-bottom: 16px; }
+  .film .fit-box { margin-top: 16px; }
+  .night b { margin-top: 12px; line-height: 1; }
+  /* A pair of stills on the index stacks, each at full width. Nights with more
+     than two films have several rows, and keep the same layout as on large screens. */
+  .night .row:only-child { grid-template-columns: 1fr; }
+  .bill { font-size: 32px; line-height: 1.32; letter-spacing: .04em; }
+}
+/* Four items are too tight on phones, so the length drops out of the film details,
+   and the third pair out of the index's header. */
+@media (max-width: 520px) {
+  .film .length, .masthead li:nth-child(3) { display: none; }
+  .masthead { --text: 14px; }
+}
+
+/* Ratings: the only part of this page that isn't on the real site. */
+/* The stars keep their larger sizes for one breakpoint longer than the text does, like the index header. */
+:root { --star: 36px; --star-gap: 8px; }
+@media (max-width: 760px) { :root { --star: 28px; --star-gap: 6px; } }
+@media (max-width: 520px) { :root { --star: 22px; --star-gap: 4px; } }
+.ratings { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); max-width: 760px; margin: calc(var(--title-gap) * 1.5) auto 0; text-align: center; text-transform: uppercase; font-weight: 400; font-size: var(--label); /* the same as the labels in the film details */ }
+.film .ratings + .over { padding-top: calc(var(--title-gap) * 1.5); } /* the same as above the ratings */
+.stars { display: flex; justify-content: center; gap: var(--star-gap); margin-bottom: 8px; }
+.stars svg { width: var(--star); height: var(--star); overflow: visible; fill: currentColor; }
+</style>
+</head>
+<body class="sans">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="star" viewBox="0 0 24 24" overflow="visible"><path d="M12.00 1.15L14.96 9.07L23.41 9.44L16.79 14.71L19.05 22.86L12.00 18.19L4.95 22.86L7.21 14.71L0.59 9.44L9.04 9.07z"/></symbol></svg>
+<nav class="back col"><a href="#"><span aria-hidden="true">←</span> All themes/films</a></nav>
+<main>
+<div class="theme col">
+<div class="fit-box"><h1><span class="lines"><span class="fit" style="--size:14.2387;--shift:-0.0195">Pedro Almodóvar</span> </span></h1></div>
+<p class="date"><time datetime="2026-12-11">11.12.26</time></p>
+</div>
+<article class="film col" style="--c:#e3202e">
+<ul class="cast"><li><small>Director</small>Pedro Almodóvar</li><li><small>Year</small>1997</li><li><small>Country</small>Spain</li><li class="length"><small>Length</small>103 min</li></ul>
+<div class="stills">
+  <div class="row two-three">
+    <img src="images/live-flesh-3.jpg" alt="">
+    <img src="images/live-flesh-9.webp" alt="">
+  </div>
+  <div class="row three-two">
+    <img src="images/live-flesh-2.jpg" alt="">
+    <img src="images/live-flesh-8.jpg" alt="">
+  </div>
+  <div class="row two-three">
+    <img src="images/live-flesh-7.jpg" alt="">
+    <img src="images/live-flesh-10.webp" alt="">
+  </div>
+</div>
+<ul class="ratings">
+  <li><span class="stars" role="img" aria-label="2 out of 5"><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>Scott</li>
+  <li><span class="stars" role="img" aria-label="3 out of 5"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>David</li>
+</ul>
+<p class="over">Selected by <b>Scott Campbell</b></p>
+<div class="fit-box"><h2><span class="lines"><span class="fit" style="--size:26.0994;--shift:0.0000">Live Flesh</span> </span></h2></div>
+<p class="bill"><span class="group"><span><i>A film<br>by</i>Pedro Almodóvar</span> “Live Flesh”</span><wbr><span><i>With</i>Liberto Rabal</span><wbr><span>Francesca Neri</span><wbr><span>Javier Bardem</span><wbr><span>Ángela Molina</span><wbr><span>José Sancho</span><wbr><span>Penélope Cruz</span><wbr><span><i>Screenplay<br>by</i>Pedro Almodóvar</span><wbr><span>Ray Loriga</span><wbr><span>Jorge Guerricaechevarría</span><wbr><span><i>Based on the<br>novel by</i>Ruth Rendell</span><wbr><span><i>Director of<br>photography</i>Affonso Beato</span><wbr><span><i>Edited<br>by</i>José Salcedo</span><wbr><span><i>Music<br>by</i>Alberto Iglesias</span><wbr><span><i>Directed<br>by</i>Pedro Almodóvar</span></p>
+</article>
+<div class="band">
+<article class="film col" style="--c:#f0338a">
+<ul class="cast"><li><small>Director</small>Pedro Almodóvar</li><li><small>Year</small>2004</li><li><small>Country</small>Spain</li><li class="length"><small>Length</small>105 min</li></ul>
+<div class="stills">
+  <div class="row three-two">
+    <img src="images/bad-education-9.jpg" alt="" style="--focus:50% 0%">
+    <img src="images/bad-education-10.jpg" alt="">
+  </div>
+  <div class="row two-three">
+    <img src="images/bad-education-4.jpg" alt="">
+    <img src="images/bad-education-11.jpg" alt="" style="--focus:50% 10%">
+  </div>
+  <div class="row three-two">
+    <img src="images/bad-education-13.jpg" alt="" style="--focus:50% 0%">
+    <img src="images/bad-education-12.jpg" alt="">
+  </div>
+</div>
+<ul class="ratings">
+  <li><span class="stars" role="img" aria-label="3 out of 5"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>Scott</li>
+  <li><span class="stars" role="img" aria-label="4 out of 5"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>David</li>
+</ul>
+<p class="over">Selected by <b>David Cole</b></p>
+<div class="fit-box"><h2><span class="lines"><span class="fit" style="--size:18.0281;--shift:0.0000">Bad Education</span> </span></h2></div>
+<p class="bill"><span class="group"><span><i>A film<br>by</i>Pedro Almodóvar</span> “Bad Education”</span><wbr><span><i>With</i>Gael García Bernal</span><wbr><span>Fele Martínez</span><wbr><span>Daniel Giménez Cacho</span><wbr><span>Lluís Homar</span><wbr><span>Francisco Boira</span><wbr><span>Javier Cámara</span><wbr><span><i>Screenplay<br>by</i>Pedro Almodóvar</span><wbr><span><i>Director of<br>photography</i>José Luis Alcaine</span><wbr><span><i>Edited<br>by</i>José Salcedo</span><wbr><span><i>Music<br>by</i>Alberto Iglesias</span><wbr><span><i>Directed<br>by</i>Pedro Almodóvar</span></p>
+</article>
+</div>
+
+</main>
+<nav class="col"><p class="night" style="--c:#d3c285"><a href="#">Previous theme</a> <b><a href="#">Sir Patrick Stewart</a></b></p></nav>
+<script src="breakpoints.js"></script>
+</body>
+</html>
