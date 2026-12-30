@@ -37,10 +37,18 @@ const directorNames = directors => directors.length === 1
   ? directors[0]
   : listParts(directors).map((name, i) => html`${i > 0 && ' '}<span>${name}</span>`);
 
+const star = html`<svg viewBox="0 0 24 24"><path d="M12 1.15L14.96 9.07L23.41 9.44L16.79 14.71L19.05 22.86L12 18.19L4.95 22.86L7.21 14.71L.59 9.44L9.04 9.07z"/></svg>`;
+
+// Ratings only show when there are at least two and every one is complete.
+const ratings = list => list?.length > 1 && list.every(({ name, rating }) => name && rating) && html`<ul class="ratings">
+${list.map(({ name, rating }) => html`<li><span class="stars" role="img" aria-label="${rating} out of 5">${Array(rating).fill(star)}</span>${name.split(' ')[0]}</li>
+`)}</ul>
+`;
+
 const film = (film, root, heading) => html`<article class="film col"${film.colour && html` style="--c:${film.colour}"`}>
 <ul class="cast"><li><small>${plural(film.credits.directors, 'Director', 'Directors')}</small>${directorNames(film.credits.directors)}</li><li><small>Year</small>${film.year}</li><li><small>Country</small>${film.country}</li><li class="length"><small>Length</small>${film.minutes} min</li></ul>
 ${rows(film.rows, root)}
-<p class="over">Selected by <b>${film.chosenBy}</b></p>
+${ratings(film.ratings)}<p class="over">Selected by <b>${film.chosenBy}</b></p>
 ${bigTitle(heading, film.title)}
 ${credits(film)}
 </article>

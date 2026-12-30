@@ -115,7 +115,7 @@ To do it by hand, follow the rest of this section.
 | `title`, `year`, `minutes` | The title, the year of release and the length. |
 | `country` | The main country only. |
 | `chosenBy` | Who chose the film. Enter `TBC` if it isn't known yet. |
-| `ratings` | Optional. A list of club members' ratings of the film. Each one needs both a `name` and a `rating`, a whole number from 1 to 5. Leave the field out if nobody has rated the film. |
+| `ratings` | Optional. A list of club members' ratings of the film. Each one has a `name` (the full name, though the page shows only the first) and a `rating`, a whole number from 1 to 5. They only appear on the page if there are at least two and none of them is missing its `name` or `rating`. Leave the field out if nobody has rated the film. |
 | `colour` | The colour of the film's title, taken from its photos. Leave it out for black-and-white films. |
 | `credits` | Lists of names. Only `directors` is required, and only the six kinds in the example are allowed. |
 | `customCredits` | Optional. Any other credits, with the exact wording to show. |

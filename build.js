@@ -100,6 +100,11 @@ function findProblems(nights) {
       for (const key of ['title', 'year', 'country', 'minutes', 'chosenBy']) checkFilm(film[key], `${key} is missing`);
       checkLetters(film.title);
       checkFilm(film.credits?.directors?.length, 'directors are missing');
+      // A rating can be incomplete, as the page then leaves the ratings out. A wrong one is a mistake.
+      checkFilm(Array.isArray(film.ratings ?? []), 'ratings must be a list');
+      for (const { rating } of [film.ratings ?? []].flat()) {
+        checkFilm(!rating && rating !== 0 || [1, 2, 3, 4, 5].includes(rating), `the rating ${JSON.stringify(rating)} must be a whole number from 1 to 5`);
+      }
       for (const [key, people] of Object.entries(film.credits ?? {})) {
         checkFilm(CREDITS.includes(key), `"${key}" is not a standard credit`);
         checkFilm(isNames(people), `${key} must be a list of names`);
