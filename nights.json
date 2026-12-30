@@ -11,6 +11,10 @@
         "country": "Spain",
         "minutes": 103,
         "chosenBy": "Scott Campbell",
+        "ratings": [
+          { "name": "Scott Campbell", "rating": 2 },
+          { "name": "David Cole", "rating": 3 }
+        ],
         "colour": "#e3202e",
         "credits": {
           "directors": ["Pedro Almodóvar"],
@@ -38,6 +42,10 @@
         "country": "Spain",
         "minutes": 105,
         "chosenBy": "David Cole",
+        "ratings": [
+          { "name": "Scott Campbell", "rating": 3 },
+          { "name": "David Cole", "rating": 4 }
+        ],
         "colour": "#f0338a",
         "credits": {
           "directors": ["Pedro Almodóvar"],

@@ -69,6 +69,10 @@ To do it by hand, follow the rest of this section.
          "country": "Spain",
          "minutes": 103,
          "chosenBy": "Scott Campbell",
+         "ratings": [
+           { "name": "Scott Campbell", "rating": 2 },
+           { "name": "David Cole", "rating": 3 }
+         ],
          "colour": "#e3202e",
          "credits": {
            "directors": ["Pedro Almodóvar"],
@@ -111,6 +115,7 @@ To do it by hand, follow the rest of this section.
 | `title`, `year`, `minutes` | The title, the year of release and the length. |
 | `country` | The main country only. |
 | `chosenBy` | Who chose the film. Enter `TBC` if it isn't known yet. |
+| `ratings` | Optional. A list of club members' ratings of the film. Each one needs both a `name` and a `rating`, a whole number from 1 to 5. Leave the field out if nobody has rated the film. |
 | `colour` | The colour of the film's title, taken from its photos. Leave it out for black-and-white films. |
 | `credits` | Lists of names. Only `directors` is required, and only the six kinds in the example are allowed. |
 | `customCredits` | Optional. Any other credits, with the exact wording to show. |

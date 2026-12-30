@@ -163,6 +163,7 @@ The branch `link-film-titles` is kept in case the owner wants to come back to it
 - Pages are generated before publishing, not in the browser, so that shared links show the right preview. Test previews on the live site, as they need its full address (`SITE_URL` in `build.js`). They haven't been tested in WhatsApp, and the owner says they aren't a priority. If one looks wrong, suspect a WebP image or the centre crop.
 - Anything that can be worked out isn't stored: short dates, plurals, "Previous theme", the list of film titles, the link preview image (the main still of the first film).
 - Standard credits have fixed keys, and the templates supply their wording. Custom credits appear exactly as written, straight after the screenplay.
+- A film's `ratings` are optional, and the field is left out when there are none. Each has the member's full name, as in `chosenBy`, and a whole number from 1 to 5. Neither can be missing.
 - Each film has one `mainStill`, kept apart from its `additionalStills` so there can't be two. The build decides where it goes, as described under Main still.
 - Image layout isn't in the data. It depends on how many stills a film shows, and on whether an earlier film on the same night shows the same number (`LAYOUTS` and `arrangeFilms` in `build.js`).
 - Stills count as decoration, so their `alt` is empty and the data has no descriptions. The owner decided this knowingly.
@@ -210,7 +211,7 @@ The Tumblr export is in `~/Downloads/e4e0edfb85c4a39141caa810454cd19a4491c9f1a16
 - "Selected by **Name**" goes above each film title, naming the club member who picked the film.
 - Film details are director, year, country and length. List one main country only. On phones, length is hidden, not country.
 - Several directors go one per line at every width, so the names always sit flush with the edge of the photos. The details are centred vertically against each other. The owner chose this over aligning them at the top or bottom.
-- No verdicts, ratings or press quotes.
+- No verdicts or press quotes. The only ratings are the club members' own, from `ratings` in `nights.json`.
 - `templates/big-title.js` sizes every big title to the exact width of the photos and decides where long titles break. Don't set title sizes or line breaks by hand.
 - This happens in the build, not the browser, because the page used to jump visibly as titles were resized. For the same reason, the title font (Anton) is hosted on the site and its space stays blank until it arrives. Until then, titles are also centred, as the owner asked for that too. The build relies on the font's measurements in `templates/anton.json`, so measure again if the font changes.
 - The strapline under the index title is the one exception: its line breaks are set by hand. Change them if the wording changes. It has three lines at every width, as the owner preferred that to four on phones. It is light so that it contrasts with the title, and big because the owner asked for that. Its lines are all the same size, and `site/strapline.js` spaces out the letters of the shorter ones to fill the width. The gaps between its lines are in em, unlike those of the big titles, so that they scale with the text. It is still sized in the browser, as its font depends on the device.
