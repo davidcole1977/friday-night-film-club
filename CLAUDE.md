@@ -20,6 +20,7 @@ Take an item off once the owner says it's done. Ask for the details before start
 - Sort out the vertical spacing in the homepage strapline.
 - Optimise the photo arrangement on the homepage.
 - Add Google Analytics.
+- Update the GitHub Actions settings: a 10-minute timeout, and allow new runs to cancel the previous run.
 
 ### Films whose photos still need checking
 
