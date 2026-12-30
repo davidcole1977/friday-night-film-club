@@ -21,6 +21,7 @@ Take an item off once the owner says it's done. Ask for the details before start
 - Optimise the photo arrangement on the homepage.
 - Add Google Analytics.
 - Update the GitHub Actions settings: a 10-minute timeout, and allow new runs to cancel the previous run.
+- Add a mature content warning for selected films on the homepage.
 
 ### Films whose photos still need checking
 
