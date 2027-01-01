@@ -607,11 +607,13 @@
           "editors": ["Carlo Reali"],
           "composers": ["Stelvio Cipriani"]
         },
-        "mainStill": { "file": "the-laughing-woman-1.jpg" },
+        "mainStill": { "file": "the-laughing-woman-6.jpg" },
         "additionalStills": [
-          { "file": "the-laughing-woman-4.jpg" },
-          { "file": "the-laughing-woman-2.jpg" },
-          { "file": "the-laughing-woman-3.png", "focus": "50% 100%" }
+          { "file": "the-laughing-woman-7.jpg" },
+          { "file": "the-laughing-woman-9.jpg" },
+          { "file": "the-laughing-woman-10.jpg", "focus": "100% 50%" },
+          { "file": "the-laughing-woman-8.jpg" },
+          { "file": "the-laughing-woman-5.jpg" }
         ]
       },
       {
@@ -633,11 +635,13 @@
         "customCredits": [
           { "label": "Based on the book by", "people": ["Peter Norden"] }
         ],
-        "mainStill": { "file": "salon-kitty-2.jpg" },
+        "mainStill": { "file": "salon-kitty-5.jpg" },
         "additionalStills": [
-          { "file": "salon-kitty-3.jpg" },
-          { "file": "salon-kitty-4.jpg", "focus": "100% 50%" },
-          { "file": "salon-kitty-1.jpg" }
+          { "file": "salon-kitty-8.jpg" },
+          { "file": "salon-kitty-6.jpg" },
+          { "file": "salon-kitty-9.jpg" },
+          { "file": "salon-kitty-10.jpg" },
+          { "file": "salon-kitty-7.jpg", "focus": "27% 50%" }
         ]
       }
     ]
