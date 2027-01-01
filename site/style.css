@@ -98,10 +98,8 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
 .film .cast { padding-bottom: 20px; }
 .film .over { padding-top: var(--title-gap); }
 .film .fit-box { color: var(--c, var(--fg)); margin-top: 24px; }
-/* Ratings: one equal column each, with the name centred below the stars. The space above and
-   below them is larger than usual, to set them apart from the photos and the title. */
-.ratings { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); max-width: 760px; margin: calc(var(--title-gap) * 1.5) auto 0; text-align: center; text-transform: uppercase; font-size: var(--label); }
-.film .ratings + .over { padding-top: calc(var(--title-gap) * 1.5); }
+/* Ratings: one equal column each, with the name centred below the stars. */
+.ratings { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); max-width: 760px; margin: var(--title-gap) auto 0; text-align: center; text-transform: uppercase; font-size: var(--label); }
 .stars { display: flex; justify-content: center; gap: var(--star-gap); margin-bottom: 8px; }
 .stars svg { width: var(--star); height: var(--star); fill: currentColor; }
 .bill { font-family: "Six Caps", "League Gothic", Impact, sans-serif; text-transform: uppercase; text-align: center; font-size: 46px; line-height: 1.32; letter-spacing: .025em; word-spacing: .06em; max-width: 1240px; margin: var(--title-gap) auto 0; color: var(--dim); text-wrap: balance; }

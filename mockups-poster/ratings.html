@@ -144,8 +144,7 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
 :root { --star: 36px; --star-gap: 8px; }
 @media (max-width: 760px) { :root { --star: 28px; --star-gap: 6px; } }
 @media (max-width: 520px) { :root { --star: 22px; --star-gap: 4px; } }
-.ratings { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); max-width: 760px; margin: calc(var(--title-gap) * 1.5) auto 0; text-align: center; text-transform: uppercase; font-weight: 400; font-size: var(--label); /* the same as the labels in the film details */ }
-.film .ratings + .over { padding-top: calc(var(--title-gap) * 1.5); } /* the same as above the ratings */
+.ratings { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); max-width: 760px; margin: var(--title-gap) auto 0; text-align: center; text-transform: uppercase; font-weight: 400; font-size: var(--label); /* the same as the labels in the film details */ }
 .stars { display: flex; justify-content: center; gap: var(--star-gap); margin-bottom: 8px; }
 .stars svg { width: var(--star); height: var(--star); overflow: visible; fill: currentColor; }
 </style>
@@ -175,8 +174,8 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
   </div>
 </div>
 <ul class="ratings">
-  <li><span class="stars" role="img" aria-label="2 out of 5"><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>Scott</li>
-  <li><span class="stars" role="img" aria-label="3 out of 5"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>David</li>
+  <li><span class="stars" role="img" aria-label="3 out of 5"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>Scott</li>
+  <li><span class="stars" role="img" aria-label="4 out of 5"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></span>David</li>
 </ul>
 <p class="over">Selected by <b>Scott Campbell</b></p>
 <div class="fit-box"><h2><span class="lines"><span class="fit" style="--size:26.0994;--shift:0.0000">Live Flesh</span> </span></h2></div>
