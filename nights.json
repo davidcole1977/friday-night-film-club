@@ -658,7 +658,8 @@
         "country": "UK",
         "minutes": 103,
         "chosenBy": "Scott Campbell",
-        "colour": "#d5482c",
+        "contentWarnings": ["partial nudity"],
+        "colour": "#c73834",
         "credits": {
           "directors": ["Ken Russell"],
           "actors": ["Roger Daltrey", "Sara Kestelman", "Paul Nicholas", "Ringo Starr", "Rick Wakeman"],
@@ -667,10 +668,12 @@
           "editors": ["Stuart Baird"],
           "composers": ["Rick Wakeman"]
         },
-        "mainStill": { "file": "lisztomania-4.jpg", "focus": "50% 0%" },
+        "mainStill": { "file": "lisztomania-6.jpg", "focus": "75% 50%" },
         "additionalStills": [
-          { "file": "lisztomania-2.jpg" },
-          { "file": "lisztomania-3.jpg" }
+          { "file": "lisztomania-9.jpg" },
+          { "file": "lisztomania-7.jpg" },
+          { "file": "lisztomania-8.jpg", "focus": "50% 40%" },
+          { "file": "lisztomania-5.jpg" }
         ]
       },
       {
