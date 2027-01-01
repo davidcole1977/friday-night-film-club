@@ -105,6 +105,7 @@ function findProblems(nights) {
       for (const { rating } of [film.ratings ?? []].flat()) {
         checkFilm(!rating && rating !== 0 || [1, 2, 3, 4, 5].includes(rating), `the rating ${JSON.stringify(rating)} must be a whole number from 1 to 5`);
       }
+      checkFilm(film.contentWarnings === undefined || isNames(film.contentWarnings) && film.contentWarnings.length, 'contentWarnings must be a list of words or phrases, or left out if there are none');
       for (const [key, people] of Object.entries(film.credits ?? {})) {
         checkFilm(CREDITS.includes(key), `"${key}" is not a standard credit`);
         checkFilm(isNames(people), `${key} must be a list of names`);
@@ -146,6 +147,7 @@ const nights = sorted
     name: night.theme ?? night.films[0].title, // A film without a theme has a page of its own.
     shortDate: night.date?.slice(2).split('-').reverse().join('.'),
     filmTitles: listParts(night.films.map(film => film.title)).join(' '),
+    contentWarnings: [...new Set(night.films.flatMap(film => film.contentWarnings ?? []))], // Each one once, for the index.
     still: night.films[0].mainStill, // For link previews.
     colour: night.films.find(film => film.colour)?.colour, // For the title in links to the night, on hover.
     rows: arrangeRows(night.films.map(film => film.mainStill), indexLayouts(night.films.length)),

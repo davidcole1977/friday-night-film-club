@@ -17,7 +17,17 @@ a:hover { color: var(--dim); text-decoration: none; }
 .night .stills { margin-bottom: var(--title-gap); }
 .night img { margin-bottom: 0; }
 .night b { max-width: 11em; }
-@media (min-width: 761px) { .night .stills { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 761px) { .night .stills:not(:has(> :only-child)) { grid-template-columns: 1fr 1fr; } }
+.masthead { --text: 24px; --label: 15px; }
+.masthead .cast { font-size: var(--text); }
+@media (max-width: 760px) { .masthead { --text: 19px; --label: 12px; } }
+@media (max-width: 520px) { .masthead { --text: 14px; } }
+
+/* Content warnings, in the same size and weight as the small lines in the header. */
+.warning { --label: 15px; margin-top: var(--title-gap); color: var(--dim); font-size: var(--label); font-weight: 400; letter-spacing: .01em; text-wrap: balance; }
+.warning strong { font-weight: 700; } /* as in the bold lines in the header */
+.warning span { white-space: nowrap; } /* never split a warning across two lines */
+@media (max-width: 760px) { .warning { --label: 12px; } }
 </style>
 </head>
 <body class="sans">
@@ -35,6 +45,7 @@ a:hover { color: var(--dim); text-decoration: none; }
   <a href="almodovar.html" tabindex="-1" aria-hidden="true"><img src="images/bad-education-9.jpg" alt=""></a>
 </div>
 Live Flesh &amp; Bad Education <b><a href="almodovar.html">Pedro Almodóvar</a></b>
+<p class="warning"><strong>Mature content warning:</strong> <span>partial nudity</span></p>
 </li>
 <li class="night">
 <div class="stills">
@@ -49,6 +60,7 @@ The Maltese Falcon &amp; On the Waterfront <b><a href="golden-age.html">The gold
   <a href="eighties.html" tabindex="-1" aria-hidden="true"><img src="images/the-breakfast-club-1.jpg" alt=""></a>
 </div>
 Caddyshack &amp; The Breakfast Club <b><a href="eighties.html">The most eighties film ever</a></b>
+<p class="warning"><strong>Mature content warning:</strong> <span>partial nudity,</span> <span>strong language,</span> <span>drug use</span></p>
 </li>
 <li class="night">
 <div class="stills">
@@ -63,6 +75,14 @@ Tron &amp; Tron: Legacy <b><a href="tron.html">Tron</a></b>
   <a href="vampires.html" tabindex="-1" aria-hidden="true"><img src="images/shadow-of-the-vampire-1.webp" alt="" style="--focus:50% 90%"></a>
 </div>
 What We Do in the Shadows &amp; Shadow of the Vampire <b><a href="vampires.html">Vampires, but not the one with Gary Oldman, or the one with Brad Pitt, or Hammer Horror, or the Swedish one</a></b>
+<p class="warning"><strong>Mature content warning:</strong> <span>bloody gore,</span> <span>partial nudity</span></p>
+</li>
+<li class="night">
+<div class="stills">
+  <a href="almodovar.html" tabindex="-1" aria-hidden="true"><img src="images/bad-education-9.jpg" alt=""></a>
+</div>
+<b><a href="almodovar.html">Bad Education</a></b>
+<p class="warning"><strong>Mature content warning:</strong> <span>partial nudity</span></p>
 </li>
 </ul>
 </main>

@@ -116,6 +116,7 @@ To do it by hand, follow the rest of this section.
 | `country` | The main country only. |
 | `chosenBy` | Who chose the film. Enter `TBC` if it isn't known yet. |
 | `ratings` | Optional. A list of club members' ratings of the film. Each one has a `name` (the full name, though the page shows only the first) and a `rating`, a whole number from 1 to 5. They only appear on the page if there are at least two and none of them is missing its `name` or `rating`. Leave the field out if nobody has rated the film. |
+| `contentWarnings` | Optional. A list of warnings about mature content, in lowercase, such as `["partial nudity", "bloody gore"]`. Use the same wording for the same thing on every film. The index shows them below the night's title, listing each one once even if several of its films have it. Leave the field out if there are none. |
 | `colour` | The colour of the film's title, taken from its photos. Leave it out for black-and-white films. |
 | `credits` | Lists of names. Only `directors` is required, and only the six kinds in the example are allowed. |
 | `customCredits` | Optional. Any other credits, with the exact wording to show. |

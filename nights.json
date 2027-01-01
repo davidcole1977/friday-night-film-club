@@ -46,6 +46,7 @@
           { "name": "Scott Campbell", "rating": 3 },
           { "name": "David Cole", "rating": 4 }
         ],
+        "contentWarnings": ["partial nudity"],
         "colour": "#f0338a",
         "credits": {
           "directors": ["Pedro Almodóvar"],
@@ -596,6 +597,7 @@
         "country": "Italy",
         "minutes": 90,
         "chosenBy": "Scott Campbell",
+        "contentWarnings": ["partial nudity"],
         "colour": "#d1c57b",
         "credits": {
           "directors": ["Piero Schivazappa"],
@@ -618,6 +620,7 @@
         "country": "Italy",
         "minutes": 130,
         "chosenBy": "David Cole",
+        "contentWarnings": ["partial nudity"],
         "colour": "#d1605b",
         "credits": {
           "directors": ["Tinto Brass"],
@@ -758,6 +761,7 @@
         "country": "Mexico",
         "minutes": 114,
         "chosenBy": "Scott Campbell",
+        "contentWarnings": ["partial nudity"],
         "colour": "#20bbcf",
         "credits": {
           "directors": ["Alejandro Jodorowsky"],
@@ -976,6 +980,7 @@
         "country": "Australia",
         "minutes": 81,
         "chosenBy": "Scott Campbell",
+        "contentWarnings": ["bloody gore"],
         "colour": "#c9603f",
         "credits": {
           "directors": ["Philip Brophy"],
@@ -998,6 +1003,7 @@
         "country": "USA",
         "minutes": 101,
         "chosenBy": "David Cole",
+        "contentWarnings": ["partial nudity"],
         "colour": "#2f86d0",
         "credits": {
           "directors": ["J. Michael Muro"],
@@ -1028,6 +1034,7 @@
         "country": "Canada",
         "minutes": 97,
         "chosenBy": "Scott Campbell",
+        "contentWarnings": ["bloody gore"],
         "colour": "#5b82bb",
         "credits": {
           "directors": ["David Cronenberg"],
@@ -1050,6 +1057,7 @@
         "country": "Canada",
         "minutes": 89,
         "chosenBy": "David Cole",
+        "contentWarnings": ["partial nudity"],
         "colour": "#d9966b",
         "credits": {
           "directors": ["David Cronenberg"],
@@ -1515,6 +1523,7 @@
         "country": "Japan",
         "minutes": 108,
         "chosenBy": "Scott Campbell",
+        "contentWarnings": ["bloody gore"],
         "colour": "#d0473a",
         "credits": {
           "directors": ["Hideki Takayama"],
@@ -1729,6 +1738,7 @@
         "country": "USA",
         "minutes": 83,
         "chosenBy": "Scott Campbell",
+        "contentWarnings": ["partial nudity"],
         "colour": "#d54739",
         "credits": {
           "directors": ["Ralph Bakshi"],
@@ -1941,6 +1951,7 @@
         "country": "Italy",
         "minutes": 126,
         "chosenBy": "Scott Campbell",
+        "contentWarnings": ["bloody gore"],
         "colour": "#e090a0",
         "credits": {
           "directors": ["Dario Argento"],
@@ -1996,6 +2007,7 @@
         "country": "Italy",
         "minutes": 99,
         "chosenBy": "Scott Campbell",
+        "contentWarnings": ["bloody gore"],
         "colour": "#e9023c",
         "credits": {
           "directors": ["Dario Argento"],
@@ -2125,6 +2137,7 @@
         "country": "UK",
         "minutes": 93,
         "chosenBy": "David Cole",
+        "contentWarnings": ["partial nudity"],
         "colour": "#d67058",
         "credits": {
           "directors": ["Ken Russell"],
@@ -2187,6 +2200,7 @@
         "country": "USA",
         "minutes": 83,
         "chosenBy": "David Cole",
+        "contentWarnings": ["bloody gore"],
         "colour": "#fabf48",
         "credits": {
           "directors": ["Phil Tippett"],
@@ -2246,6 +2260,7 @@
         "country": "USA",
         "minutes": 86,
         "chosenBy": "David Cole",
+        "contentWarnings": ["bloody gore"],
         "colour": "#f1da87",
         "credits": {
           "directors": ["Stuart Gordon"],
@@ -2368,6 +2383,7 @@
         "country": "USA",
         "minutes": 91,
         "chosenBy": "Scott Campbell",
+        "contentWarnings": ["bloody gore"],
         "colour": "#5f80a7",
         "credits": {
           "directors": ["Dan O’Bannon"],
@@ -2561,6 +2577,7 @@
         "country": "Japan",
         "minutes": 97,
         "chosenBy": "Scott Campbell",
+        "contentWarnings": ["bloody gore"],
         "colour": "#65b1da",
         "credits": {
           "directors": ["Shozin Fukui"],
@@ -2570,11 +2587,11 @@
           "editors": ["Shozin Fukui"],
           "composers": ["Hiroyuki Nagashima"]
         },
-        "mainStill": { "file": "pinocchio-964-3.jpg", "focus": "50% 15%" },
+        "mainStill": { "file": "pinocchio-964-4.jpg", "focus": "50% 0%" },
         "additionalStills": [
           { "file": "pinocchio-964-2.jpg", "focus": "50% 30%" },
           { "file": "pinocchio-964-1.jpg", "focus": "50% 30%" },
-          { "file": "pinocchio-964-4.jpg", "focus": "50% 0%" }
+          { "file": "pinocchio-964-3.jpg", "focus": "50% 15%" }
         ]
       }
     ]

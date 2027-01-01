@@ -66,6 +66,9 @@ for (const film of films) {
   const ratings = film.ratings ?? [];
   need(Array.isArray(ratings) && ratings.every(entry => given(entry?.name) && [1, 2, 3, 4, 5].includes(entry.rating)), key('ratings: each needs a name and a whole number from 1 to 5'));
   confirm(ratings.length > 1, key('ratings'), ratings.length ? 'it has only one rating, so the page won\'t show it' : 'it has no ratings');
+  const warnings = film.contentWarnings;
+  need(warnings === undefined || isNames(warnings) && warnings.every(warning => warning === warning.trim().toLowerCase()) && new Set(warnings).size === warnings.length, key('contentWarnings: a list in lowercase, with no repeats, or left out if there are none'));
+  confirm(warnings !== undefined, key('contentWarnings'), 'it has no content warnings');
   confirm(film.colour, key('colour'), 'it has no title colour, which is only right for a black-and-white film');
   need(!film.colour || /^#[0-9a-f]{6}$/i.test(film.colour), key('colour, in the form #e3202e'));
   confirm(!existing.some(({ films }) => films.some(({ title }) => title === film.title)), key('repeat'), 'a film with this title is already on the site');

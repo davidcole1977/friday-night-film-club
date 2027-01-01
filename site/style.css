@@ -87,7 +87,8 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
 .masthead, .back { padding-top: var(--title-gap); } /* on the index, the same as below the header */
 /* The header keeps its larger text for one breakpoint longer than the film details
    do, as its four items are short. */
-.masthead { --text: 24px; --label: 15px; }
+.masthead { --text: 24px; }
+.masthead, .warning { --label: 15px; }
 .masthead .cast { font-size: var(--text); }
 .back a { display: block; width: fit-content; position: relative; text-transform: uppercase; font-size: var(--back); line-height: 1; }
 .back a::after { content: ""; position: absolute; inset: -16px; } /* a bigger tap area */
@@ -125,10 +126,16 @@ body { padding-bottom: var(--space); background: var(--bg); color: var(--fg); fo
 .night:has(a:hover) a { color: inherit; }
 .night:has(a:hover) b a { color: var(--c, #fff); }
 .night b { display: block; max-width: 11em; /* in em, so titles break the same way as the type shrinks */ margin: 20px auto 0; font: 400 clamp(32px, 7.5vw, 96px)/.94 Anton, Impact, sans-serif; text-wrap: balance; }
+/* Content warnings, on the index only. They match the header's text: its small lines for the
+   size, and its two weights. */
+.warning { margin-top: var(--title-gap); color: var(--dim); font-size: var(--label); letter-spacing: .01em; text-wrap: balance; }
+.warning strong { font-weight: 700; }
+.warning span { white-space: nowrap; } /* never split a warning across two lines */
 @media (max-width: 760px) {
   .col { width: calc(100% - 32px); }
   .cast { font-size: 14px; gap: 8px; }
-  .masthead { --text: 19px; --label: 12px; }
+  .masthead { --text: 19px; }
+  .masthead, .warning { --label: 12px; }
   .fit + .fit { margin-top: 8px; }
   .lines.large { display: none; }
   .lines.small { display: grid; }

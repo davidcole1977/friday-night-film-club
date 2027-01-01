@@ -9,6 +9,10 @@ import rows from './rows.js';
 // breaks are set by hand. The others are in site/strapline-words.js.
 const STRAPLINE = ['Two friends get together to watch', 'the films they don’t quite get', 'round to seeing on their own'];
 
+// Each warning is in a span, so that it is never split across two lines.
+const contentWarning = warnings => warnings.length > 0 && html`
+<p class="warning"><strong>Mature content warning:</strong>${warnings.map((warning, i) => html` <span>${warning}${i < warnings.length - 1 && ','}</span>`)}</p>`;
+
 export default ({ nights, ...page }) => base({
   ...page,
   title: 'Friday Night Film Club',
@@ -29,7 +33,7 @@ ${bigTitle('h1', 'Friday Night Film Club')}
 <ul class="col">
 ${nights.map((night, i) => html`<li class="night"${night.colour && html` style="--c:${night.colour}"`}>
 ${rows(night.rows, page.root, { href: `${night.id}/`, lazy: i > 0 })}
-${night.theme && html`<a href="${night.id}/">${night.filmTitles}</a>`} <b><a href="${night.id}/">${night.name}</a></b>
+${night.theme && html`<a href="${night.id}/">${night.filmTitles}</a>`} <b><a href="${night.id}/">${night.name}</a></b>${contentWarning(night.contentWarnings)}
 </li>
 `)}</ul>`,
 });

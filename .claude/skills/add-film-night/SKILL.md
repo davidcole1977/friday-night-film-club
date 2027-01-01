@@ -1,7 +1,7 @@
 ---
 name: add-film-night
 description: Add one or more new film nights (theme, films, credits and photos) to the Friday Night Film Club site, check them and publish them. Use when the owner wants to add, create or publish a film night. To change the photos of a film already on the site, use update-film-photos instead.
-argument-hint: "[theme, who chose it, date, films, who chose each and ratings]"
+argument-hint: "[theme, who chose it, date, films, who chose each, ratings and content warnings]"
 ---
 
 # Add Film Night
@@ -24,11 +24,11 @@ The club is Scott Campbell and David Cole. "Scott" and "David" mean them.
 
 **Start with what the owner gave when invoking the skill.** They can include any of these details, in any order and in their own words, for example:
 
-> /add-film-night Werner Herzog, chosen by David, 23 October 2026. Aguirre, the Wrath of God (Scott) and Stroszek (David). Ratings: Aguirre, Scott 4, David 5; Stroszek, Scott 3, David 4
+> /add-film-night Werner Herzog, chosen by David, 23 October 2026. Aguirre, the Wrath of God (Scott) and Stroszek (David). Ratings: Aguirre, Scott 4, David 5; Stroszek, Scott 3, David 4. Content warnings: none
 
 - Don't ask for, or ask them to confirm, anything they have clearly given. If they gave everything, go straight to step 2.
 - Take the order they list the films in as the order watched.
-- If they say there is no theme, that the date or who chose a film isn't known, or that someone hasn't rated a film, that counts as confirming it.
+- If they say there is no theme, that the date or who chose a film isn't known, that someone hasn't rated a film, or that a film has no content warnings, that counts as confirming it.
 - Say in a line or two what you understood, so they can correct it, but don't wait for a reply.
 - Still ask if a detail is missing, unclear or breaks a rule below, such as a date that isn't a Friday, a title that could mean more than one film, or several films with no theme. A date without a year means the most recent one.
 
@@ -62,6 +62,11 @@ Ask only for what is left:
    - If it isn't clear whose rating is whose, ask.
    - Store them in the film's `ratings` with full names, Scott's first: `{ "name": "Scott Campbell", "rating": 3 }`. Leave out anyone who was skipped, and leave out `ratings` altogether if both were.
    - The page only shows ratings when there are at least two. If the owner gives just one, store it and tell them it won't show until the other is added.
+8. **Content warnings**, one film at a time. Use `AskUserQuestion` with `multiSelect`, as a film can have several. Options: "None", "Partial nudity", "Bloody gore", "Drug use". The owner can type any others under "Other".
+   - Only the owner decides these. Don't suggest any, or work them out from the film or its photos.
+   - Store them in the film's `contentWarnings`, in lowercase: `["partial nudity", "bloody gore"]`. Leave the field out if there are none.
+   - If they type one that means the same as a warning already in `nights.json`, ask whether to use the existing wording.
+   - If they choose "None" along with a warning, ask which they meant.
 
 ## 2. The photos
 
@@ -157,6 +162,7 @@ Start the `site` preview and force a refresh. Look at the night page and the ind
 - titles: sensible line breaks, and clearly different colours on the same night
 - names: none split across two lines
 - credits, "Selected by" and ratings: correct, with no ratings on a film that has fewer than two
+- content warnings: below the night's title on the index only, each listed once, and no line at all if there are none
 - "Previous theme" or "Previous film": right on this night and on the one after it, if there is one
 - the browser console: no errors or missing images
 
