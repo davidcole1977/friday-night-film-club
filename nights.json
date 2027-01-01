@@ -725,11 +725,14 @@
           "editors": ["Shinya Tsukamoto"],
           "composers": ["Chu Ishikawa"]
         },
-        "mainStill": { "file": "tetsuo-2.jpg" },
+        "mainStill": { "file": "tetsuo-8.jpg" },
         "additionalStills": [
-          { "file": "tetsuo-3.jpg", "focus": "50% 10%" },
-          { "file": "tetsuo-1.jpg" },
-          { "file": "tetsuo-4.jpg", "focus": "50% 100%" }
+          { "file": "tetsuo-12.jpg" },
+          { "file": "tetsuo-10.jpg" },
+          { "file": "tetsuo-6.webp" },
+          { "file": "tetsuo-11.jpg", "focus": "50% 10%" },
+          { "file": "tetsuo-7.jpg", "focus": "50% 90%" },
+          { "file": "tetsuo-5.jpg" }
         ]
       },
       {
