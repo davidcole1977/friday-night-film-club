@@ -694,11 +694,13 @@
         "customCredits": [
           { "label": "Story by", "people": ["Lech Majewski"] }
         ],
-        "mainStill": { "file": "basquiat-1.jpg" },
+        "mainStill": { "file": "basquiat-1.jpg", "focus": "50% 10%" },
         "additionalStills": [
-          { "file": "basquiat-3.jpg", "focus": "50% 10%" },
           { "file": "basquiat-2.jpg", "focus": "70% 50%" },
-          { "file": "basquiat-4.jpg", "focus": "50% 25%" }
+          { "file": "basquiat-6.jpg", "focus": "50% 40%" },
+          { "file": "basquiat-5.jpg", "focus": "70% 50%" },
+          { "file": "basquiat-3.jpg", "focus": "20% 50%" },
+          { "file": "basquiat-7.jpg", "focus": "50% 0%" }
         ]
       }
     ]
