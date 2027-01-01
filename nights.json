@@ -741,7 +741,7 @@
         "country": "Japan",
         "minutes": 95,
         "chosenBy": "David Cole",
-        "colour": "#5a7fe0",
+        "colour": "#83984b",
         "credits": {
           "directors": ["Hideo Nakata"],
           "actors": ["Nanako Matsushima", "Miki Nakatani", "Yuko Takeuchi", "Hitomi Sato", "Yoichi Numata", "Hiroyuki Sanada"],
@@ -753,10 +753,12 @@
         "customCredits": [
           { "label": "Based on the novel by", "people": ["Koji Suzuki"] }
         ],
-        "mainStill": { "file": "ring-1.jpg" },
+        "mainStill": { "file": "ring-5.webp" },
         "additionalStills": [
-          { "file": "ring-2.jpg", "focus": "30% 50%" },
-          { "file": "ring-3.jpg", "focus": "50% 70%" }
+          { "file": "ring-6.jpg" },
+          { "file": "ring-8.jpg" },
+          { "file": "ring-4.jpg", "focus": "50% 100%" },
+          { "file": "ring-9.jpg", "focus": "80% 50%" }
         ]
       }
     ]
