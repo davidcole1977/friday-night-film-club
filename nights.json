@@ -776,7 +776,7 @@
         "minutes": 114,
         "chosenBy": "Scott Campbell",
         "contentWarnings": ["partial nudity"],
-        "colour": "#20bbcf",
+        "colour": "#5ac1e5",
         "credits": {
           "directors": ["Alejandro Jodorowsky"],
           "actors": ["Alejandro Jodorowsky", "Horacio Salinas", "Zamira Saunders"],
@@ -785,11 +785,13 @@
           "editors": ["Alejandro Jodorowsky", "Federico Landeros"],
           "composers": ["Don Cherry", "Ronald Frangipane", "Alejandro Jodorowsky"]
         },
-        "mainStill": { "file": "the-holy-mountain-2.jpg" },
+        "mainStill": { "file": "the-holy-mountain-10.jpg" },
         "additionalStills": [
-          { "file": "the-holy-mountain-3.jpg", "focus": "55% 50%" },
-          { "file": "the-holy-mountain-1.jpg" },
-          { "file": "the-holy-mountain-4.jpg" }
+          { "file": "the-holy-mountain-9.jpg", "focus": "75% 50%" },
+          { "file": "the-holy-mountain-8.jpg", "focus": "50% 10%" },
+          { "file": "the-holy-mountain-6.jpg", "focus": "67% 50%" },
+          { "file": "the-holy-mountain-7.jpg" },
+          { "file": "the-holy-mountain-5.webp", "focus": "50% 10%" }
         ]
       },
       {
@@ -807,11 +809,13 @@
           "editors": ["Federico Landeros"],
           "composers": ["Alejandro Jodorowsky"]
         },
-        "mainStill": { "file": "el-topo-2.jpg" },
+        "mainStill": { "file": "el-topo-2.jpg", "focus": "50% 20%" },
         "additionalStills": [
-          { "file": "el-topo-1.jpg", "focus": "50% 40%" },
-          { "file": "el-topo-4.jpg" },
-          { "file": "el-topo-3.jpg" }
+          { "file": "el-topo-9.jpg" },
+          { "file": "el-topo-1.jpg" },
+          { "file": "el-topo-5.jpg", "focus": "50% 0%" },
+          { "file": "el-topo-8.webp", "focus": "50% 0%" },
+          { "file": "el-topo-6.jpg" }
         ]
       }
     ]
